@@ -1,0 +1,1229 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 02:13:24 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\d3_amg_h1000_dt250\Lamb_d3_amg_h1000_dt250.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 537/547 609/620
+           Current Progress:   0 % - Block 1
+Memory: 499/547 582/620
+           Current Progress:   2 % - Block 2
+Memory: 509/547 589/620
+           Current Progress:   4 % - Block 3
+Memory: 511/547 591/620
+           Current Progress:   6 % - Block 4
+Memory: 512/547 591/620
+           Current Progress:   8 % - Block 5
+-          Current Progress:  10 % - Block 6
+Memory: 513/547 592/620
+-          Current Progress:  12 % - Block 7
+Memory: 515/547 595/620
+-          Current Progress:  13 % - Block 8
+-          Current Progress:  15 % - Block 9
+-          Current Progress:  17 % - Block 10
+Memory: 516/547 595/620
+-          Current Progress:  19 % - Block 11
+Memory: 517/547 596/620
+--         Current Progress:  21 % - Block 12
+--         Current Progress:  23 % - Block 13
+Memory: 515/547 596/620
+--         Current Progress:  25 % - Block 14
+Memory: 518/547 597/620
+--         Current Progress:  27 % - Block 15
+Memory: 518/547 598/620
+--         Current Progress:  29 % - Block 16
+Memory: 519/547 598/620
+---        Current Progress:  31 % - Block 17
+Memory: 520/547 599/620
+---        Current Progress:  33 % - Block 18
+---        Current Progress:  35 % - Block 19
+Memory: 521/547 600/620
+---        Current Progress:  37 % - Block 20
+---        Current Progress:  38 % - Block 21
+----       Current Progress:  40 % - Block 22
+Memory: 519/547 597/620
+----       Current Progress:  42 % - Block 23
+Memory: 519/547 598/620
+----       Current Progress:  44 % - Block 24
+Memory: 515/547 591/620
+----       Current Progress:  46 % - Block 25
+Memory: 497/547 565/620
+----       Current Progress:  48 % - Block 26
+Memory: 498/547 566/620
+-----      Current Progress:  50 % - Block 27
+Memory: 499/547 567/620
+-----      Current Progress:  52 % - Block 28
+Memory: 500/547 568/620
+-----      Current Progress:  54 % - Block 29
+Memory: 500/547 569/620
+-----      Current Progress:  56 % - Block 30
+-----      Current Progress:  58 % - Block 31
+------     Current Progress:  60 % - Block 32
+------     Current Progress:  62 % - Block 33
+------     Current Progress:  63 % - Block 34
+------     Current Progress:  65 % - Block 35
+Memory: 501/547 569/620
+------     Current Progress:  67 % - Block 36
+Memory: 501/547 570/620
+------     Current Progress:  69 % - Block 37
+-------    Current Progress:  71 % - Block 38
+-------    Current Progress:  73 % - Block 39
+-------    Current Progress:  75 % - Block 40
+-------    Current Progress:  77 % - Block 41
+-------    Current Progress:  79 % - Block 42
+Memory: 502/547 570/620
+--------   Current Progress:  81 % - Form Union
+--------   Current Progress:  81 % - Performing Boolean operation
+Memory: 508/547 578/620
+---------- Current Progress: 100 % - Updating selections
+Memory: 509/547 577/620
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 520/547 586/620
+           Current Progress:   0 % - Mapped 1
+Memory: 852/852 906/906
+Number of vertex elements: 32
+Number of edge elements: 536
+-          Current Progress:  18 % - Finalizing mesh
+Memory: 845/854 901/910
+-          Current Progress:  18 % - Swept 1
+Number of vertex elements: 64
+Number of edge elements: 1104
+Number of boundary elements: 5000
+Number of elements: 2232
+Minimum element quality: 1
+-----      Current Progress:  59 % - Finalizing mesh
+Memory: 852/854 912/912
+-----      Current Progress:  59 % - Swept 2
+Number of vertex elements: 96
+Number of edge elements: 1672
+Number of boundary elements: 7768
+Number of elements: 4464
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 834/855 889/914
+----       Current Progress:  47 % - Generating equations
+Memory: 883/893 928/938
+------     Current Progress:  60 % - Generating equations
+Memory: 863/896 909/942
+---        Current Progress:  39 % - Generating equations
+Memory: 897/915 941/961
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 20, 2026, 2:13:33 AM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 914/931 956/975
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 988/992 1042/1044
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 977/992 1030/1044
+Time: 1 s.
+Physical memory: 992 MB
+Virtual memory: 1044 MB
+Ended at Dec 20, 2026, 2:13:34 AM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 2:13:34 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 991/992 1036/1044
+Solution time: 0 s.
+Physical memory: 991 MB
+Virtual memory: 1038 MB
+Ended at Dec 20, 2026, 2:13:34 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 2:13:34 AM.
+Time-dependent solver (Generalized alpha)
+Number of degrees of freedom solved for: 76143 (plus 3 internal DOFs).
+           Current Progress:   4 % - Assembling matrices
+Memory: 1270/1271 1321/1323
+           Current Progress:   4 % - 
+Memory: 1226/1357 1324/1408
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.00076
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail LinIt   LinErr   LinRes
+   -           0           - out
+           Current Progress:   4 % - Assembling matrices
+Memory: 1304/1357 1347/1408
+           Current Progress:   4 % - Solving linear system
+Memory: 1316/1357 1622/1622
+   -    6.25e-08           - out
+   -    1.25e-07           - out
+   -   1.875e-07           - out
+   1     2.5e-07     2.5e-07 out    1    2    1     2     -      0     6   0.0002        -
+           Current Progress:   5 % - Assembling residual
+Memory: 1443/1447 1775/1779
+           Current Progress:   5 % - Solving linear system
+Memory: 1437/1447 1769/1779
+   -   3.125e-07           - out
+   -    3.75e-07           - out
+   -   4.375e-07           - out
+   2       5e-07     2.5e-07 out    2    2    2     2     -      0    12  0.00019        -
+   -   5.625e-07           - out
+   -    6.25e-07           - out
+   -   6.875e-07           - out
+   3     7.5e-07     2.5e-07 out    3    2    3     2     -      0    18  0.00018        -
+           Current Progress:   6 % - Solving linear system
+Memory: 1433/1447 1765/1779
+   -   8.125e-07           - out
+   -    8.75e-07           - out
+   -   9.375e-07           - out
+   4       1e-06     2.5e-07 out    4    2    4     2     -      0    24   0.0002        -
+           Current Progress:   6 % - Assembling residual
+Memory: 1335/1447 1683/1779
+           Current Progress:   6 % - Solving linear system
+   -  1.0625e-06           - out
+   -   1.125e-06           - out
+   -  1.1875e-06           - out
+   5    1.25e-06     2.5e-07 out    5    2    5     2     -      0    30  0.00021        -
+           Current Progress:   7 % - Solving linear system
+Memory: 1337/1447 1684/1779
+   -  1.3125e-06           - out
+   -   1.375e-06           - out
+   -  1.4375e-06           - out
+   6     1.5e-06     2.5e-07 out    6    2    6     2     -      0    36  0.00022        -
+   -  1.5625e-06           - out
+   -   1.625e-06           - out
+   -  1.6875e-06           - out
+   7    1.75e-06     2.5e-07 out    7    2    7     2     -      0    42  0.00023        -
+           Current Progress:   8 % - Assembling residual
+Memory: 1340/1447 1684/1779
+           Current Progress:   8 % - 
+   -  1.8125e-06           - out
+   -   1.875e-06           - out
+   -  1.9375e-06           - out
+   8       2e-06     2.5e-07 out    8    2    8     2     -      0    48  0.00023        -
+           Current Progress:   8 % - Solving linear system
+Memory: 1341/1447 1684/1779
+   -  2.0625e-06           - out
+   -   2.125e-06           - out
+   -  2.1875e-06           - out
+   9    2.25e-06     2.5e-07 out    9    2    9     2     -      0    54  0.00024        -
+           Current Progress:   9 % - Solving linear system
+   -  2.3125e-06           - out
+   -   2.375e-06           - out
+   -  2.4375e-06           - out
+   -     2.5e-06           - out
+  10     2.5e-06     2.5e-07       10    2   10     2     -      0    60  0.00018        -
+   -  2.5625e-06           - out
+   -   2.625e-06           - out
+   -  2.6875e-06           - out
+   -    2.75e-06           - out
+  11    2.75e-06     2.5e-07       11    2   11     2     -      0    66  0.00021        -
+           Current Progress:   9 % - Assembling residual
+           Current Progress:   9 % - Solving linear system
+   -  2.8125e-06           - out
+   -   2.875e-06           - out
+   -  2.9375e-06           - out
+   -       3e-06           - out
+  12       3e-06     2.5e-07       13    2   13     2     -      0    73  3.4e-05        -
+-          Current Progress:  10 % - Solving linear system
+Memory: 1342/1447 1686/1779
+   -  3.0625e-06           - out
+   -   3.125e-06           - out
+   -  3.1875e-06           - out
+   -    3.25e-06           - out
+  13    3.25e-06     2.5e-07       14    2   14     2     -      0    79  0.00023        -
+-          Current Progress:  10 % - Assembling residual
+-          Current Progress:  10 % - Solving linear system
+Memory: 1345/1447 1689/1779
+   -  3.3125e-06           - out
+   -   3.375e-06           - out
+   -  3.4375e-06           - out
+   -     3.5e-06           - out
+  14     3.5e-06     2.5e-07       15    2   15     2     -      0    85  0.00023        -
+-          Current Progress:  11 % - Solving linear system
+   -  3.5625e-06           - out
+   -   3.625e-06           - out
+   -  3.6875e-06           - out
+   -    3.75e-06           - out
+  15    3.75e-06     2.5e-07       16    2   16     2     -      0    91  0.00023        -
+   -  3.8125e-06           - out
+   -   3.875e-06           - out
+   -  3.9375e-06           - out
+   -       4e-06           - out
+  16       4e-06     2.5e-07       17    2   17     2     -      0    97  0.00023        -
+-          Current Progress:  12 % - Assembling residual
+-          Current Progress:  12 % - Solving linear system
+   -  4.0625e-06           - out
+   -   4.125e-06           - out
+   -  4.1875e-06           - out
+   -    4.25e-06           - out
+  17    4.25e-06     2.5e-07       18    2   18     2     -      0   103  0.00022        -
+   -  4.3125e-06           - out
+   -   4.375e-06           - out
+   -  4.4375e-06           - out
+   -     4.5e-06           - out
+  18     4.5e-06     2.5e-07       19    2   19     2     -      0   109  0.00021        -
+-          Current Progress:  13 % - Solving linear system
+   -  4.5625e-06           - out
+   -   4.625e-06           - out
+   -  4.6875e-06           - out
+   -    4.75e-06           - out
+  19    4.75e-06     2.5e-07       20    2   20     2     -      0   115  0.00017        -
+-          Current Progress:  13 % - Assembling residual
+-          Current Progress:  13 % - Solving linear system
+   -  4.8125e-06           - out
+   -   4.875e-06           - out
+   -  4.9375e-06           - out
+   -       5e-06           - out
+  20       5e-06     2.5e-07       21    2   21     2     -      0   121   0.0002        -
+-          Current Progress:  14 % - Solving linear system
+   -  5.0625e-06           - out
+   -   5.125e-06           - out
+   -  5.1875e-06           - out
+   -    5.25e-06           - out
+  21    5.25e-06     2.5e-07       22    2   22     2     -      0   127  0.00023        -
+   -  5.3125e-06           - out
+   -   5.375e-06           - out
+   -  5.4375e-06           - out
+   -     5.5e-06           - out
+  22     5.5e-06     2.5e-07       23    2   23     2     -      0   133  0.00024        -
+-          Current Progress:  15 % - Assembling residual
+   -  5.5625e-06           - out
+   -   5.625e-06           - out
+   -  5.6875e-06           - out
+   -    5.75e-06           - out
+  23    5.75e-06     2.5e-07       24    2   24     2     -      0   139  0.00024        -
+-          Current Progress:  15 % - Solving linear system
+   -  5.8125e-06           - out
+   -   5.875e-06           - out
+   -  5.9375e-06           - out
+   -       6e-06           - out
+  24       6e-06     2.5e-07       25    2   25     2     -      0   145  0.00023        -
+-          Current Progress:  16 % - Solving linear system
+   -  6.0625e-06           - out
+   -   6.125e-06           - out
+   -  6.1875e-06           - out
+   -    6.25e-06           - out
+  25    6.25e-06     2.5e-07       26    2   26     2     -      0   151  0.00023        -
+   -  6.3125e-06           - out
+   -   6.375e-06           - out
+   -  6.4375e-06           - out
+   -     6.5e-06           - out
+  26     6.5e-06     2.5e-07       27    2   27     2     -      0   157  0.00022        -
+-          Current Progress:  17 % - Assembling residual
+-          Current Progress:  17 % - Solving linear system
+   -  6.5625e-06           - out
+   -   6.625e-06           - out
+   -  6.6875e-06           - out
+   -    6.75e-06           - out
+  27    6.75e-06     2.5e-07       28    2   28     2     -      0   163  0.00021        -
+   -  6.8125e-06           - out
+   -   6.875e-06           - out
+   -  6.9375e-06           - out
+   -       7e-06           - out
+  28       7e-06     2.5e-07       29    2   29     2     -      0   169  0.00019        -
+-          Current Progress:  18 % - Solving linear system
+Memory: 1344/1447 1688/1779
+   -  7.0625e-06           - out
+   -   7.125e-06           - out
+   -  7.1875e-06           - out
+   -    7.25e-06           - out
+  29    7.25e-06     2.5e-07       30    2   30     2     -      0   175  0.00016        -
+-          Current Progress:  18 % - Assembling residual
+-          Current Progress:  18 % - Solving linear system
+   -  7.3125e-06           - out
+   -   7.375e-06           - out
+   -  7.4375e-06           - out
+   -     7.5e-06           - out
+  30     7.5e-06     2.5e-07       31    2   31     2     -      0   181  0.00021        -
+-          Current Progress:  19 % - Solving linear system
+   -  7.5625e-06           - out
+   -   7.625e-06           - out
+   -  7.6875e-06           - out
+   -    7.75e-06           - out
+  31    7.75e-06     2.5e-07       32    2   32     2     -      0   187  0.00023        -
+   -  7.8125e-06           - out
+   -   7.875e-06           - out
+   -  7.9375e-06           - out
+   -       8e-06           - out
+  32       8e-06     2.5e-07       33    2   33     2     -      0   193  0.00024        -
+--         Current Progress:  20 % - Assembling residual
+--         Current Progress:  20 % - Solving linear system
+Memory: 1345/1447 1689/1779
+   -  8.0625e-06           - out
+   -   8.125e-06           - out
+   -  8.1875e-06           - out
+   -    8.25e-06           - out
+  33    8.25e-06     2.5e-07       34    2   34     2     -      0   199  0.00024        -
+   -  8.3125e-06           - out
+   -   8.375e-06           - out
+   -  8.4375e-06           - out
+  34     8.5e-06     2.5e-07 out   35    2   35     2     -      0   205  0.00023        -
+--         Current Progress:  21 % - Solving linear system
+   -  8.5625e-06           - out
+   -   8.625e-06           - out
+   -  8.6875e-06           - out
+  35    8.75e-06     2.5e-07 out   36    2   36     2     -      0   211  0.00023        -
+--         Current Progress:  21 % - Assembling residual
+--         Current Progress:  21 % - Solving linear system
+   -  8.8125e-06           - out
+   -   8.875e-06           - out
+   -  8.9375e-06           - out
+  36       9e-06     2.5e-07 out   37    2   37     2     -      0   217  0.00022        -
+   -  9.0625e-06           - out
+   -   9.125e-06           - out
+   -  9.1875e-06           - out
+  37    9.25e-06     2.5e-07 out   38    2   38     2     -      0   223  0.00021        -
+--         Current Progress:  22 % - Solving linear system
+Memory: 1349/1447 1692/1779
+--         Current Progress:  22 % - 
+   -  9.3125e-06           - out
+   -   9.375e-06           - out
+   -  9.4375e-06           - out
+  38     9.5e-06     2.5e-07 out   39    2   39     2     -      0   229  0.00019        -
+--         Current Progress:  22 % - Solving linear system
+   -  9.5625e-06           - out
+   -   9.625e-06           - out
+   -  9.6875e-06           - out
+  39    9.75e-06     2.5e-07 out   40    2   40     2     -      0   235  0.00018        -
+--         Current Progress:  23 % - Solving linear system
+Memory: 1356/1447 1699/1779
+   -  9.8125e-06           - out
+   -   9.875e-06           - out
+   -  9.9375e-06           - out
+  40       1e-05     2.5e-07 out   41    2   41     2     -      0   241  0.00022        -
+--         Current Progress:  23 % - Assembling residual
+--         Current Progress:  23 % - Solving linear system
+   -  1.0062e-05           - out
+   -  1.0125e-05           - out
+   -  1.0188e-05           - out
+  41   1.025e-05     2.5e-07 out   42    2   42     2     -      0   247  0.00024        -
+--         Current Progress:  24 % - Solving linear system
+   -  1.0312e-05           - out
+   -  1.0375e-05           - out
+   -  1.0437e-05           - out
+  42    1.05e-05     2.5e-07 out   43    2   43     2     -      0   253  0.00024        -
+   -  1.0562e-05           - out
+   -  1.0625e-05           - out
+   -  1.0687e-05           - out
+  43   1.075e-05     2.5e-07 out   44    2   44     2     -      0   259  0.00024        -
+--         Current Progress:  25 % - Assembling residual
+--         Current Progress:  25 % - Solving linear system
+   -  1.0813e-05           - out
+   -  1.0875e-05           - out
+   -  1.0937e-05           - out
+  44     1.1e-05     2.5e-07 out   45    2   45     2     -      0   265  0.00024        -
+   -  1.1062e-05           - out
+   -  1.1125e-05           - out
+   -  1.1187e-05           - out
+  45   1.125e-05     2.5e-07 out   46    2   46     2     -      0   271  0.00023        -
+--         Current Progress:  26 % - Solving linear system
+   -  1.1312e-05           - out
+   -  1.1375e-05           - out
+   -  1.1438e-05           - out
+  46    1.15e-05     2.5e-07 out   47    2   47     2     -      0   277  0.00022        -
+--         Current Progress:  26 % - Assembling residual
+--         Current Progress:  26 % - Solving linear system
+Memory: 1379/1447 1721/1779
+   -  1.1562e-05           - out
+   -  1.1625e-05           - out
+   -  1.1687e-05           - out
+  47   1.175e-05     2.5e-07 out   48    2   48     2     -      0   283  0.00021        -
+--         Current Progress:  27 % - Solving linear system
+Memory: 1386/1447 1726/1779
+   -  1.1812e-05           - out
+   -  1.1875e-05           - out
+   -  1.1937e-05           - out
+  48     1.2e-05     2.5e-07 out   49    2   49     2     -      0   289   0.0002        -
+   -  1.2063e-05           - out
+   -  1.2125e-05           - out
+   -  1.2187e-05           - out
+  49   1.225e-05     2.5e-07 out   50    2   50     2     -      0   295   0.0002        -
+--         Current Progress:  28 % - Assembling residual
+--         Current Progress:  28 % - Solving linear system
+   -  1.2312e-05           - out
+   -  1.2375e-05           - out
+   -  1.2437e-05           - out
+  50    1.25e-05     2.5e-07 out   51    2   51     2     -      0   301  0.00023        -
+   -  1.2562e-05           - out
+   -  1.2625e-05           - out
+   -  1.2688e-05           - out
+  51   1.275e-05     2.5e-07 out   52    2   52     2     -      0   307  0.00024        -
+--         Current Progress:  29 % - Solving linear system
+   -  1.2812e-05           - out
+   -  1.2875e-05           - out
+   -  1.2937e-05           - out
+  52     1.3e-05     2.5e-07 out   53    2   53     2     -      0   313  0.00024        -
+--         Current Progress:  29 % - Assembling residual
+--         Current Progress:  29 % - Solving linear system
+   -  1.3062e-05           - out
+   -  1.3125e-05           - out
+   -  1.3187e-05           - out
+  53   1.325e-05     2.5e-07 out   54    2   54     2     -      0   319  0.00024        -
+---        Current Progress:  30 % - Solving linear system
+   -  1.3313e-05           - out
+   -  1.3375e-05           - out
+   -  1.3437e-05           - out
+  54    1.35e-05     2.5e-07 out   55    2   55     2     -      0   325  0.00024        -
+   -  1.3562e-05           - out
+   -  1.3625e-05           - out
+   -  1.3687e-05           - out
+  55   1.375e-05     2.5e-07 out   56    2   56     2     -      0   331  0.00023        -
+---        Current Progress:  31 % - Assembling residual
+---        Current Progress:  31 % - 
+   -  1.3812e-05           - out
+   -  1.3875e-05           - out
+   -  1.3937e-05           - out
+  56     1.4e-05     2.5e-07 out   57    2   57     2     -      0   337  0.00023        -
+---        Current Progress:  31 % - Solving linear system
+   -  1.4062e-05           - out
+   -  1.4125e-05           - out
+   -  1.4187e-05           - out
+  57   1.425e-05     2.5e-07 out   58    2   58     2     -      0   343  0.00022        -
+---        Current Progress:  32 % - Solving linear system
+   -  1.4312e-05           - out
+   -  1.4375e-05           - out
+   -  1.4437e-05           - out
+  58    1.45e-05     2.5e-07 out   59    2   59     2     -      0   349   0.0002        -
+   -  1.4562e-05           - out
+   -  1.4625e-05           - out
+   -  1.4687e-05           - out
+  59   1.475e-05     2.5e-07 out   60    2   60     2     -      0   355  0.00021        -
+---        Current Progress:  32 % - Assembling residual
+---        Current Progress:  32 % - Solving linear system
+   -  1.4812e-05           - out
+   -  1.4875e-05           - out
+   -  1.4937e-05           - out
+  60     1.5e-05     2.5e-07 out   61    2   61     2     -      0   361  0.00024        -
+---        Current Progress:  33 % - Solving linear system
+   -  1.5062e-05           - out
+   -  1.5125e-05           - out
+   -  1.5187e-05           - out
+  61   1.525e-05     2.5e-07 out   62    2   62     2     -      0   367  0.00025        -
+   -  1.5312e-05           - out
+   -  1.5375e-05           - out
+   -  1.5437e-05           - out
+  62    1.55e-05     2.5e-07 out   63    2   63     2     -      0   373  0.00025        -
+---        Current Progress:  34 % - 
+Memory: 1356/1447 1683/1779
+---        Current Progress:  34 % - Solving linear system
+   -  1.5562e-05           - out
+   -  1.5625e-05           - out
+   -  1.5687e-05           - out
+  63   1.575e-05     2.5e-07 out   64    2   64     2     -      0   379  0.00025        -
+   -  1.5812e-05           - out
+   -  1.5875e-05           - out
+   -  1.5937e-05           - out
+  64     1.6e-05     2.5e-07 out   65    2   65     2     -      0   385  0.00024        -
+---        Current Progress:  35 % - Solving linear system
+   -  1.6063e-05           - out
+   -  1.6125e-05           - out
+   -  1.6188e-05           - out
+  65   1.625e-05     2.5e-07 out   66    2   66     2     -      0   391  0.00024        -
+---        Current Progress:  35 % - Assembling residual
+Memory: 1356/1447 1679/1779
+---        Current Progress:  35 % - Solving linear system
+   -  1.6313e-05           - out
+   -  1.6375e-05           - out
+   -  1.6437e-05           - out
+  66    1.65e-05     2.5e-07 out   67    2   67     2     -      0   397  0.00023        -
+---        Current Progress:  36 % - Solving linear system
+   -  1.6562e-05           - out
+   -  1.6625e-05           - out
+   -  1.6687e-05           - out
+  67   1.675e-05     2.5e-07 out   68    2   68     2     -      0   403  0.00022        -
+   -  1.6812e-05           - out
+   -  1.6875e-05           - out
+   -  1.6937e-05           - out
+  68     1.7e-05     2.5e-07 out   69    2   69     2     -      0   409  0.00021        -
+---        Current Progress:  37 % - Assembling residual
+---        Current Progress:  37 % - Solving linear system
+   -  1.7062e-05           - out
+   -  1.7125e-05           - out
+   -  1.7187e-05           - out
+  69   1.725e-05     2.5e-07 out   70    2   70     2     -      0   415  0.00021        -
+   -  1.7313e-05           - out
+   -  1.7375e-05           - out
+   -  1.7438e-05           - out
+  70    1.75e-05     2.5e-07 out   71    2   71     2     -      0   421  0.00024        -
+---        Current Progress:  38 % - Solving linear system
+   -  1.7562e-05           - out
+   -  1.7625e-05           - out
+   -  1.7687e-05           - out
+  71   1.775e-05     2.5e-07 out   72    2   72     2     -      0   427  0.00025        -
+---        Current Progress:  38 % - Assembling residual
+---        Current Progress:  38 % - Solving linear system
+   -  1.7812e-05           - out
+   -  1.7875e-05           - out
+   -  1.7937e-05           - out
+  72     1.8e-05     2.5e-07 out   73    2   73     2     -      0   433  0.00025        -
+---        Current Progress:  39 % - Solving linear system
+   -  1.8062e-05           - out
+   -  1.8125e-05           - out
+   -  1.8187e-05           - out
+  73   1.825e-05     2.5e-07 out   74    2   74     2     -      0   439  0.00025        -
+   -  1.8312e-05           - out
+   -  1.8375e-05           - out
+   -  1.8437e-05           - out
+  74    1.85e-05     2.5e-07 out   75    2   75     2     -      0   445  0.00024        -
+----       Current Progress:  40 % - Assembling residual
+Memory: 1356/1447 1675/1779
+----       Current Progress:  40 % - Solving linear system
+   -  1.8563e-05           - out
+   -  1.8625e-05           - out
+   -  1.8688e-05           - out
+  75   1.875e-05     2.5e-07 out   76    2   76     2     -      0   451  0.00024        -
+   -  1.8812e-05           - out
+   -  1.8875e-05           - out
+   -  1.8937e-05           - out
+  76     1.9e-05     2.5e-07 out   77    2   77     2     -      0   457  0.00023        -
+----       Current Progress:  41 % - Solving linear system
+   -  1.9062e-05           - out
+   -  1.9125e-05           - out
+   -  1.9187e-05           - out
+  77   1.925e-05     2.5e-07 out   78    2   78     2     -      0   463  0.00022        -
+----       Current Progress:  41 % - Assembling residual
+----       Current Progress:  41 % - Solving linear system
+   -  1.9312e-05           - out
+   -  1.9375e-05           - out
+   -  1.9437e-05           - out
+  78    1.95e-05     2.5e-07 out   79    2   79     2     -      0   469  0.00019        -
+----       Current Progress:  42 % - Solving linear system
+   -  1.9562e-05           - out
+   -  1.9625e-05           - out
+   -  1.9687e-05           - out
+  79   1.975e-05     2.5e-07 out   80    2   80     2     -      0   475  0.00019        -
+   -  1.9813e-05           - out
+   -  1.9875e-05           - out
+   -  1.9938e-05           - out
+  80       2e-05     2.5e-07 out   81    2   81     2     -      0   481  0.00022        -
+----       Current Progress:  43 % - Assembling residual
+Memory: 1356/1447 1671/1779
+----       Current Progress:  43 % - Solving linear system
+Memory: 1356/1447 1672/1779
+   -  2.0062e-05           - out
+   -  2.0125e-05           - out
+   -  2.0187e-05           - out
+  81   2.025e-05     2.5e-07 out   82    2   82     2     -      0   487  0.00023        -
+   -  2.0312e-05           - out
+   -  2.0375e-05           - out
+   -  2.0437e-05           - out
+  82    2.05e-05     2.5e-07 out   83    2   83     2     -      0   493  0.00023        -
+   -  2.0562e-05           - out
+   -  2.0625e-05           - out
+   -  2.0687e-05           - out
+  83   2.075e-05     2.5e-07 out   84    2   84     2     -      0   499  0.00023        -
+----       Current Progress:  44 % - Assembling residual
+Memory: 1356/1447 1668/1779
+----       Current Progress:  44 % - Solving linear system
+   -  2.0812e-05           - out
+   -  2.0875e-05           - out
+   -  2.0938e-05           - out
+  84     2.1e-05     2.5e-07 out   85    2   85     2     -      0   505  0.00023        -
+   -  2.1063e-05           - out
+   -  2.1125e-05           - out
+   -  2.1188e-05           - out
+  85   2.125e-05     2.5e-07 out   86    2   86     2     -      0   511  0.00022        -
+----       Current Progress:  45 % - Solving linear system
+   -  2.1312e-05           - out
+   -  2.1375e-05           - out
+   -  2.1437e-05           - out
+  86    2.15e-05     2.5e-07 out   87    2   87     2     -      0   517  0.00021        -
+----       Current Progress:  45 % - 
+----       Current Progress:  45 % - Solving linear system
+   -  2.1562e-05           - out
+   -  2.1625e-05           - out
+   -  2.1687e-05           - out
+  87   2.175e-05     2.5e-07 out   88    2   88     2     -      0   523  0.00018        -
+----       Current Progress:  46 % - Solving linear system
+   -  2.1812e-05           - out
+   -  2.1875e-05           - out
+   -  2.1937e-05           - out
+  88     2.2e-05     2.5e-07 out   89    2   89     2     -      0   529  0.00017        -
+   -  2.2062e-05           - out
+   -  2.2125e-05           - out
+   -  2.2188e-05           - out
+  89   2.225e-05     2.5e-07 out   90    2   90     2     -      0   535  0.00017        -
+----       Current Progress:  47 % - Assembling residual
+----       Current Progress:  47 % - Solving linear system
+   -  2.2313e-05           - out
+   -  2.2375e-05           - out
+   -  2.2437e-05           - out
+  90    2.25e-05     2.5e-07 out   91    2   91     2     -      0   541  0.00018        -
+   -  2.2562e-05           - out
+   -  2.2625e-05           - out
+   -  2.2687e-05           - out
+  91   2.275e-05     2.5e-07 out   92    2   92     2     -      0   547  0.00019        -
+----       Current Progress:  48 % - Solving linear system
+   -  2.2812e-05           - out
+   -  2.2875e-05           - out
+   -  2.2937e-05           - out
+  92     2.3e-05     2.5e-07 out   93    2   93     2     -      0   553  0.00019        -
+----       Current Progress:  48 % - Assembling residual
+----       Current Progress:  48 % - Solving linear system
+   -  2.3062e-05           - out
+   -  2.3125e-05           - out
+   -  2.3187e-05           - out
+  93   2.325e-05     2.5e-07 out   94    2   94     2     -      0   559  0.00019        -
+----       Current Progress:  49 % - Solving linear system
+   -  2.3312e-05           - out
+   -  2.3375e-05           - out
+   -  2.3438e-05           - out
+  94    2.35e-05     2.5e-07 out   95    2   95     2     -      0   565  0.00018        -
+   -  2.3563e-05           - out
+   -  2.3625e-05           - out
+   -  2.3687e-05           - out
+  95   2.375e-05     2.5e-07 out   96    2   96     2     -      0   571  0.00018        -
+-----      Current Progress:  50 % - Assembling residual
+-----      Current Progress:  50 % - Solving linear system
+   -  2.3812e-05           - out
+   -  2.3875e-05           - out
+   -  2.3937e-05           - out
+  96     2.4e-05     2.5e-07 out   97    2   97     2     -      0   577  0.00017        -
+   -  2.4062e-05           - out
+   -  2.4125e-05           - out
+   -  2.4187e-05           - out
+  97   2.425e-05     2.5e-07 out   98    2   98     2     -      0   583  0.00017        -
+-----      Current Progress:  51 % - Solving linear system
+   -  2.4312e-05           - out
+   -  2.4375e-05           - out
+   -  2.4437e-05           - out
+  98    2.45e-05     2.5e-07 out   99    2   99     2     -      0   589  0.00017        -
+-----      Current Progress:  51 % - Assembling residual
+-----      Current Progress:  51 % - Solving linear system
+   -  2.4562e-05           - out
+   -  2.4625e-05           - out
+   -  2.4688e-05           - out
+  99   2.475e-05     2.5e-07 out  100    2  100     2     -      0   595  0.00017        -
+-----      Current Progress:  52 % - Solving linear system
+   -  2.4813e-05           - out
+   -  2.4875e-05           - out
+   -  2.4937e-05           - out
+ 100     2.5e-05     2.5e-07 out  101    2  101     2     -      0   601  0.00017        -
+   -  2.5062e-05           - out
+   -  2.5125e-05           - out
+   -  2.5187e-05           - out
+ 101   2.525e-05     2.5e-07 out  102    2  102     2     -      0   607  0.00017        -
+-----      Current Progress:  53 % - 
+-----      Current Progress:  53 % - Solving linear system
+   -  2.5312e-05           - out
+   -  2.5375e-05           - out
+   -  2.5437e-05           - out
+ 102    2.55e-05     2.5e-07 out  103    2  103     2     -      0   613  0.00017        -
+   -  2.5562e-05           - out
+   -  2.5625e-05           - out
+   -  2.5687e-05           - out
+ 103   2.575e-05     2.5e-07 out  104    2  104     2     -      0   619  0.00017        -
+-----      Current Progress:  54 % - Solving linear system
+   -  2.5812e-05           - out
+   -  2.5875e-05           - out
+   -  2.5938e-05           - out
+ 104     2.6e-05     2.5e-07 out  105    2  105     2     -      0   625  0.00017        -
+-----      Current Progress:  54 % - Assembling residual
+-----      Current Progress:  54 % - Solving linear system
+   -  2.6062e-05           - out
+   -  2.6125e-05           - out
+   -  2.6187e-05           - out
+ 105   2.625e-05     2.5e-07 out  106    2  106     2     -      0   631  0.00016        -
+-----      Current Progress:  55 % - Solving linear system
+   -  2.6312e-05           - out
+   -  2.6375e-05           - out
+   -  2.6437e-05           - out
+ 106    2.65e-05     2.5e-07 out  107    2  107     2     -      0   637  0.00016        -
+   -  2.6562e-05           - out
+   -  2.6625e-05           - out
+   -  2.6687e-05           - out
+ 107   2.675e-05     2.5e-07 out  108    2  108     2     -      0   643  0.00017        -
+-----      Current Progress:  55 % - Assembling residual
+-----      Current Progress:  55 % - Solving linear system
+Memory: 1356/1447 1664/1779
+   -  2.6812e-05           - out
+   -  2.6875e-05           - out
+   -  2.6937e-05           - out
+ 108     2.7e-05     2.5e-07 out  109    2  109     2     -      0   649  0.00017        -
+-----      Current Progress:  56 % - Solving linear system
+   -  2.7062e-05           - out
+   -  2.7125e-05           - out
+   -  2.7188e-05           - out
+ 109   2.725e-05     2.5e-07 out  110    2  110     2     -      0   655  0.00017        -
+   -  2.7312e-05           - out
+   -  2.7375e-05           - out
+   -  2.7437e-05           - out
+ 110    2.75e-05     2.5e-07 out  111    2  111     2     -      0   661  0.00017        -
+-----      Current Progress:  57 % - Assembling residual
+Memory: 1356/1447 1660/1779
+-----      Current Progress:  57 % - 
+   -  2.7562e-05           - out
+   -  2.7625e-05           - out
+   -  2.7687e-05           - out
+ 111   2.775e-05     2.5e-07 out  112    2  112     2     -      0   667  0.00017        -
+-----      Current Progress:  57 % - Solving linear system
+   -  2.7812e-05           - out
+   -  2.7875e-05           - out
+   -  2.7937e-05           - out
+ 112     2.8e-05     2.5e-07 out  113    2  113     2     -      0   673  0.00017        -
+-----      Current Progress:  58 % - Solving linear system
+   -  2.8062e-05           - out
+   -  2.8125e-05           - out
+   -  2.8187e-05           - out
+ 113   2.825e-05     2.5e-07 out  114    2  114     2     -      0   679  0.00017        -
+-----      Current Progress:  58 % - Assembling residual
+-----      Current Progress:  58 % - Solving linear system
+Memory: 1352/1447 1655/1779
+   -  2.8313e-05           - out
+   -  2.8375e-05           - out
+   -  2.8438e-05           - out
+ 114    2.85e-05     2.5e-07 out  115    2  115     2     -      0   685  0.00017        -
+-----      Current Progress:  59 % - Solving linear system
+   -  2.8562e-05           - out
+   -  2.8625e-05           - out
+   -  2.8687e-05           - out
+ 115   2.875e-05     2.5e-07 out  116    2  116     2     -      0   691  0.00016        -
+   -  2.8812e-05           - out
+   -  2.8875e-05           - out
+   -  2.8937e-05           - out
+ 116     2.9e-05     2.5e-07 out  117    2  117     2     -      0   697  0.00016        -
+------     Current Progress:  60 % - Assembling residual
+Memory: 1354/1447 1657/1779
+------     Current Progress:  60 % - 
+   -  2.9062e-05           - out
+   -  2.9125e-05           - out
+   -  2.9187e-05           - out
+ 117   2.925e-05     2.5e-07 out  118    2  118     2     -      0   703  0.00016        -
+------     Current Progress:  60 % - Solving linear system
+   -  2.9312e-05           - out
+   -  2.9375e-05           - out
+   -  2.9437e-05           - out
+ 118    2.95e-05     2.5e-07 out  119    2  119     2     -      0   709  0.00016        -
+------     Current Progress:  61 % - Solving linear system
+   -  2.9563e-05           - out
+   -  2.9625e-05           - out
+   -  2.9687e-05           - out
+ 119   2.975e-05     2.5e-07 out  120    2  120     2     -      0   715  0.00017        -
+------     Current Progress:  61 % - 
+------     Current Progress:  61 % - Solving linear system
+   -  2.9812e-05           - out
+   -  2.9875e-05           - out
+   -  2.9937e-05           - out
+ 120       3e-05     2.5e-07 out  121    2  121     2     -      0   721  0.00017        -
+------     Current Progress:  62 % - Solving linear system
+   -  3.0062e-05           - out
+   -  3.0125e-05           - out
+   -  3.0187e-05           - out
+ 121   3.025e-05     2.5e-07 out  122    2  122     2     -      0   727  0.00018        -
+   -  3.0312e-05           - out
+   -  3.0375e-05           - out
+   -  3.0437e-05           - out
+ 122    3.05e-05     2.5e-07 out  123    2  123     2     -      0   733  0.00018        -
+------     Current Progress:  63 % - 
+------     Current Progress:  63 % - Solving linear system
+   -  3.0562e-05           - out
+   -  3.0625e-05           - out
+   -  3.0688e-05           - out
+ 123   3.075e-05     2.5e-07 out  124    2  124     2     -      0   739  0.00018        -
+   -  3.0812e-05           - out
+   -  3.0875e-05           - out
+   -  3.0937e-05           - out
+ 124     3.1e-05     2.5e-07 out  125    2  125     2     -      0   745  0.00018        -
+------     Current Progress:  64 % - Solving linear system
+   -  3.1062e-05           - out
+   -  3.1125e-05           - out
+   -  3.1187e-05           - out
+ 125   3.125e-05     2.5e-07 out  126    2  126     2     -      0   751  0.00017        -
+------     Current Progress:  64 % - Assembling residual
+------     Current Progress:  64 % - Solving linear system
+   -  3.1312e-05           - out
+   -  3.1375e-05           - out
+   -  3.1437e-05           - out
+ 126    3.15e-05     2.5e-07 out  127    2  127     2     -      0   757  0.00017        -
+------     Current Progress:  65 % - Solving linear system
+   -  3.1563e-05           - out
+   -  3.1625e-05           - out
+   -  3.1687e-05           - out
+ 127   3.175e-05     2.5e-07 out  128    2  128     2     -      0   763  0.00017        -
+   -  3.1813e-05           - out
+   -  3.1875e-05           - out
+   -  3.1937e-05           - out
+ 128     3.2e-05     2.5e-07 out  129    2  129     2     -      0   769  0.00017        -
+------     Current Progress:  66 % - Assembling residual
+------     Current Progress:  66 % - Solving linear system
+   -  3.2063e-05           - out
+   -  3.2125e-05           - out
+   -  3.2187e-05           - out
+ 129   3.225e-05     2.5e-07 out  130    2  130     2     -      0   775  0.00018        -
+   -  3.2312e-05           - out
+   -  3.2375e-05           - out
+   -  3.2437e-05           - out
+ 130    3.25e-05     2.5e-07 out  131    2  131     2     -      0   781  0.00019        -
+   -  3.2562e-05           - out
+   -  3.2625e-05           - out
+   -  3.2688e-05           - out
+ 131   3.275e-05     2.5e-07 out  132    2  132     2     -      0   787  0.00019        -
+------     Current Progress:  67 % - Assembling residual
+------     Current Progress:  67 % - Solving linear system
+   -  3.2812e-05           - out
+   -  3.2875e-05           - out
+   -  3.2938e-05           - out
+ 132     3.3e-05     2.5e-07 out  133    2  133     2     -      0   793   0.0002        -
+   -  3.3062e-05           - out
+   -  3.3125e-05           - out
+   -  3.3188e-05           - out
+ 133   3.325e-05     2.5e-07 out  134    2  134     2     -      0   799   0.0002        -
+------     Current Progress:  68 % - Solving linear system
+   -  3.3312e-05           - out
+   -  3.3375e-05           - out
+   -  3.3437e-05           - out
+ 134    3.35e-05     2.5e-07 out  135    2  135     2     -      0   805  0.00019        -
+------     Current Progress:  68 % - Assembling residual
+------     Current Progress:  68 % - Solving linear system
+   -  3.3562e-05           - out
+   -  3.3625e-05           - out
+   -  3.3687e-05           - out
+ 135   3.375e-05     2.5e-07 out  136    2  136     2     -      0   811  0.00019        -
+------     Current Progress:  69 % - Solving linear system
+   -  3.3812e-05           - out
+   -  3.3875e-05           - out
+   -  3.3937e-05           - out
+ 136     3.4e-05     2.5e-07 out  137    2  137     2     -      0   817  0.00018        -
+   -  3.4063e-05           - out
+   -  3.4125e-05           - out
+   -  3.4187e-05           - out
+ 137   3.425e-05     2.5e-07 out  138    2  138     2     -      0   823  0.00018        -
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Solving linear system
+   -  3.4313e-05           - out
+   -  3.4375e-05           - out
+   -  3.4437e-05           - out
+ 138    3.45e-05     2.5e-07 out  139    2  139     2     -      0   829  0.00019        -
+   -  3.4562e-05           - out
+   -  3.4625e-05           - out
+   -  3.4687e-05           - out
+ 139   3.475e-05     2.5e-07 out  140    2  140     2     -      0   835   0.0002        -
+-------    Current Progress:  71 % - Solving linear system
+   -  3.4812e-05           - out
+   -  3.4875e-05           - out
+   -  3.4937e-05           - out
+ 140     3.5e-05     2.5e-07 out  141    2  141     2     -      0   841  0.00021        -
+-------    Current Progress:  71 % - Assembling residual
+-------    Current Progress:  71 % - Solving linear system
+   -  3.5062e-05           - out
+   -  3.5125e-05           - out
+   -  3.5188e-05           - out
+ 141   3.525e-05     2.5e-07 out  142    2  142     2     -      0   847  0.00022        -
+-------    Current Progress:  72 % - Solving linear system
+   -  3.5312e-05           - out
+   -  3.5375e-05           - out
+   -  3.5438e-05           - out
+ 142    3.55e-05     2.5e-07 out  143    2  143     2     -      0   853  0.00022        -
+-------    Current Progress:  72 % - Assembling residual
+-------    Current Progress:  72 % - Solving linear system
+   -  3.5562e-05           - out
+   -  3.5625e-05           - out
+   -  3.5688e-05           - out
+ 143   3.575e-05     2.5e-07 out  144    2  144     2     -      0   859  0.00022        -
+-------    Current Progress:  73 % - Solving linear system
+   -  3.5812e-05           - out
+   -  3.5875e-05           - out
+   -  3.5937e-05           - out
+ 144     3.6e-05     2.5e-07 out  145    2  145     2     -      0   865  0.00021        -
+   -  3.6062e-05           - out
+   -  3.6125e-05           - out
+   -  3.6187e-05           - out
+ 145   3.625e-05     2.5e-07 out  146    2  146     2     -      0   871  0.00021        -
+-------    Current Progress:  74 % - Assembling residual
+-------    Current Progress:  74 % - Solving linear system
+   -  3.6313e-05           - out
+   -  3.6375e-05           - out
+   -  3.6437e-05           - out
+ 146    3.65e-05     2.5e-07 out  147    2  147     2     -      0   877   0.0002        -
+   -  3.6563e-05           - out
+   -  3.6625e-05           - out
+   -  3.6687e-05           - out
+ 147   3.675e-05     2.5e-07 out  148    2  148     2     -      0   883   0.0002        -
+-------    Current Progress:  75 % - Solving linear system
+   -  3.6813e-05           - out
+   -  3.6875e-05           - out
+   -  3.6937e-05           - out
+ 148     3.7e-05     2.5e-07 out  149    2  149     2     -      0   889  0.00021        -
+-------    Current Progress:  75 % - Assembling residual
+-------    Current Progress:  75 % - Solving linear system
+   -  3.7062e-05           - out
+   -  3.7125e-05           - out
+   -  3.7187e-05           - out
+ 149   3.725e-05     2.5e-07 out  150    2  150     2     -      0   895  0.00023        -
+-------    Current Progress:  76 % - Solving linear system
+   -  3.7312e-05           - out
+   -  3.7375e-05           - out
+   -  3.7437e-05           - out
+ 150    3.75e-05     2.5e-07 out  151    2  151     2     -      0   901  0.00023        -
+-------    Current Progress:  76 % - Assembling residual
+-------    Current Progress:  76 % - Solving linear system
+   -  3.7562e-05           - out
+   -  3.7625e-05           - out
+   -  3.7688e-05           - out
+ 151   3.775e-05     2.5e-07 out  152    2  152     2     -      0   907  0.00024        -
+-------    Current Progress:  77 % - Solving linear system
+   -  3.7812e-05           - out
+   -  3.7875e-05           - out
+   -  3.7938e-05           - out
+ 152     3.8e-05     2.5e-07 out  153    2  153     2     -      0   913  0.00024        -
+-------    Current Progress:  77 % - 
+   -  3.8062e-05           - out
+   -  3.8125e-05           - out
+   -  3.8187e-05           - out
+ 153   3.825e-05     2.5e-07 out  154    2  154     2     -      0   919  0.00023        -
+-------    Current Progress:  77 % - Solving linear system
+   -  3.8312e-05           - out
+   -  3.8375e-05           - out
+   -  3.8437e-05           - out
+ 154    3.85e-05     2.5e-07 out  155    2  155     2     -      0   925  0.00023        -
+-------    Current Progress:  78 % - Solving linear system
+   -  3.8562e-05           - out
+   -  3.8625e-05           - out
+   -  3.8687e-05           - out
+ 155   3.875e-05     2.5e-07 out  156    2  156     2     -      0   931  0.00022        -
+-------    Current Progress:  78 % - Assembling residual
+-------    Current Progress:  78 % - Solving linear system
+   -  3.8813e-05           - out
+   -  3.8875e-05           - out
+   -  3.8937e-05           - out
+ 156     3.9e-05     2.5e-07 out  157    2  157     2     -      0   937  0.00022        -
+-------    Current Progress:  79 % - Solving linear system
+   -  3.9063e-05           - out
+   -  3.9125e-05           - out
+   -  3.9187e-05           - out
+ 157   3.925e-05     2.5e-07 out  158    2  158     2     -      0   943  0.00023        -
+   -  3.9313e-05           - out
+   -  3.9375e-05           - out
+   -  3.9437e-05           - out
+ 158    3.95e-05     2.5e-07 out  159    2  159     2     -      0   949  0.00024        -
+--------   Current Progress:  80 % - Assembling residual
+--------   Current Progress:  80 % - Solving linear system
+   -  3.9562e-05           - out
+   -  3.9625e-05           - out
+   -  3.9687e-05           - out
+ 159   3.975e-05     2.5e-07 out  160    2  160     2     -      0   955  0.00025        -
+   -  3.9812e-05           - out
+   -  3.9875e-05           - out
+   -  3.9937e-05           - out
+ 160       4e-05     2.5e-07 out  161    2  161     2     -      0   961  0.00025        -
+--------   Current Progress:  81 % - Assembling residual
+--------   Current Progress:  81 % - Solving linear system
+   -  4.0062e-05           - out
+   -  4.0125e-05           - out
+   -  4.0188e-05           - out
+ 161   4.025e-05     2.5e-07 out  162    2  162     2     -      0   967  0.00025        -
+   -  4.0312e-05           - out
+   -  4.0375e-05           - out
+   -  4.0438e-05           - out
+ 162    4.05e-05     2.5e-07 out  163    2  163     2     -      0   973  0.00024        -
+--------   Current Progress:  82 % - Solving linear system
+--------   Current Progress:  82 % - 
+   -  4.0562e-05           - out
+   -  4.0625e-05           - out
+   -  4.0687e-05           - out
+ 163   4.075e-05     2.5e-07 out  164    2  164     2     -      0   979  0.00024        -
+--------   Current Progress:  82 % - Solving linear system
+   -  4.0812e-05           - out
+   -  4.0875e-05           - out
+   -  4.0937e-05           - out
+ 164     4.1e-05     2.5e-07 out  165    2  165     2     -      0   985  0.00023        -
+--------   Current Progress:  83 % - Solving linear system
+   -  4.1062e-05           - out
+   -  4.1125e-05           - out
+   -  4.1187e-05           - out
+ 165   4.125e-05     2.5e-07 out  166    2  166     2     -      0   991  0.00023        -
+--------   Current Progress:  83 % - Assembling residual
+--------   Current Progress:  83 % - Solving linear system
+   -  4.1313e-05           - out
+   -  4.1375e-05           - out
+   -  4.1437e-05           - out
+ 166    4.15e-05     2.5e-07 out  167    2  167     2     -      0   997  0.00024        -
+--------   Current Progress:  84 % - Solving linear system
+   -  4.1563e-05           - out
+   -  4.1625e-05           - out
+   -  4.1687e-05           - out
+ 167   4.175e-05     2.5e-07 out  168    2  168     2     -      0  1003  0.00025        -
+   -  4.1812e-05           - out
+   -  4.1875e-05           - out
+   -  4.1937e-05           - out
+ 168     4.2e-05     2.5e-07 out  169    2  169     2     -      0  1009  0.00026        -
+--------   Current Progress:  85 % - Assembling residual
+--------   Current Progress:  85 % - Solving linear system
+   -  4.2062e-05           - out
+   -  4.2125e-05           - out
+   -  4.2187e-05           - out
+ 169   4.225e-05     2.5e-07 out  170    2  170     2     -      0  1015  0.00026        -
+   -  4.2312e-05           - out
+   -  4.2375e-05           - out
+   -  4.2437e-05           - out
+ 170    4.25e-05     2.5e-07 out  171    2  171     2     -      0  1021  0.00026        -
+--------   Current Progress:  86 % - Assembling residual
+--------   Current Progress:  86 % - Solving linear system
+   -  4.2562e-05           - out
+   -  4.2625e-05           - out
+   -  4.2688e-05           - out
+ 171   4.275e-05     2.5e-07 out  172    2  172     2     -      0  1027  0.00025        -
+   -  4.2812e-05           - out
+   -  4.2875e-05           - out
+   -  4.2938e-05           - out
+ 172     4.3e-05     2.5e-07 out  173    2  173     2     -      0  1033  0.00024        -
+--------   Current Progress:  87 % - Solving linear system
+   -  4.3062e-05           - out
+   -  4.3125e-05           - out
+   -  4.3187e-05           - out
+ 173   4.325e-05     2.5e-07 out  174    2  174     2     -      0  1039  0.00023        -
+--------   Current Progress:  87 % - Assembling residual
+--------   Current Progress:  87 % - Solving linear system
+   -  4.3312e-05           - out
+   -  4.3375e-05           - out
+   -  4.3437e-05           - out
+ 174    4.35e-05     2.5e-07 out  175    2  175     2     -      0  1045  0.00022        -
+--------   Current Progress:  88 % - Solving linear system
+   -  4.3562e-05           - out
+   -  4.3625e-05           - out
+   -  4.3687e-05           - out
+ 175   4.375e-05     2.5e-07 out  176    2  176     2     -      0  1051  0.00023        -
+   -  4.3813e-05           - out
+   -  4.3875e-05           - out
+   -  4.3937e-05           - out
+ 176     4.4e-05     2.5e-07 out  177    2  177     2     -      0  1057  0.00025        -
+--------   Current Progress:  89 % - Assembling residual
+--------   Current Progress:  89 % - Solving linear system
+   -  4.4063e-05           - out
+   -  4.4125e-05           - out
+   -  4.4187e-05           - out
+ 177   4.425e-05     2.5e-07 out  178    2  178     2     -      0  1063  0.00027        -
+   -  4.4312e-05           - out
+   -  4.4375e-05           - out
+   -  4.4437e-05           - out
+ 178    4.45e-05     2.5e-07 out  179    2  179     2     -      0  1069  0.00027        -
+--------   Current Progress:  89 % - Assembling residual
+Memory: 1354/1447 1681/1779
+--------   Current Progress:  89 % - Solving linear system
+   -  4.4562e-05           - out
+   -  4.4625e-05           - out
+   -  4.4687e-05           - out
+ 179   4.475e-05     2.5e-07 out  180    2  180     2     -      0  1075  0.00027        -
+---------  Current Progress:  90 % - Solving linear system
+   -  4.4812e-05           - out
+   -  4.4875e-05           - out
+   -  4.4938e-05           - out
+ 180     4.5e-05     2.5e-07 out  181    2  181     2     -      0  1081  0.00026        -
+---------  Current Progress:  90 % - 
+Memory: 1354/1447 1673/1779
+   -  4.5062e-05           - out
+   -  4.5125e-05           - out
+   -  4.5188e-05           - out
+ 181   4.525e-05     2.5e-07 out  182    2  182     2     -      0  1087  0.00025        -
+---------  Current Progress:  91 % - Solving linear system
+Memory: 1354/1447 1665/1779
+   -  4.5312e-05           - out
+   -  4.5375e-05           - out
+   -  4.5437e-05           - out
+ 182    4.55e-05     2.5e-07 out  183    2  183     2     -      0  1093  0.00024        -
+   -  4.5562e-05           - out
+   -  4.5625e-05           - out
+   -  4.5687e-05           - out
+ 183   4.575e-05     2.5e-07 out  184    2  184     2     -      0  1099  0.00022        -
+---------  Current Progress:  92 % - Assembling residual
+Memory: 1354/1447 1661/1779
+---------  Current Progress:  92 % - Solving linear system
+   -  4.5812e-05           - out
+   -  4.5875e-05           - out
+   -  4.5937e-05           - out
+ 184     4.6e-05     2.5e-07 out  185    2  185     2     -      0  1105  0.00021        -
+   -  4.6062e-05           - out
+   -  4.6125e-05           - out
+   -  4.6187e-05           - out
+ 185   4.625e-05     2.5e-07 out  186    2  186     2     -      0  1111  0.00022        -
+---------  Current Progress:  93 % - Solving linear system
+Memory: 1354/1447 1657/1779
+   -  4.6313e-05           - out
+   -  4.6375e-05           - out
+   -  4.6437e-05           - out
+ 186    4.65e-05     2.5e-07 out  187    2  187     2     -      0  1117  0.00025        -
+---------  Current Progress:  93 % - Assembling residual
+---------  Current Progress:  93 % - Solving linear system
+Memory: 1355/1447 1659/1779
+   -  4.6563e-05           - out
+   -  4.6625e-05           - out
+   -  4.6687e-05           - out
+ 187   4.675e-05     2.5e-07 out  188    2  188     2     -      0  1123  0.00027        -
+---------  Current Progress:  94 % - Solving linear system
+   -  4.6812e-05           - out
+   -  4.6875e-05           - out
+   -  4.6937e-05           - out
+ 188     4.7e-05     2.5e-07 out  189    2  189     2     -      0  1129  0.00028        -
+---------  Current Progress:  94 % - Assembling residual
+---------  Current Progress:  94 % - Solving linear system
+   -  4.7062e-05           - out
+   -  4.7125e-05           - out
+   -  4.7187e-05           - out
+ 189   4.725e-05     2.5e-07 out  190    2  190     2     -      0  1135  0.00028        -
+---------  Current Progress:  95 % - Solving linear system
+   -  4.7312e-05           - out
+   -  4.7375e-05           - out
+   -  4.7438e-05           - out
+ 190    4.75e-05     2.5e-07 out  191    2  191     2     -      0  1141  0.00027        -
+   -  4.7562e-05           - out
+   -  4.7625e-05           - out
+   -  4.7688e-05           - out
+ 191   4.775e-05     2.5e-07 out  192    2  192     2     -      0  1147  0.00025        -
+---------  Current Progress:  96 % - Assembling residual
+---------  Current Progress:  96 % - Solving linear system
+   -  4.7812e-05           - out
+   -  4.7875e-05           - out
+   -  4.7937e-05           - out
+ 192     4.8e-05     2.5e-07 out  193    2  193     2     -      0  1153  0.00023        -
+   -  4.8062e-05           - out
+   -  4.8125e-05           - out
+   -  4.8187e-05           - out
+ 193   4.825e-05     2.5e-07 out  194    2  194     2     -      0  1159  0.00021        -
+---------  Current Progress:  97 % - Assembling residual
+Memory: 1356/1447 1691/1779
+---------  Current Progress:  97 % - Solving linear system
+Memory: 1355/1447 1683/1779
+   -  4.8312e-05           - out
+   -  4.8375e-05           - out
+   -  4.8437e-05           - out
+ 194    4.85e-05     2.5e-07 out  195    2  195     2     -      0  1165  0.00019        -
+   -  4.8562e-05           - out
+   -  4.8625e-05           - out
+   -  4.8687e-05           - out
+ 195   4.875e-05     2.5e-07 out  196    2  196     2     -      0  1171   0.0002        -
+---------  Current Progress:  98 % - Solving linear system
+Memory: 1356/1447 1675/1779
+   -  4.8813e-05           - out
+   -  4.8875e-05           - out
+   -  4.8937e-05           - out
+ 196     4.9e-05     2.5e-07 out  197    2  197     2     -      0  1177  0.00023        -
+---------  Current Progress:  98 % - Assembling residual
+---------  Current Progress:  98 % - Solving linear system
+   -  4.9062e-05           - out
+   -  4.9125e-05           - out
+   -  4.9187e-05           - out
+ 197   4.925e-05     2.5e-07 out  198    2  198     2     -      0  1183  0.00025        -
+---------  Current Progress:  99 % - Solving linear system
+   -  4.9312e-05           - out
+   -  4.9375e-05           - out
+   -  4.9437e-05           - out
+ 198    4.95e-05     2.5e-07 out  199    2  199     2     -      0  1189  0.00026        -
+---------  Current Progress:  99 % - Assembling residual
+Memory: 1356/1447 1671/1779
+---------  Current Progress:  99 % - Solving linear system
+Memory: 1356/1447 1667/1779
+   -  4.9562e-05           - out
+   -  4.9625e-05           - out
+   -  4.9687e-05           - out
+ 199   4.975e-05     2.5e-07 out  200    2  200     2     -      0  1195  0.00026        -
+---------- Current Progress: 100 % - Solving linear system
+   -  4.9812e-05           - out
+   -  4.9875e-05           - out
+   -  4.9938e-05           - out
+ 200       5e-05     2.5e-07 out  201    2  201     2     -      0  1201  0.00026        -
+---------- Current Progress: 100 % - 
+Memory: 1337/1447 1648/1779
+Solution time: 71 s. (1 minute, 11 seconds)
+Physical memory: 1.45 GB
+Virtual memory: 1.78 GB
+Ended at Dec 20, 2026, 2:14:46 AM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 83 s.
+Total time: 83 s.

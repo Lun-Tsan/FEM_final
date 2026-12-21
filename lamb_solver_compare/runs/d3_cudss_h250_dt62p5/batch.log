@@ -1,0 +1,139 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 06:26:02 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\d3_cudss_h250_dt62p5\Lamb_d3_cudss_h250_dt62p5.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 540/543 599/604
+           Current Progress:   0 % - Block 1
+Memory: 551/551 609/609
+           Current Progress:   2 % - Block 2
+Memory: 558/560 612/617
+           Current Progress:   4 % - Block 3
+           Current Progress:   6 % - Block 4
+           Current Progress:   8 % - Block 5
+-          Current Progress:  10 % - Block 6
+-          Current Progress:  12 % - Block 7
+-          Current Progress:  13 % - Block 8
+-          Current Progress:  15 % - Block 9
+-          Current Progress:  17 % - Block 10
+-          Current Progress:  19 % - Block 11
+--         Current Progress:  21 % - Block 12
+--         Current Progress:  23 % - Block 13
+--         Current Progress:  25 % - Block 14
+--         Current Progress:  27 % - Block 15
+--         Current Progress:  29 % - Block 16
+---        Current Progress:  31 % - Block 17
+---        Current Progress:  33 % - Block 18
+---        Current Progress:  35 % - Block 19
+---        Current Progress:  37 % - Block 20
+---        Current Progress:  38 % - Block 21
+Memory: 559/560 612/617
+----       Current Progress:  40 % - Block 22
+----       Current Progress:  42 % - Block 23
+----       Current Progress:  44 % - Block 24
+----       Current Progress:  46 % - Block 25
+----       Current Progress:  48 % - Block 26
+-----      Current Progress:  50 % - Block 27
+-----      Current Progress:  52 % - Block 28
+-----      Current Progress:  54 % - Block 29
+-----      Current Progress:  56 % - Block 30
+-----      Current Progress:  58 % - Block 31
+------     Current Progress:  60 % - Block 32
+------     Current Progress:  62 % - Block 33
+------     Current Progress:  63 % - Block 34
+------     Current Progress:  65 % - Block 35
+------     Current Progress:  67 % - Block 36
+------     Current Progress:  69 % - Block 37
+-------    Current Progress:  71 % - Block 38
+-------    Current Progress:  73 % - Block 39
+-------    Current Progress:  75 % - Block 40
+-------    Current Progress:  77 % - Block 41
+-------    Current Progress:  79 % - Block 42
+--------   Current Progress:  81 % - Form Union
+--------   Current Progress:  81 % - Performing Boolean operation
+Memory: 563/563 617/617
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 567/567 618/618
+           Current Progress:   0 % - Mapped 1
+Memory: 835/843 881/888
+Number of vertex elements: 32
+Number of edge elements: 2080
+-          Current Progress:  18 % - Finalizing mesh
+Memory: 855/855 900/902
+-          Current Progress:  18 % - Swept 1
+-----      Current Progress:  58 % - Finalizing mesh
+Memory: 901/901 946/946
+Number of vertex elements: 64
+Number of edge elements: 4256
+Number of boundary elements: 73440
+Number of elements: 100800
+Minimum element quality: 1
+-----      Current Progress:  59 % - Finalizing mesh
+Memory: 917/919 966/969
+-----      Current Progress:  59 % - Swept 2
+Memory: 918/919 966/969
+---------  Current Progress:  95 % - Meshing destination faces
+Memory: 951/956 1014/1019
+Number of vertex elements: 96
+Number of edge elements: 6400
+Number of boundary elements: 111200
+Number of elements: 168000
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 986/991 1055/1059
+----       Current Progress:  47 % - Generating equations
+Memory: 1016/1026 1084/1093
+------     Current Progress:  60 % - Generating equations
+Memory: 1025/1037 1094/1104
+-----      Current Progress:  54 % - Generating equations
+Memory: 1040/1049 1108/1118
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 20, 2026, 6:26:10 AM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 1035/1050 1103/1119
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 1055/1097 1119/1159
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 1199/1456 1257/1555
+Time: 2 s.
+Physical memory: 1.46 GB
+Virtual memory: 1.55 GB
+Ended at Dec 20, 2026, 6:26:12 AM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 6:26:12 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 1487/1567 1541/1627
+Solution time: 0 s.
+Physical memory: 1.57 GB
+Virtual memory: 1.63 GB
+Ended at Dec 20, 2026, 6:26:13 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 6:26:13 AM.
+Time-dependent solver (Generalized alpha)
+           Current Progress:   4 % - Time-Dependent Solver 1
+Memory: 1677/1677 1913/1913
+Number of degrees of freedom solved for: 2338833 (plus 3 internal DOFs).
+GPU device 0: NVIDIA GeForce RTX 4070 Ti SUPER (15.99 GB)
+Using cuDSS.
+           Current Progress:   4 % - Assembling sparsity pattern
+Memory: 2661/2862 3058/3250
+           Current Progress:   4 % - Assembling matrices
+Memory: 9532/9968 9996/10437
+           Current Progress:   4 % - 
+Memory: 9969/11577 10403/12018
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.00076
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail   LinErr   LinRes
+   -           0           - out
+           Current Progress:   4 % - Matrix factorization
+Memory: 7186/11577 8560/12018

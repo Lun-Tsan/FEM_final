@@ -1,0 +1,10 @@
+method,label,formulation,time_integration,element,integration_rule,mass_matrix,linear_system,preconditioner,operator_storage,status
+direct,"Implicit, MUMPS",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,"sparse direct, MUMPS",-,assembled sparse matrix,run
+pardiso,"Implicit, PARDISO",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,"sparse direct, PARDISO",-,assembled sparse matrix,run
+cudss,"Implicit, cuDSS (GPU)",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,"sparse direct, cuDSS on the GPU",-,assembled sparse matrix,run
+amg,"Implicit, CG + AMG",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,conjugate gradients,algebraic multigrid,assembled sparse matrix,run
+cg,"Implicit, CG, no preconditioner, assembled",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,conjugate gradients,none,assembled sparse matrix,"planned control, no runs yet"
+mf,"Implicit, CG, no preconditioner, matrix-free",displacement,"implicit generalized-alpha, rho_inf 0.75",quadratic serendipity,full (default),consistent,conjugate gradients,none,matrix-free,run
+cg1,"Explicit, linear, lumped mass",displacement,explicit Verlet at the stability limit,linear,reduced (interface default per the manual; not recorded),lumped,none,-,residual evaluation only,run
+cg1c,"Explicit, linear, consistent mass",displacement,explicit Verlet at the stability limit,linear,reduced (interface default per the manual; not recorded),consistent,mass-matrix solve every step,-,residual evaluation and assembled mass matrix,run
+dg4,"Explicit, quartic dG, RK4","velocity and strain, first order",explicit Runge-Kutta 4,quartic discontinuous Galerkin,dG quadrature (default),element-local,none,-,residual evaluation only,run

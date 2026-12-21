@@ -1,0 +1,16 @@
+﻿{
+    "case":  "p_direct_h2000_dt500",
+    "cfg":  "method=imp_direct;h=2000e-6;dt=500e-9;tend=100e-6;notch=0",
+    "np":  "",
+    "start":  "2026-12-20T00:44:18",
+    "wall_s":  13.64,
+    "exit":  0,
+    "peak_ws_mb":  922.8,
+    "peak_paged_mb":  968.2,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  64,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

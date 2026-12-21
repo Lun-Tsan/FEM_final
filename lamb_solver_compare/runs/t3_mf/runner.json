@@ -1,0 +1,16 @@
+﻿{
+    "case":  "t3_mf",
+    "cfg":  "method=imp_mf;h=2e-3;dt=0.5e-6;tend=3e-6;notch=0",
+    "np":  "",
+    "start":  "2026-12-20T00:43:39",
+    "wall_s":  19.34,
+    "exit":  0,
+    "peak_ws_mb":  1053.2,
+    "peak_paged_mb":  1125.9,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  64.6,
+    "template":  "LambPlate3D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

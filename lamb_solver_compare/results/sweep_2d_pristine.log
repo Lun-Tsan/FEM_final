@@ -1,0 +1,30 @@
+﻿2026-12-20T00:44:16  start, 31 cases
+2026-12-20T00:44:32  p_direct_h2000_dt500: exit 0, wall 13.64 s, peak working set 922.8 MB, peak private 968.2 MB
+2026-12-20T00:44:49  p_amg_h2000_dt500: exit 0, wall 14.05 s, peak working set 924.6 MB, peak private 995.6 MB
+2026-12-20T00:45:15  p_mf_h2000_dt500: exit 0, wall 23.45 s, peak working set 901.9 MB, peak private 952.1 MB
+2026-12-20T00:45:31  p_direct_h1000_dt250: exit 0, wall 13.6 s, peak working set 1024.6 MB, peak private 1100.1 MB
+2026-12-20T00:45:49  p_amg_h1000_dt250: exit 0, wall 15.26 s, peak working set 1008.9 MB, peak private 1079.1 MB
+2026-12-20T00:46:16  p_mf_h1000_dt250: exit 0, wall 24.02 s, peak working set 911.5 MB, peak private 965.6 MB
+2026-12-20T00:46:34  p_direct_h500_dt125: exit 0, wall 16.16 s, peak working set 925 MB, peak private 1025.3 MB
+2026-12-20T00:46:55  p_amg_h500_dt125: exit 0, wall 18.01 s, peak working set 937.8 MB, peak private 1016.9 MB
+2026-12-20T00:47:28  p_mf_h500_dt125: exit 0, wall 30.52 s, peak working set 914.3 MB, peak private 984.7 MB
+2026-12-20T00:48:20  p_amg_h250_dt62p5: exit 0, wall 49.2 s, peak working set 1083.4 MB, peak private 1142.2 MB
+2026-12-20T00:49:52  p_mf_h250_dt62p5: exit 0, wall 90.25 s, peak working set 953 MB, peak private 1048.5 MB
+2026-12-20T00:54:32  p_amg_h125_dt31p25: exit 0, wall 277.1 s, peak working set 1297.5 MB, peak private 1353.1 MB
+2026-12-20T00:54:50  p_direct_h250_dt500: exit 0, wall 15.66 s, peak working set 986.1 MB, peak private 1263.3 MB
+2026-12-20T00:55:11  p_direct_h250_dt250: exit 0, wall 17.92 s, peak working set 980.2 MB, peak private 1209.4 MB
+2026-12-20T00:55:35  p_direct_h250_dt125: exit 0, wall 21.84 s, peak working set 988.4 MB, peak private 1235.1 MB
+2026-12-20T00:56:27  p_direct_h250_dt31p25: exit 0, wall 49.39 s, peak working set 1033.5 MB, peak private 1312.5 MB
+2026-12-20T00:56:42  p_cg1_h500: exit 0, wall 12.89 s, peak working set 815.8 MB, peak private 860.6 MB
+2026-12-20T00:56:59  p_cg1_h250: exit 0, wall 14.59 s, peak working set 842 MB, peak private 896.9 MB
+2026-12-20T00:57:24  p_cg1_h125: exit 0, wall 22.34 s, peak working set 840.5 MB, peak private 903.2 MB
+2026-12-20T00:58:33  p_cg1_h62p5: exit 0, wall 66.34 s, peak working set 934.4 MB, peak private 978.6 MB
+2026-12-20T01:05:48  p_cg1_h31p25: exit 0, wall 431.95 s, peak working set 1135.7 MB, peak private 1184.5 MB
+2026-12-20T01:06:10  p_cg1c_h250: exit 0, wall 19.46 s, peak working set 826.3 MB, peak private 884.5 MB
+2026-12-20T01:07:14  p_cg1c_h125: exit 0, wall 61.89 s, peak working set 833.1 MB, peak private 1062.2 MB
+2026-12-20T01:11:09  p_cg1c_h62p5: exit 0, wall 232.38 s, peak working set 980 MB, peak private 1322.6 MB
+2026-12-20T01:11:50  p_dg4_h4000: exit 0, wall 38.76 s, peak working set 684.1 MB, peak private 735.6 MB
+2026-12-20T01:12:40  p_dg4_h2000: exit 0, wall 47.07 s, peak working set 742.7 MB, peak private 811.2 MB
+2026-12-20T01:13:49  p_dg4_h1000: exit 0, wall 66.66 s, peak working set 735 MB, peak private 807.3 MB
+2026-12-20T01:30:48  p_dg4_h250: exit 0, wall 1015.94 s, peak working set 915.1 MB, peak private 970.4 MB
+2026-12-20T01:30:48  end

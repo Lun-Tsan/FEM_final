@@ -1,0 +1,2278 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 02:49:04 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\d3_mf_h500_dt125\Lamb_d3_mf_h500_dt125.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 541/544 595/597
+           Current Progress:   0 % - Block 1
+Memory: 510/544 562/597
+           Current Progress:   2 % - Block 2
+Memory: 521/544 570/597
+           Current Progress:   4 % - Block 3
+           Current Progress:   6 % - Block 4
+           Current Progress:   8 % - Block 5
+Memory: 523/544 573/597
+-          Current Progress:  10 % - Block 6
+Memory: 525/544 574/597
+-          Current Progress:  12 % - Block 7
+Memory: 526/544 577/597
+-          Current Progress:  13 % - Block 8
+Memory: 529/544 578/597
+-          Current Progress:  15 % - Block 9
+Memory: 527/544 576/597
+-          Current Progress:  17 % - Block 10
+-          Current Progress:  19 % - Block 11
+--         Current Progress:  21 % - Block 12
+Memory: 528/544 577/597
+--         Current Progress:  23 % - Block 13
+--         Current Progress:  25 % - Block 14
+Memory: 512/544 562/597
+--         Current Progress:  27 % - Block 15
+Memory: 513/544 563/597
+--         Current Progress:  29 % - Block 16
+---        Current Progress:  31 % - Block 17
+---        Current Progress:  33 % - Block 18
+---        Current Progress:  35 % - Block 19
+---        Current Progress:  37 % - Block 20
+Memory: 514/544 563/597
+---        Current Progress:  38 % - Block 21
+Memory: 514/544 564/597
+----       Current Progress:  40 % - Block 22
+Memory: 515/544 565/597
+----       Current Progress:  42 % - Block 23
+----       Current Progress:  44 % - Block 24
+Memory: 516/544 565/597
+----       Current Progress:  46 % - Block 25
+Memory: 516/544 566/597
+----       Current Progress:  48 % - Block 26
+Memory: 517/544 566/597
+-----      Current Progress:  50 % - Block 27
+-----      Current Progress:  52 % - Block 28
+Memory: 518/544 567/597
+-----      Current Progress:  54 % - Block 29
+-----      Current Progress:  56 % - Block 30
+-----      Current Progress:  58 % - Block 31
+------     Current Progress:  60 % - Block 32
+------     Current Progress:  62 % - Block 33
+------     Current Progress:  63 % - Block 34
+------     Current Progress:  65 % - Block 35
+------     Current Progress:  67 % - Block 36
+------     Current Progress:  69 % - Block 37
+-------    Current Progress:  71 % - Block 38
+-------    Current Progress:  73 % - Block 39
+-------    Current Progress:  75 % - Block 40
+-------    Current Progress:  77 % - Block 41
+Memory: 519/544 567/597
+-------    Current Progress:  79 % - Block 42
+--------   Current Progress:  81 % - Form Union
+--------   Current Progress:  81 % - Performing Boolean operation
+Memory: 523/544 572/597
+---------- Current Progress: 100 % - Updating selections
+Memory: 523/544 573/597
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 528/544 575/597
+           Current Progress:   0 % - Mapped 1
+Memory: 829/850 874/896
+Number of vertex elements: 32
+Number of edge elements: 1040
+-          Current Progress:  18 % - Finalizing mesh
+Memory: 839/850 886/896
+-          Current Progress:  18 % - Swept 1
+Number of vertex elements: 64
+Number of edge elements: 2144
+Number of boundary elements: 18880
+Number of elements: 16800
+Minimum element quality: 1
+-----      Current Progress:  59 % - Finalizing mesh
+Memory: 852/852 911/911
+-----      Current Progress:  59 % - Swept 2
+Number of vertex elements: 96
+Number of edge elements: 3216
+Number of boundary elements: 28320
+Number of elements: 25200
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 871/872 936/937
+----       Current Progress:  47 % - Generating equations
+Memory: 911/934 977/1001
+------     Current Progress:  60 % - Generating equations
+Memory: 915/934 981/1001
+---        Current Progress:  39 % - Generating equations
+Memory: 928/953 993/1018
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 20, 2026, 2:49:13 AM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 946/954 1009/1018
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 1015/1015 1070/1070
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 1009/1057 1061/1122
+Time: 1 s.
+Physical memory: 1.06 GB
+Virtual memory: 1.12 GB
+Ended at Dec 20, 2026, 2:49:15 AM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 2:49:15 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 1066/1068 1122/1134
+Solution time: 0 s.
+Physical memory: 1.07 GB
+Virtual memory: 1.13 GB
+Ended at Dec 20, 2026, 2:49:15 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 2:49:15 AM.
+Time-dependent solver (Generalized alpha)
+Number of degrees of freedom solved for: 384621 (plus 3 internal DOFs).
+           Current Progress:   4 % - Assembling residual
+Memory: 1437/1450 1488/1505
+Symmetry detection has been postponed.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.00076
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail LinIt   LinErr   LinRes
+   -           0           - out
+           Current Progress:   4 % - 
+Memory: 1622/1623 1671/1683
+Symmetry detection has been postponed.
+           Current Progress:   4 % - Assembling residual
+Memory: 1674/1674 1723/1723
+           Current Progress:   4 % - 
+Memory: 1546/1677 1593/1727
+   -    6.25e-08           - out
+   1    1.25e-07    1.25e-07 out    1    2    1     2     -      0    96  0.00089        -
+           Current Progress:   4 % - Assembling residual
+Memory: 1694/1694 1755/1759
+   -   1.875e-07           - out
+   2     2.5e-07    1.25e-07 out    2    2    2     2     -      0   192  0.00095        -
+           Current Progress:   5 % - Assembling residual
+Memory: 1719/1722 1776/1778
+           Current Progress:   5 % - 
+Memory: 1696/1741 1754/1808
+   -   3.125e-07           - out
+   3    3.75e-07    1.25e-07 out    3    2    3     2     -      0   289  0.00092        -
+           Current Progress:   5 % - Assembling residual
+           Current Progress:   5 % - 
+Memory: 1705/1741 1747/1808
+           Current Progress:   5 % - Assembling residual
+   -   4.375e-07           - out
+   4       5e-07    1.25e-07 out    4    2    4     2     -      0   387  0.00088        -
+           Current Progress:   5 % - 
+Memory: 1713/1741 1788/1808
+           Current Progress:   5 % - Assembling residual
+           Current Progress:   5 % - 
+           Current Progress:   5 % - Assembling residual
+   -   5.625e-07           - out
+   5    6.25e-07    1.25e-07 out    5    2    5     2     -      0   484  0.00099        -
+           Current Progress:   5 % - 
+Memory: 1705/1741 1752/1808
+   -   6.875e-07           - out
+   6     7.5e-07    1.25e-07 out    6    2    6     2     -      0   581  0.00097        -
+           Current Progress:   6 % - Assembling residual
+Memory: 1714/1741 1760/1808
+           Current Progress:   6 % - 
+Memory: 1713/1741 1764/1808
+           Current Progress:   6 % - Assembling residual
+   -   8.125e-07           - out
+   7    8.75e-07    1.25e-07 out    7    2    7     2     -      0   678  0.00097        -
+   -   9.375e-07           - out
+   8       1e-06    1.25e-07 out    8    2    8     2     -      0   775  0.00096        -
+           Current Progress:   6 % - 
+Memory: 1710/1741 1761/1808
+   -  1.0625e-06           - out
+   9   1.125e-06    1.25e-07 out    9    2    9     2     -      0   872  0.00096        -
+           Current Progress:   6 % - Assembling residual
+Memory: 1721/1741 1785/1808
+   -  1.1875e-06           - out
+   -    1.25e-06           - out
+  10    1.25e-06    1.25e-07       10    2   10     2     -      0   969  0.00096        -
+           Current Progress:   7 % - Assembling residual
+Memory: 1714/1741 1765/1808
+           Current Progress:   7 % - 
+Memory: 1710/1741 1753/1808
+           Current Progress:   7 % - Assembling residual
+Memory: 1706/1741 1749/1808
+           Current Progress:   7 % - 
+   -  1.3125e-06           - out
+   -   1.375e-06           - out
+  11   1.375e-06    1.25e-07       11    2   11     2     -      0  1066  0.00097        -
+           Current Progress:   7 % - Assembling residual
+Memory: 1718/1741 1777/1808
+   -  1.4375e-06           - out
+   -     1.5e-06           - out
+  12     1.5e-06    1.25e-07       12    2   12     2     -      0  1163  0.00099        -
+           Current Progress:   7 % - 
+Memory: 1714/1741 1757/1808
+           Current Progress:   7 % - Assembling residual
+   -  1.5625e-06           - out
+   -   1.625e-06           - out
+  13   1.625e-06    1.25e-07       13    2   13     2     -      0  1261  0.00093        -
+           Current Progress:   7 % - 
+Memory: 1710/1741 1769/1808
+           Current Progress:   7 % - Assembling residual
+           Current Progress:   7 % - 
+Memory: 1706/1741 1765/1808
+           Current Progress:   7 % - Assembling residual
+           Current Progress:   7 % - Solving linear system
+Memory: 1720/1741 1766/1808
+   -  1.6875e-06           - out
+   -    1.75e-06           - out
+  14    1.75e-06    1.25e-07       15    2   15     2     -      0  1362  0.00073        -
+           Current Progress:   8 % - Assembling residual
+Memory: 1722/1741 1766/1808
+   -  1.8125e-06           - out
+   -   1.875e-06           - out
+  15   1.875e-06    1.25e-07       17    2   17     2     -      0  1477  0.00096        -
+   -  1.9375e-06           - out
+   -       2e-06           - out
+  16       2e-06    1.25e-07       19    2   19     2     -      0  1596  0.00097        -
+           Current Progress:   8 % - 
+Memory: 1710/1741 1758/1808
+           Current Progress:   8 % - Assembling residual
+   -  2.0625e-06           - out
+   -   2.125e-06           - out
+  17   2.125e-06    1.25e-07       21    2   21     2     -      0  1719    0.001        -
+   -  2.1875e-06           - out
+   -    2.25e-06           - out
+  18    2.25e-06    1.25e-07       23    2   23     2     -      0  1844  0.00094        -
+           Current Progress:   9 % - Assembling residual
+Memory: 1719/1741 1802/1808
+           Current Progress:   9 % - 
+Memory: 1718/1741 1798/1808
+           Current Progress:   9 % - Assembling residual
+   -  2.3125e-06           - out
+   -   2.375e-06           - out
+  19   2.375e-06    1.25e-07       25    2   25     2     -      0  1971  0.00094        -
+           Current Progress:   9 % - 
+Memory: 1710/1741 1773/1808
+           Current Progress:   9 % - Assembling residual
+           Current Progress:   9 % - 
+Memory: 1707/1741 1765/1808
+   -  2.4375e-06           - out
+   -     2.5e-06           - out
+  20     2.5e-06    1.25e-07       27    2   27     2     -      0  2100  0.00095        -
+           Current Progress:   9 % - Assembling residual
+           Current Progress:   9 % - 
+Memory: 1719/1741 1778/1808
+   -  2.5625e-06           - out
+   -   2.625e-06           - out
+  21   2.625e-06    1.25e-07       29    2   29     2     -      0  2225  0.00093        -
+           Current Progress:   9 % - Assembling residual
+Memory: 1726/1741 1778/1808
+           Current Progress:   9 % - 
+           Current Progress:   9 % - Assembling residual
+Memory: 1718/1741 1770/1808
+           Current Progress:   9 % - 
+           Current Progress:   9 % - Assembling residual
+           Current Progress:   9 % - 
+Memory: 1719/1741 1766/1808
+   -  2.6875e-06           - out
+   -    2.75e-06           - out
+  22    2.75e-06    1.25e-07       31    2   31     2     -      0  2327  0.00097        -
+           Current Progress:   9 % - Assembling residual
+Memory: 1734/1741 1779/1808
+           Current Progress:   9 % - 
+Memory: 1730/1741 1775/1808
+           Current Progress:   9 % - Assembling residual
+   -  2.8125e-06           - out
+   -   2.875e-06           - out
+  23   2.875e-06    1.25e-07       33    2   33     2     -      0  2451  0.00093        -
+-          Current Progress:  10 % - Assembling residual
+Memory: 1735/1741 1795/1808
+-          Current Progress:  10 % - 
+Memory: 1736/1741 1787/1808
+-          Current Progress:  10 % - Assembling residual
+   -  2.9375e-06           - out
+   -       3e-06           - out
+  24       3e-06    1.25e-07       35    2   35     2     -      0  2578   0.0009        -
+-          Current Progress:  10 % - 
+Memory: 1734/1741 1779/1808
+-          Current Progress:  10 % - Assembling residual
+-          Current Progress:  10 % - 
+-          Current Progress:  10 % - Assembling residual
+-          Current Progress:  10 % - 
+-          Current Progress:  10 % - Assembling residual
+-          Current Progress:  10 % - 
+Memory: 1732/1741 1803/1808
+-          Current Progress:  10 % - Assembling residual
+   -  3.0625e-06           - out
+   -   3.125e-06           - out
+  25   3.125e-06    1.25e-07       37    2   37     2     -      0  2705  0.00094        -
+-          Current Progress:  10 % - 
+Memory: 1730/1741 1787/1808
+-          Current Progress:  10 % - Assembling residual
+   -  3.1875e-06           - out
+   -    3.25e-06           - out
+  26    3.25e-06    1.25e-07       39    2   39     2     -      0  2832  0.00099        -
+-          Current Progress:  10 % - 
+Memory: 1739/1741 1787/1808
+-          Current Progress:  10 % - Assembling residual
+-          Current Progress:  10 % - 
+Memory: 1731/1741 1779/1808
+-          Current Progress:  10 % - Assembling residual
+   -  3.3125e-06           - out
+   -   3.375e-06           - out
+  27   3.375e-06    1.25e-07       41    2   41     2     -      0  2960   0.0009        -
+-          Current Progress:  11 % - Assembling residual
+Memory: 1739/1741 1783/1808
+-          Current Progress:  11 % - 
+Memory: 1735/1741 1779/1808
+-          Current Progress:  11 % - Assembling residual
+   -  3.4375e-06           - out
+   -     3.5e-06           - out
+  28     3.5e-06    1.25e-07       43    2   43     2     -      0  3088  0.00094        -
+   -  3.5625e-06           - out
+   -   3.625e-06           - out
+  29   3.625e-06    1.25e-07       45    2   45     2     -      0  3216  0.00096        -
+   -  3.6875e-06           - out
+   -    3.75e-06           - out
+  30    3.75e-06    1.25e-07       47    2   47     2     -      0  3344  0.00097        -
+   -  3.8125e-06           - out
+   -   3.875e-06           - out
+  31   3.875e-06    1.25e-07       49    2   49     2     -      0  3472  0.00096        -
+-          Current Progress:  12 % - Assembling residual
+Memory: 1739/1741 1795/1808
+   -  3.9375e-06           - out
+   -       4e-06           - out
+  32       4e-06    1.25e-07       51    2   51     2     -      0  3600   0.0009        -
+-          Current Progress:  12 % - 
+-          Current Progress:  12 % - Assembling residual
+   -  4.0625e-06           - out
+   -   4.125e-06           - out
+  33   4.125e-06    1.25e-07       53    2   53     2     -      0  3725  0.00098        -
+   -  4.1875e-06           - out
+  34    4.25e-06    1.25e-07 out   55    2   55     2     -      0  3837  0.00099        -
+-          Current Progress:  12 % - 
+Memory: 1739/1741 1783/1808
+-          Current Progress:  12 % - Assembling residual
+   -  4.3125e-06           - out
+  35   4.375e-06    1.25e-07 out   57    2   57     2     -      0  3965   0.0009        -
+-          Current Progress:  13 % - Assembling residual
+Memory: 1739/1741 1791/1808
+-          Current Progress:  13 % - 
+Memory: 1736/1741 1783/1808
+-          Current Progress:  13 % - Assembling residual
+   -  4.4375e-06           - out
+  36     4.5e-06    1.25e-07 out   59    2   59     2     -      0  4096  0.00094        -
+-          Current Progress:  13 % - 
+Memory: 1735/1741 1791/1808
+-          Current Progress:  13 % - Assembling residual
+   -  4.5625e-06           - out
+  37   4.625e-06    1.25e-07 out   61    2   61     2     -      0  4229  0.00093        -
+-          Current Progress:  13 % - 
+Memory: 1739/1741 1783/1808
+-          Current Progress:  13 % - Assembling residual
+   -  4.6875e-06           - out
+  38    4.75e-06    1.25e-07 out   63    2   63     2     -      0  4365  0.00095        -
+-          Current Progress:  13 % - 
+Memory: 1735/1741 1787/1808
+-          Current Progress:  13 % - Assembling residual
+-          Current Progress:  13 % - 
+Memory: 1731/1741 1775/1808
+   -  4.8125e-06           - out
+  39   4.875e-06    1.25e-07 out   65    2   65     2     -      0  4503  0.00094        -
+-          Current Progress:  14 % - Assembling residual
+Memory: 1739/1741 1807/1808
+-          Current Progress:  14 % - 
+Memory: 1736/1741 1799/1808
+-          Current Progress:  14 % - Assembling residual
+   -  4.9375e-06           - out
+  40       5e-06    1.25e-07 out   67    2   67     2     -      0  4642  0.00096        -
+   -  5.0625e-06           - out
+  41   5.125e-06    1.25e-07 out   69    2   69     2     -      0  4780    0.001        -
+-          Current Progress:  14 % - 
+Memory: 1735/1741 1787/1808
+-          Current Progress:  14 % - Assembling residual
+Memory: 1739/1741 1787/1808
+   -  5.1875e-06           - out
+  42    5.25e-06    1.25e-07 out   71    2   71     2     -      0  4917    0.001        -
+   -  5.3125e-06           - out
+  43   5.375e-06    1.25e-07 out   73    2   73     2     -      0  5054  0.00095        -
+-          Current Progress:  15 % - Assembling residual
+Memory: 1739/1741 1795/1808
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+Memory: 1735/1741 1791/1808
+-          Current Progress:  15 % - Assembling residual
+   -  5.4375e-06           - out
+  44     5.5e-06    1.25e-07 out   75    2   75     2     -      0  5190  0.00099        -
+-          Current Progress:  15 % - 
+Memory: 1718/1741 1774/1811
+-          Current Progress:  15 % - Assembling residual
+   -  5.5625e-06           - out
+  45   5.625e-06    1.25e-07 out   77    2   77     2     -      0  5326  0.00095        -
+   -  5.6875e-06           - out
+  46    5.75e-06    1.25e-07 out   79    2   79     2     -      0  5461  0.00097        -
+-          Current Progress:  15 % - 
+Memory: 1726/1741 1770/1811
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+   -  5.8125e-06           - out
+  47   5.875e-06    1.25e-07 out   81    2   81     2     -      0  5595  0.00095        -
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+-          Current Progress:  15 % - 
+-          Current Progress:  15 % - Assembling residual
+   -  5.9375e-06           - out
+  48       6e-06    1.25e-07 out   83    2   83     2     -      0  5728  0.00091        -
+-          Current Progress:  16 % - Assembling residual
+   -  6.0625e-06           - out
+  49   6.125e-06    1.25e-07 out   85    2   85     2     -      0  5857  0.00096        -
+-          Current Progress:  16 % - 
+-          Current Progress:  16 % - Assembling residual
+   -  6.1875e-06           - out
+  50    6.25e-06    1.25e-07 out   87    2   87     2     -      0  5972  0.00094        -
+-          Current Progress:  16 % - 
+-          Current Progress:  16 % - Assembling residual
+-          Current Progress:  16 % - 
+   -  6.3125e-06           - out
+  51   6.375e-06    1.25e-07 out   89    2   89     2     -      0  6099  0.00094        -
+-          Current Progress:  16 % - Assembling residual
+Memory: 1731/1741 1774/1811
+-          Current Progress:  16 % - 
+   -  6.4375e-06           - out
+  52     6.5e-06    1.25e-07 out   91    2   91     2     -      0  6231  0.00096        -
+-          Current Progress:  17 % - Assembling residual
+   -  6.5625e-06           - out
+  53   6.625e-06    1.25e-07 out   93    2   93     2     -      0  6364  0.00092        -
+   -  6.6875e-06           - out
+  54    6.75e-06    1.25e-07 out   95    2   95     2     -      0  6497  0.00096        -
+-          Current Progress:  17 % - 
+-          Current Progress:  17 % - Assembling residual
+   -  6.8125e-06           - out
+  55   6.875e-06    1.25e-07 out   97    2   97     2     -      0  6630    0.001        -
+-          Current Progress:  17 % - 
+   -  6.9375e-06           - out
+  56       7e-06    1.25e-07 out   99    2   99     2     -      0  6765  0.00096        -
+-          Current Progress:  18 % - Assembling residual
+-          Current Progress:  18 % - 
+   -  7.0625e-06           - out
+  57   7.125e-06    1.25e-07 out  101    2  101     2     -      0  6902  0.00088        -
+-          Current Progress:  18 % - Assembling residual
+-          Current Progress:  18 % - 
+Memory: 1727/1741 1770/1811
+-          Current Progress:  18 % - Assembling residual
+   -  7.1875e-06           - out
+  58    7.25e-06    1.25e-07 out  103    2  103     2     -      0  7040  0.00093        -
+-          Current Progress:  18 % - 
+Memory: 1727/1741 1778/1811
+-          Current Progress:  18 % - Assembling residual
+-          Current Progress:  18 % - 
+Memory: 1727/1741 1770/1811
+-          Current Progress:  18 % - Assembling residual
+-          Current Progress:  18 % - 
+   -  7.3125e-06           - out
+  59   7.375e-06    1.25e-07 out  105    2  105     2     -      0  7179  0.00097        -
+-          Current Progress:  18 % - Assembling residual
+Memory: 1731/1741 1786/1811
+-          Current Progress:  18 % - 
+Memory: 1727/1741 1782/1811
+-          Current Progress:  18 % - Assembling residual
+   -  7.4375e-06           - out
+  60     7.5e-06    1.25e-07 out  107    2  107     2     -      0  7319  0.00099        -
+-          Current Progress:  19 % - Assembling residual
+Memory: 1731/1741 1778/1811
+   -  7.5625e-06           - out
+  61   7.625e-06    1.25e-07 out  109    2  109     2     -      0  7459    0.001        -
+   -  7.6875e-06           - out
+  62    7.75e-06    1.25e-07 out  111    2  111     2     -      0  7599  0.00098        -
+-          Current Progress:  19 % - 
+Memory: 1729/1741 1782/1811
+-          Current Progress:  19 % - Assembling residual
+   -  7.8125e-06           - out
+  63   7.875e-06    1.25e-07 out  113    2  113     2     -      0  7738  0.00099        -
+   -  7.9375e-06           - out
+  64       8e-06    1.25e-07 out  115    2  115     2     -      0  7876  0.00099        -
+--         Current Progress:  20 % - Assembling residual
+Memory: 1731/1741 1782/1811
+--         Current Progress:  20 % - 
+--         Current Progress:  20 % - Assembling residual
+--         Current Progress:  20 % - 
+Memory: 1728/1741 1774/1811
+--         Current Progress:  20 % - Assembling residual
+   -  8.0625e-06           - out
+  65   8.125e-06    1.25e-07 out  117    2  117     2     -      0  8014  0.00097        -
+--         Current Progress:  20 % - 
+Memory: 1728/1741 1786/1811
+--         Current Progress:  20 % - Assembling residual
+Memory: 1731/1741 1782/1811
+--         Current Progress:  20 % - 
+Memory: 1727/1741 1778/1811
+--         Current Progress:  20 % - Assembling residual
+   -  8.1875e-06           - out
+  66    8.25e-06    1.25e-07 out  119    2  119     2     -      0  8152  0.00097        -
+--         Current Progress:  20 % - 
+Memory: 1727/1741 1770/1811
+--         Current Progress:  20 % - Assembling residual
+   -  8.3125e-06           - out
+  67   8.375e-06    1.25e-07 out  121    2  121     2     -      0  8290  0.00097        -
+   -  8.4375e-06           - out
+  68     8.5e-06    1.25e-07 out  123    2  123     2     -      0  8427  0.00099        -
+--         Current Progress:  21 % - 
+Memory: 1729/1741 1782/1811
+--         Current Progress:  21 % - Assembling residual
+Memory: 1731/1741 1782/1811
+--         Current Progress:  21 % - 
+Memory: 1727/1741 1778/1811
+--         Current Progress:  21 % - Assembling residual
+--         Current Progress:  21 % - 
+Memory: 1728/1741 1774/1811
+--         Current Progress:  21 % - Assembling residual
+   -  8.5625e-06           - out
+  69   8.625e-06    1.25e-07 out  125    2  125     2     -      0  8561  0.00095        -
+   -  8.6875e-06           - out
+  70    8.75e-06    1.25e-07 out  127    2  127     2     -      0  8676  0.00093        -
+   -  8.8125e-06           - out
+  71   8.875e-06    1.25e-07 out  129    2  129     2     -      0  8808  0.00099        -
+   -  8.9375e-06           - out
+  72       9e-06    1.25e-07 out  131    2  131     2     -      0  8944    0.001        -
+--         Current Progress:  21 % - 
+Memory: 1743/1747 1795/1811
+--         Current Progress:  21 % - Assembling residual
+--         Current Progress:  21 % - 
+--         Current Progress:  21 % - Assembling residual
+   -  9.0625e-06           - out
+  73   9.125e-06    1.25e-07 out  133    2  133     2     -      0  9079  0.00099        -
+--         Current Progress:  22 % - Assembling residual
+Memory: 1747/1747 1791/1811
+--         Current Progress:  22 % - 
+--         Current Progress:  22 % - Assembling residual
+--         Current Progress:  22 % - 
+--         Current Progress:  22 % - Assembling residual
+--         Current Progress:  22 % - 
+Memory: 1743/1747 1787/1811
+--         Current Progress:  22 % - Assembling residual
+   -  9.1875e-06           - out
+  74    9.25e-06    1.25e-07 out  135    2  135     2     -      0  9214  0.00098        -
+--         Current Progress:  22 % - 
+Memory: 1739/1747 1811/1835
+--         Current Progress:  22 % - Assembling residual
+   -  9.3125e-06           - out
+  75   9.375e-06    1.25e-07 out  137    2  137     2     -      0  9350  0.00097        -
+   -  9.4375e-06           - out
+  76     9.5e-06    1.25e-07 out  139    2  139     2     -      0  9487  0.00093        -
+   -  9.5625e-06           - out
+  77   9.625e-06    1.25e-07 out  141    2  141     2     -      0  9625  0.00095        -
+--         Current Progress:  23 % - Assembling residual
+Memory: 1751/1751 1807/1835
+--         Current Progress:  23 % - 
+Memory: 1747/1751 1803/1835
+--         Current Progress:  23 % - Assembling residual
+--         Current Progress:  23 % - 
+--         Current Progress:  23 % - Assembling residual
+--         Current Progress:  23 % - 
+Memory: 1744/1751 1792/1835
+   -  9.6875e-06           - out
+  78    9.75e-06    1.25e-07 out  143    2  143     2     -      0  9764  0.00096        -
+--         Current Progress:  23 % - Assembling residual
+Memory: 1749/1751 1828/1840
+   -  9.8125e-06           - out
+  79   9.875e-06    1.25e-07 out  145    2  145     2     -      0  9904  0.00099        -
+   -  9.9375e-06           - out
+  80       1e-05    1.25e-07 out  147    2  147     2     -      0 10045  0.00097        -
+--         Current Progress:  23 % - 
+Memory: 1752/1752 1820/1840
+--         Current Progress:  23 % - Assembling residual
+--         Current Progress:  23 % - 
+--         Current Progress:  23 % - Assembling residual
+   -  1.0062e-05           - out
+  81  1.0125e-05    1.25e-07 out  149    2  149     2     -      0 10186  0.00097        -
+--         Current Progress:  24 % - Assembling residual
+Memory: 1752/1752 1816/1840
+   -  1.0188e-05           - out
+  82   1.025e-05    1.25e-07 out  151    2  151     2     -      0 10327  0.00095        -
+   -  1.0312e-05           - out
+  83  1.0375e-05    1.25e-07 out  153    2  153     2     -      0 10468  0.00093        -
+   -  1.0437e-05           - out
+  84    1.05e-05    1.25e-07 out  155    2  155     2     -      0 10608  0.00098        -
+--         Current Progress:  24 % - 
+Memory: 1751/1752 1820/1840
+--         Current Progress:  24 % - Assembling residual
+   -  1.0562e-05           - out
+  85  1.0625e-05    1.25e-07 out  157    2  157     2     -      0 10747  0.00099        -
+--         Current Progress:  25 % - Assembling residual
+Memory: 1752/1752 1820/1840
+   -  1.0687e-05           - out
+  86   1.075e-05    1.25e-07 out  159    2  159     2     -      0 10885  0.00099        -
+   -  1.0813e-05           - out
+  87  1.0875e-05    1.25e-07 out  161    2  161     2     -      0 11023  0.00099        -
+   -  1.0937e-05           - out
+  88     1.1e-05    1.25e-07 out  163    2  163     2     -      0 11162  0.00098        -
+--         Current Progress:  25 % - 
+Memory: 1748/1752 1796/1840
+   -  1.1062e-05           - out
+  89  1.1125e-05    1.25e-07 out  165    2  165     2     -      0 11301  0.00098        -
+--         Current Progress:  26 % - Assembling residual
+Memory: 1752/1752 1796/1840
+--         Current Progress:  26 % - 
+--         Current Progress:  26 % - Assembling residual
+   -  1.1187e-05           - out
+  90   1.125e-05    1.25e-07 out  167    2  167     2     -      0 11434  0.00094        -
+--         Current Progress:  26 % - 
+Memory: 1750/1752 1800/1840
+--         Current Progress:  26 % - Assembling residual
+--         Current Progress:  26 % - 
+Memory: 1748/1752 1796/1840
+   -  1.1312e-05           - out
+  91  1.1375e-05    1.25e-07 out  169    2  169     2     -      0 11562  0.00087        -
+--         Current Progress:  26 % - Assembling residual
+Memory: 1752/1752 1796/1840
+   -  1.1438e-05           - out
+  92    1.15e-05    1.25e-07 out  171    2  171     2     -      0 11699  0.00099        -
+--         Current Progress:  26 % - 
+Memory: 1752/1752 1800/1840
+--         Current Progress:  26 % - Assembling residual
+   -  1.1562e-05           - out
+  93  1.1625e-05    1.25e-07 out  173    2  173     2     -      0 11836   0.0009        -
+   -  1.1687e-05           - out
+  94   1.175e-05    1.25e-07 out  175    2  175     2     -      0 11973  0.00088        -
+--         Current Progress:  27 % - Assembling residual
+Memory: 1750/1752 1812/1840
+   -  1.1812e-05           - out
+  95  1.1875e-05    1.25e-07 out  177    2  177     2     -      0 12110  0.00094        -
+--         Current Progress:  27 % - 
+Memory: 1752/1752 1796/1840
+--         Current Progress:  27 % - Assembling residual
+--         Current Progress:  27 % - 
+--         Current Progress:  27 % - Assembling residual
+   -  1.1937e-05           - out
+  96     1.2e-05    1.25e-07 out  179    2  179     2     -      0 12248  0.00095        -
+--         Current Progress:  27 % - 
+Memory: 1754/1754 1798/1840
+--         Current Progress:  27 % - Assembling residual
+--         Current Progress:  27 % - 
+--         Current Progress:  27 % - Assembling residual
+   -  1.2063e-05           - out
+  97  1.2125e-05    1.25e-07 out  181    2  181     2     -      0 12387  0.00094        -
+--         Current Progress:  27 % - 
+Memory: 1750/1754 1794/1840
+--         Current Progress:  27 % - Assembling residual
+   -  1.2187e-05           - out
+  98   1.225e-05    1.25e-07 out  183    2  183     2     -      0 12527  0.00096        -
+--         Current Progress:  28 % - Assembling residual
+Memory: 1754/1754 1806/1840
+   -  1.2312e-05           - out
+  99  1.2375e-05    1.25e-07 out  185    2  185     2     -      0 12668  0.00095        -
+--         Current Progress:  28 % - 
+Memory: 1755/1755 1810/1840
+--         Current Progress:  28 % - Assembling residual
+   -  1.2437e-05           - out
+ 100    1.25e-05    1.25e-07 out  187    2  187     2     -      0 12809  0.00098        -
+--         Current Progress:  28 % - 
+Memory: 1754/1755 1798/1840
+--         Current Progress:  28 % - Assembling residual
+   -  1.2562e-05           - out
+ 101  1.2625e-05    1.25e-07 out  189    2  189     2     -      0 12950  0.00099        -
+--         Current Progress:  28 % - 
+--         Current Progress:  28 % - Assembling residual
+   -  1.2688e-05           - out
+ 102   1.275e-05    1.25e-07 out  191    2  191     2     -      0 13091  0.00098        -
+--         Current Progress:  29 % - Assembling residual
+--         Current Progress:  29 % - 
+--         Current Progress:  29 % - Assembling residual
+   -  1.2812e-05           - out
+ 103  1.2875e-05    1.25e-07 out  193    2  193     2     -      0 13232  0.00096        -
+--         Current Progress:  29 % - 
+--         Current Progress:  29 % - Assembling residual
+   -  1.2937e-05           - out
+ 104     1.3e-05    1.25e-07 out  195    2  195     2     -      0 13373  0.00094        -
+--         Current Progress:  29 % - 
+Memory: 1766/1766 1810/1840
+--         Current Progress:  29 % - Assembling residual
+   -  1.3062e-05           - out
+ 105  1.3125e-05    1.25e-07 out  197    2  197     2     -      0 13514  0.00092        -
+--         Current Progress:  29 % - 
+   -  1.3187e-05           - out
+ 106   1.325e-05    1.25e-07 out  199    2  199     2     -      0 13654  0.00098        -
+---        Current Progress:  30 % - Assembling residual
+---        Current Progress:  30 % - 
+---        Current Progress:  30 % - Assembling residual
+   -  1.3313e-05           - out
+ 107  1.3375e-05    1.25e-07 out  201    2  201     2     -      0 13793  0.00099        -
+   -  1.3437e-05           - out
+ 108    1.35e-05    1.25e-07 out  203    2  203     2     -      0 13932  0.00099        -
+   -  1.3562e-05           - out
+ 109  1.3625e-05    1.25e-07 out  205    2  205     2     -      0 14072    0.001        -
+   -  1.3687e-05           - out
+ 110   1.375e-05    1.25e-07 out  207    2  207     2     -      0 14211  0.00097        -
+---        Current Progress:  31 % - Assembling residual
+---        Current Progress:  31 % - 
+Memory: 1765/1766 1834/1840
+---        Current Progress:  31 % - Assembling residual
+---        Current Progress:  31 % - 
+   -  1.3812e-05           - out
+ 111  1.3875e-05    1.25e-07 out  209    2  209     2     -      0 14336   0.0009        -
+---        Current Progress:  31 % - Assembling residual
+Memory: 1766/1766 1834/1840
+---        Current Progress:  31 % - 
+Memory: 1762/1766 1830/1840
+---        Current Progress:  31 % - Assembling residual
+   -  1.3937e-05           - out
+ 112     1.4e-05    1.25e-07 out  211    2  211     2     -      0 14474  0.00093        -
+---        Current Progress:  31 % - 
+Memory: 1765/1766 1822/1840
+---        Current Progress:  31 % - Assembling residual
+Memory: 1766/1766 1822/1840
+---        Current Progress:  31 % - 
+Memory: 1762/1766 1818/1840
+---        Current Progress:  31 % - Assembling residual
+   -  1.4062e-05           - out
+ 113  1.4125e-05    1.25e-07 out  213    2  213     2     -      0 14612  0.00097        -
+---        Current Progress:  31 % - 
+Memory: 1762/1766 1814/1840
+---        Current Progress:  31 % - Assembling residual
+Memory: 1758/1766 1810/1840
+   -  1.4187e-05           - out
+ 114   1.425e-05    1.25e-07 out  215    2  215     2     -      0 14749  0.00098        -
+---        Current Progress:  32 % - Assembling residual
+Memory: 1766/1766 1810/1840
+---        Current Progress:  32 % - 
+Memory: 1762/1766 1806/1840
+---        Current Progress:  32 % - Assembling residual
+   -  1.4312e-05           - out
+ 115  1.4375e-05    1.25e-07 out  217    2  217     2     -      0 14887  0.00095        -
+   -  1.4437e-05           - out
+ 116    1.45e-05    1.25e-07 out  219    2  219     2     -      0 15026  0.00093        -
+   -  1.4562e-05           - out
+ 117  1.4625e-05    1.25e-07 out  221    2  221     2     -      0 15165  0.00098        -
+   -  1.4687e-05           - out
+ 118   1.475e-05    1.25e-07 out  223    2  223     2     -      0 15305  0.00099        -
+---        Current Progress:  32 % - 
+Memory: 1758/1766 1814/1840
+---        Current Progress:  32 % - Assembling residual
+   -  1.4812e-05           - out
+ 119  1.4875e-05    1.25e-07 out  225    2  225     2     -      0 15446  0.00095        -
+---        Current Progress:  33 % - Assembling residual
+Memory: 1761/1768 1805/1840
+---        Current Progress:  33 % - 
+Memory: 1761/1769 1809/1840
+---        Current Progress:  33 % - Assembling residual
+---        Current Progress:  33 % - 
+Memory: 1764/1769 1833/1841
+   -  1.4937e-05           - out
+ 120     1.5e-05    1.25e-07 out  227    2  227     2     -      0 15587  0.00098        -
+---        Current Progress:  33 % - Assembling residual
+Memory: 1769/1769 1833/1841
+   -  1.5062e-05           - out
+ 121  1.5125e-05    1.25e-07 out  229    2  229     2     -      0 15728  0.00099        -
+---        Current Progress:  33 % - 
+Memory: 1765/1769 1817/1841
+---        Current Progress:  33 % - Assembling residual
+Memory: 1768/1769 1817/1841
+   -  1.5187e-05           - out
+ 122   1.525e-05    1.25e-07 out  231    2  231     2     -      0 15869  0.00098        -
+   -  1.5312e-05           - out
+ 123  1.5375e-05    1.25e-07 out  233    2  233     2     -      0 16010  0.00098        -
+---        Current Progress:  34 % - Assembling residual
+Memory: 1769/1769 1813/1841
+---        Current Progress:  34 % - 
+---        Current Progress:  34 % - Assembling residual
+   -  1.5437e-05           - out
+ 124    1.55e-05    1.25e-07 out  235    2  235     2     -      0 16151  0.00096        -
+---        Current Progress:  34 % - 
+---        Current Progress:  34 % - Assembling residual
+   -  1.5562e-05           - out
+ 125  1.5625e-05    1.25e-07 out  237    2  237     2     -      0 16292  0.00094        -
+---        Current Progress:  34 % - 
+---        Current Progress:  34 % - Assembling residual
+   -  1.5687e-05           - out
+ 126   1.575e-05    1.25e-07 out  239    2  239     2     -      0 16433  0.00092        -
+   -  1.5812e-05           - out
+ 127  1.5875e-05    1.25e-07 out  241    2  241     2     -      0 16573  0.00099        -
+---        Current Progress:  35 % - Assembling residual
+---        Current Progress:  35 % - 
+---        Current Progress:  35 % - Assembling residual
+   -  1.5937e-05           - out
+ 128     1.6e-05    1.25e-07 out  243    2  243     2     -      0 16713  0.00099        -
+---        Current Progress:  35 % - 
+---        Current Progress:  35 % - Assembling residual
+   -  1.6063e-05           - out
+ 129  1.6125e-05    1.25e-07 out  245    2  245     2     -      0 16854  0.00095        -
+   -  1.6188e-05           - out
+ 130   1.625e-05    1.25e-07 out  247    2  247     2     -      0 16995  0.00099        -
+---        Current Progress:  35 % - Solving linear system
+---        Current Progress:  35 % - Assembling residual
+---        Current Progress:  35 % - 
+---        Current Progress:  35 % - Assembling residual
+   -  1.6313e-05           - out
+ 131  1.6375e-05    1.25e-07 out  249    2  249     2     -      0 17136  0.00091        -
+---        Current Progress:  36 % - Assembling residual
+   -  1.6437e-05           - out
+ 132    1.65e-05    1.25e-07 out  251    2  251     2     -      0 17277  0.00098        -
+---        Current Progress:  36 % - 
+Memory: 1765/1769 1817/1841
+---        Current Progress:  36 % - Assembling residual
+---        Current Progress:  36 % - 
+---        Current Progress:  36 % - Assembling residual
+---        Current Progress:  36 % - 
+---        Current Progress:  36 % - Assembling residual
+   -  1.6562e-05           - out
+ 133  1.6625e-05    1.25e-07 out  253    2  253     2     -      0 17418    0.001        -
+---        Current Progress:  36 % - 
+Memory: 1765/1769 1833/1841
+---        Current Progress:  36 % - Assembling residual
+   -  1.6687e-05           - out
+ 134   1.675e-05    1.25e-07 out  255    2  255     2     -      0 17559  0.00094        -
+---        Current Progress:  36 % - 
+Memory: 1769/1769 1833/1841
+---        Current Progress:  36 % - Assembling residual
+---        Current Progress:  36 % - 
+---        Current Progress:  36 % - Assembling residual
+   -  1.6812e-05           - out
+ 135  1.6875e-05    1.25e-07 out  257    2  257     2     -      0 17700  0.00093        -
+---        Current Progress:  37 % - Assembling residual
+Memory: 1769/1769 1829/1841
+   -  1.6937e-05           - out
+ 136     1.7e-05    1.25e-07 out  259    2  259     2     -      0 17841  0.00094        -
+---        Current Progress:  37 % - 
+Memory: 1769/1769 1821/1841
+---        Current Progress:  37 % - Assembling residual
+---        Current Progress:  37 % - 
+---        Current Progress:  37 % - Assembling residual
+---        Current Progress:  37 % - 
+   -  1.7062e-05           - out
+ 137  1.7125e-05    1.25e-07 out  261    2  261     2     -      0 17982  0.00096        -
+---        Current Progress:  37 % - Assembling residual
+---        Current Progress:  37 % - 
+Memory: 1765/1769 1817/1841
+   -  1.7187e-05           - out
+ 138   1.725e-05    1.25e-07 out  263    2  263     2     -      0 18123  0.00098        -
+---        Current Progress:  37 % - Assembling residual
+Memory: 1769/1769 1813/1841
+---        Current Progress:  37 % - 
+Memory: 1765/1769 1809/1841
+---        Current Progress:  37 % - Assembling residual
+   -  1.7313e-05           - out
+ 139  1.7375e-05    1.25e-07 out  265    2  265     2     -      0 18265  0.00092        -
+---        Current Progress:  38 % - Assembling residual
+Memory: 1765/1769 1821/1841
+---        Current Progress:  38 % - 
+Memory: 1769/1769 1817/1841
+---        Current Progress:  38 % - Assembling residual
+   -  1.7438e-05           - out
+ 140    1.75e-05    1.25e-07 out  267    2  267     2     -      0 18407  0.00093        -
+---        Current Progress:  38 % - 
+Memory: 1765/1769 1809/1841
+---        Current Progress:  38 % - Assembling residual
+---        Current Progress:  38 % - 
+Memory: 1765/1769 1817/1841
+   -  1.7562e-05           - out
+ 141  1.7625e-05    1.25e-07 out  269    2  269     2     -      0 18549  0.00092        -
+---        Current Progress:  38 % - Assembling residual
+Memory: 1769/1769 1813/1841
+   -  1.7687e-05           - out
+ 142   1.775e-05    1.25e-07 out  271    2  271     2     -      0 18690  0.00099        -
+---        Current Progress:  38 % - 
+Memory: 1765/1769 1809/1841
+---        Current Progress:  38 % - Assembling residual
+   -  1.7812e-05           - out
+ 143  1.7875e-05    1.25e-07 out  273    2  273     2     -      0 18831  0.00097        -
+---        Current Progress:  38 % - 
+Memory: 1765/1769 1813/1841
+---        Current Progress:  38 % - Assembling residual
+---        Current Progress:  38 % - 
+Memory: 1768/1769 1813/1841
+---        Current Progress:  38 % - Assembling residual
+   -  1.7937e-05           - out
+ 144     1.8e-05    1.25e-07 out  275    2  275     2     -      0 18972  0.00095        -
+---        Current Progress:  39 % - Assembling residual
+Memory: 1768/1769 1825/1841
+---        Current Progress:  39 % - 
+Memory: 1765/1769 1821/1841
+---        Current Progress:  39 % - Assembling residual
+---        Current Progress:  39 % - 
+Memory: 1769/1769 1821/1841
+---        Current Progress:  39 % - Assembling residual
+   -  1.8062e-05           - out
+ 145  1.8125e-05    1.25e-07 out  277    2  277     2     -      0 19113  0.00093        -
+---        Current Progress:  39 % - 
+Memory: 1769/1769 1813/1841
+---        Current Progress:  39 % - Assembling residual
+   -  1.8187e-05           - out
+ 146   1.825e-05    1.25e-07 out  279    2  279     2     -      0 19254  0.00092        -
+   -  1.8312e-05           - out
+ 147  1.8375e-05    1.25e-07 out  281    2  281     2     -      0 19395  0.00094        -
+---        Current Progress:  39 % - 
+Memory: 1769/1770 1813/1841
+---        Current Progress:  39 % - Assembling residual
+---        Current Progress:  39 % - 
+---        Current Progress:  39 % - Assembling residual
+---        Current Progress:  39 % - 
+---        Current Progress:  39 % - Assembling residual
+   -  1.8437e-05           - out
+ 148    1.85e-05    1.25e-07 out  283    2  283     2     -      0 19536  0.00098        -
+----       Current Progress:  40 % - 
+----       Current Progress:  40 % - Assembling residual
+   -  1.8563e-05           - out
+ 149  1.8625e-05    1.25e-07 out  285    2  285     2     -      0 19678  0.00097        -
+   -  1.8688e-05           - out
+ 150   1.875e-05    1.25e-07 out  287    2  287     2     -      0 19821  0.00097        -
+----       Current Progress:  40 % - 
+Memory: 1772/1776 1818/1841
+----       Current Progress:  40 % - Assembling residual
+   -  1.8812e-05           - out
+ 151  1.8875e-05    1.25e-07 out  289    2  289     2     -      0 19963    0.001        -
+----       Current Progress:  40 % - 
+Memory: 1772/1776 1822/1841
+----       Current Progress:  40 % - Assembling residual
+   -  1.8937e-05           - out
+ 152     1.9e-05    1.25e-07 out  291    2  291     2     -      0 20105  0.00096        -
+----       Current Progress:  41 % - Assembling residual
+Memory: 1776/1776 1822/1841
+----       Current Progress:  41 % - 
+Memory: 1774/1776 1834/1841
+----       Current Progress:  41 % - Assembling residual
+   -  1.9062e-05           - out
+ 153  1.9125e-05    1.25e-07 out  293    2  293     2     -      0 20247  0.00094        -
+----       Current Progress:  41 % - 
+Memory: 1772/1776 1818/1841
+----       Current Progress:  41 % - Assembling residual
+   -  1.9187e-05           - out
+ 154   1.925e-05    1.25e-07 out  295    2  295     2     -      0 20389  0.00095        -
+----       Current Progress:  41 % - 
+Memory: 1776/1776 1834/1841
+   -  1.9312e-05           - out
+ 155  1.9375e-05    1.25e-07 out  297    2  297     2     -      0 20531  0.00097        -
+----       Current Progress:  41 % - Assembling residual
+   -  1.9437e-05           - out
+ 156    1.95e-05    1.25e-07 out  299    2  299     2     -      0 20673  0.00099        -
+----       Current Progress:  42 % - Assembling residual
+   -  1.9562e-05           - out
+ 157  1.9625e-05    1.25e-07 out  301    2  301     2     -      0 20816  0.00099        -
+   -  1.9687e-05           - out
+ 158   1.975e-05    1.25e-07 out  303    2  303     2     -      0 20960    0.001        -
+----       Current Progress:  42 % - 
+Memory: 1776/1777 1830/1841
+----       Current Progress:  42 % - Assembling residual
+----       Current Progress:  42 % - 
+   -  1.9813e-05           - out
+ 159  1.9875e-05    1.25e-07 out  305    2  305     2     -      0 21105  0.00099        -
+----       Current Progress:  42 % - Assembling residual
+   -  1.9938e-05           - out
+ 160       2e-05    1.25e-07 out  307    2  307     2     -      0 21249  0.00099        -
+----       Current Progress:  43 % - Assembling residual
+Memory: 1776/1777 1826/1841
+----       Current Progress:  43 % - 
+----       Current Progress:  43 % - Assembling residual
+----       Current Progress:  43 % - 
+----       Current Progress:  43 % - Assembling residual
+   -  2.0062e-05           - out
+ 161  2.0125e-05    1.25e-07 out  309    2  309     2     -      0 21392  0.00098        -
+----       Current Progress:  43 % - 
+----       Current Progress:  43 % - Assembling residual
+   -  2.0187e-05           - out
+ 162   2.025e-05    1.25e-07 out  311    2  311     2     -      0 21534  0.00097        -
+   -  2.0312e-05           - out
+ 163  2.0375e-05    1.25e-07 out  313    2  313     2     -      0 21675  0.00098        -
+   -  2.0437e-05           - out
+ 164    2.05e-05    1.25e-07 out  315    2  315     2     -      0 21816  0.00092        -
+----       Current Progress:  43 % - 
+----       Current Progress:  43 % - Assembling residual
+   -  2.0562e-05           - out
+ 165  2.0625e-05    1.25e-07 out  317    2  317     2     -      0 21956  0.00096        -
+----       Current Progress:  44 % - Assembling residual
+----       Current Progress:  44 % - 
+----       Current Progress:  44 % - Assembling residual
+   -  2.0687e-05           - out
+ 166   2.075e-05    1.25e-07 out  319    2  319     2     -      0 22096  0.00099        -
+----       Current Progress:  44 % - 
+----       Current Progress:  44 % - Assembling residual
+----       Current Progress:  44 % - 
+Memory: 1772/1777 1817/1841
+   -  2.0812e-05           - out
+ 167  2.0875e-05    1.25e-07 out  321    2  321     2     -      0 22237  0.00099        -
+----       Current Progress:  44 % - Assembling residual
+----       Current Progress:  44 % - 
+----       Current Progress:  44 % - Assembling residual
+----       Current Progress:  44 % - 
+   -  2.0938e-05           - out
+ 168     2.1e-05    1.25e-07 out  323    2  323     2     -      0 22379  0.00097        -
+----       Current Progress:  44 % - Assembling residual
+   -  2.1063e-05           - out
+ 169  2.1125e-05    1.25e-07 out  325    2  325     2     -      0 22521  0.00098        -
+----       Current Progress:  45 % - Assembling residual
+Memory: 1760/1777 1805/1841
+----       Current Progress:  45 % - 
+----       Current Progress:  45 % - Assembling residual
+   -  2.1188e-05           - out
+ 170   2.125e-05    1.25e-07 out  327    2  327     2     -      0 22663  0.00095        -
+   -  2.1312e-05           - out
+ 171  2.1375e-05    1.25e-07 out  329    2  329     2     -      0 22804    0.001        -
+----       Current Progress:  45 % - 
+Memory: 1752/1777 1809/1841
+----       Current Progress:  45 % - Assembling residual
+   -  2.1437e-05           - out
+ 172    2.15e-05    1.25e-07 out  331    2  331     2     -      0 22945  0.00098        -
+----       Current Progress:  45 % - 
+Memory: 1756/1777 1813/1841
+----       Current Progress:  45 % - Assembling residual
+Memory: 1752/1777 1809/1841
+----       Current Progress:  45 % - 
+Memory: 1752/1777 1801/1841
+   -  2.1562e-05           - out
+ 173  2.1625e-05    1.25e-07 out  333    2  333     2     -      0 23086  0.00098        -
+----       Current Progress:  46 % - Assembling residual
+Memory: 1756/1777 1813/1841
+----       Current Progress:  46 % - 
+Memory: 1756/1777 1809/1841
+----       Current Progress:  46 % - Assembling residual
+   -  2.1687e-05           - out
+ 174   2.175e-05    1.25e-07 out  335    2  335     2     -      0 23227  0.00099        -
+   -  2.1812e-05           - out
+ 175  2.1875e-05    1.25e-07 out  337    2  337     2     -      0 23369  0.00092        -
+----       Current Progress:  46 % - 
+Memory: 1756/1777 1801/1841
+----       Current Progress:  46 % - Assembling residual
+Memory: 1752/1777 1797/1841
+   -  2.1937e-05           - out
+ 176     2.2e-05    1.25e-07 out  339    2  339     2     -      0 23511  0.00096        -
+----       Current Progress:  46 % - 
+Memory: 1756/1777 1817/1841
+----       Current Progress:  46 % - Assembling residual
+   -  2.2062e-05           - out
+ 177  2.2125e-05    1.25e-07 out  341    2  341     2     -      0 23653  0.00099        -
+----       Current Progress:  47 % - Assembling residual
+Memory: 1760/1777 1817/1841
+----       Current Progress:  47 % - 
+Memory: 1756/1777 1813/1841
+----       Current Progress:  47 % - Assembling residual
+----       Current Progress:  47 % - 
+Memory: 1757/1777 1809/1841
+----       Current Progress:  47 % - Assembling residual
+   -  2.2188e-05           - out
+ 178   2.225e-05    1.25e-07 out  343    2  343     2     -      0 23796  0.00099        -
+----       Current Progress:  47 % - 
+Memory: 1760/1777 1809/1841
+----       Current Progress:  47 % - Assembling residual
+   -  2.2313e-05           - out
+ 179  2.2375e-05    1.25e-07 out  345    2  345     2     -      0 23941    0.001        -
+   -  2.2437e-05           - out
+ 180    2.25e-05    1.25e-07 out  347    2  347     2     -      0 24086    0.001        -
+----       Current Progress:  47 % - 
+Memory: 1756/1777 1805/1841
+   -  2.2562e-05           - out
+ 181  2.2625e-05    1.25e-07 out  349    2  349     2     -      0 24229    0.001        -
+----       Current Progress:  48 % - Assembling residual
+Memory: 1757/1777 1805/1841
+----       Current Progress:  48 % - 
+Memory: 1752/1777 1797/1841
+----       Current Progress:  48 % - Assembling residual
+   -  2.2687e-05           - out
+ 182   2.275e-05    1.25e-07 out  351    2  351     2     -      0 24372  0.00097        -
+----       Current Progress:  48 % - 
+Memory: 1756/1777 1837/1845
+----       Current Progress:  48 % - Assembling residual
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+   -  2.2812e-05           - out
+ 183  2.2875e-05    1.25e-07 out  353    2  353     2     -      0 24514  0.00095        -
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+   -  2.2937e-05           - out
+ 184     2.3e-05    1.25e-07 out  355    2  355     2     -      0 24655  0.00095        -
+----       Current Progress:  48 % - 
+----       Current Progress:  48 % - Assembling residual
+   -  2.3062e-05           - out
+ 185  2.3125e-05    1.25e-07 out  357    2  357     2     -      0 24794  0.00097        -
+----       Current Progress:  49 % - Assembling residual
+Memory: 1753/1777 1825/1845
+   -  2.3187e-05           - out
+ 186   2.325e-05    1.25e-07 out  359    2  359     2     -      0 24933  0.00098        -
+----       Current Progress:  49 % - 
+Memory: 1753/1777 1805/1845
+   -  2.3312e-05           - out
+ 187  2.3375e-05    1.25e-07 out  361    2  361     2     -      0 25074  0.00095        -
+----       Current Progress:  49 % - Assembling residual
+Memory: 1756/1777 1805/1845
+   -  2.3438e-05           - out
+ 188    2.35e-05    1.25e-07 out  363    2  363     2     -      0 25215  0.00097        -
+----       Current Progress:  49 % - 
+Memory: 1752/1777 1801/1845
+----       Current Progress:  49 % - Assembling residual
+   -  2.3563e-05           - out
+ 189  2.3625e-05    1.25e-07 out  365    2  365     2     -      0 25356  0.00096        -
+----       Current Progress:  49 % - 
+Memory: 1756/1777 1801/1845
+----       Current Progress:  49 % - Assembling residual
+----       Current Progress:  49 % - 
+----       Current Progress:  49 % - Assembling residual
+----       Current Progress:  49 % - 
+----       Current Progress:  49 % - Assembling residual
+   -  2.3687e-05           - out
+ 190   2.375e-05    1.25e-07 out  367    2  367     2     -      0 25497  0.00094        -
+-----      Current Progress:  50 % - Assembling residual
+-----      Current Progress:  50 % - 
+-----      Current Progress:  50 % - Assembling residual
+   -  2.3812e-05           - out
+ 191  2.3875e-05    1.25e-07 out  369    2  369     2     -      0 25638  0.00095        -
+-----      Current Progress:  50 % - 
+Memory: 1756/1777 1837/1845
+-----      Current Progress:  50 % - Assembling residual
+-----      Current Progress:  50 % - 
+Memory: 1752/1777 1833/1845
+-----      Current Progress:  50 % - Assembling residual
+   -  2.3937e-05           - out
+ 192     2.4e-05    1.25e-07 out  371    2  371     2     -      0 25779  0.00096        -
+-----      Current Progress:  50 % - 
+Memory: 1756/1777 1829/1845
+-----      Current Progress:  50 % - Assembling residual
+-----      Current Progress:  50 % - 
+Memory: 1748/1777 1813/1845
+   -  2.4062e-05           - out
+ 193  2.4125e-05    1.25e-07 out  373    2  373     2     -      0 25920  0.00099        -
+-----      Current Progress:  50 % - Assembling residual
+Memory: 1752/1777 1805/1845
+   -  2.4187e-05           - out
+ 194   2.425e-05    1.25e-07 out  375    2  375     2     -      0 26062  0.00091        -
+-----      Current Progress:  51 % - Assembling residual
+Memory: 1755/1777 1809/1845
+   -  2.4312e-05           - out
+ 195  2.4375e-05    1.25e-07 out  377    2  377     2     -      0 26204  0.00094        -
+-----      Current Progress:  51 % - Solving linear system
+Memory: 1756/1777 1809/1845
+-----      Current Progress:  51 % - Assembling residual
+   -  2.4437e-05           - out
+ 196    2.45e-05    1.25e-07 out  379    2  379     2     -      0 26346  0.00096        -
+-----      Current Progress:  51 % - 
+-----      Current Progress:  51 % - Assembling residual
+   -  2.4562e-05           - out
+ 197  2.4625e-05    1.25e-07 out  381    2  381     2     -      0 26488  0.00097        -
+-----      Current Progress:  51 % - 
+-----      Current Progress:  51 % - Assembling residual
+   -  2.4688e-05           - out
+ 198   2.475e-05    1.25e-07 out  383    2  383     2     -      0 26630  0.00098        -
+-----      Current Progress:  52 % - Assembling residual
+Memory: 1755/1777 1825/1845
+-----      Current Progress:  52 % - 
+Memory: 1756/1777 1825/1845
+-----      Current Progress:  52 % - Assembling residual
+-----      Current Progress:  52 % - 
+-----      Current Progress:  52 % - Assembling residual
+   -  2.4813e-05           - out
+ 199  2.4875e-05    1.25e-07 out  385    2  385     2     -      0 26772  0.00098        -
+   -  2.4937e-05           - out
+ 200     2.5e-05    1.25e-07 out  387    2  387     2     -      0 26914  0.00097        -
+   -  2.5062e-05           - out
+ 201  2.5125e-05    1.25e-07 out  389    2  389     2     -      0 27056  0.00096        -
+-----      Current Progress:  52 % - 
+Memory: 1756/1777 1805/1845
+-----      Current Progress:  52 % - Assembling residual
+   -  2.5187e-05           - out
+ 202   2.525e-05    1.25e-07 out  391    2  391     2     -      0 27198  0.00095        -
+-----      Current Progress:  53 % - Assembling residual
+   -  2.5312e-05           - out
+ 203  2.5375e-05    1.25e-07 out  393    2  393     2     -      0 27340  0.00093        -
+-----      Current Progress:  53 % - 
+Memory: 1756/1777 1801/1845
+-----      Current Progress:  53 % - Assembling residual
+   -  2.5437e-05           - out
+ 204    2.55e-05    1.25e-07 out  395    2  395     2     -      0 27481    0.001        -
+-----      Current Progress:  53 % - 
+Memory: 1752/1777 1797/1845
+-----      Current Progress:  53 % - Assembling residual
+   -  2.5562e-05           - out
+ 205  2.5625e-05    1.25e-07 out  397    2  397     2     -      0 27622  0.00094        -
+-----      Current Progress:  53 % - 
+Memory: 1756/1777 1821/1845
+-----      Current Progress:  53 % - Assembling residual
+-----      Current Progress:  53 % - 
+-----      Current Progress:  53 % - Assembling residual
+   -  2.5687e-05           - out
+ 206   2.575e-05    1.25e-07 out  399    2  399     2     -      0 27762  0.00095        -
+-----      Current Progress:  54 % - 
+-----      Current Progress:  54 % - Assembling residual
+   -  2.5812e-05           - out
+ 207  2.5875e-05    1.25e-07 out  401    2  401     2     -      0 27903  0.00095        -
+-----      Current Progress:  54 % - 
+Memory: 1748/1777 1793/1845
+   -  2.5938e-05           - out
+ 208     2.6e-05    1.25e-07 out  403    2  403     2     -      0 28044  0.00092        -
+-----      Current Progress:  54 % - Assembling residual
+Memory: 1756/1777 1825/1845
+-----      Current Progress:  54 % - 
+Memory: 1749/1777 1813/1845
+-----      Current Progress:  54 % - Assembling residual
+   -  2.6062e-05           - out
+ 209  2.6125e-05    1.25e-07 out  405    2  405     2     -      0 28184  0.00099        -
+-----      Current Progress:  54 % - 
+Memory: 1748/1777 1801/1845
+-----      Current Progress:  54 % - Assembling residual
+-----      Current Progress:  54 % - 
+-----      Current Progress:  54 % - Assembling residual
+   -  2.6187e-05           - out
+ 210   2.625e-05    1.25e-07 out  407    2  407     2     -      0 28325  0.00091        -
+-----      Current Progress:  55 % - Assembling residual
+Memory: 1754/1777 1813/1845
+   -  2.6312e-05           - out
+ 211  2.6375e-05    1.25e-07 out  409    2  409     2     -      0 28466  0.00093        -
+   -  2.6437e-05           - out
+ 212    2.65e-05    1.25e-07 out  411    2  411     2     -      0 28607  0.00097        -
+   -  2.6562e-05           - out
+ 213  2.6625e-05    1.25e-07 out  413    2  413     2     -      0 28749   0.0009        -
+-----      Current Progress:  55 % - 
+Memory: 1756/1777 1805/1845
+-----      Current Progress:  55 % - Assembling residual
+   -  2.6687e-05           - out
+ 214   2.675e-05    1.25e-07 out  415    2  415     2     -      0 28891  0.00093        -
+-----      Current Progress:  55 % - 
+Memory: 1752/1777 1797/1845
+   -  2.6812e-05           - out
+ 215  2.6875e-05    1.25e-07 out  417    2  417     2     -      0 29033  0.00095        -
+-----      Current Progress:  56 % - Assembling residual
+Memory: 1756/1777 1813/1845
+   -  2.6937e-05           - out
+ 216     2.7e-05    1.25e-07 out  419    2  419     2     -      0 29175  0.00097        -
+-----      Current Progress:  56 % - 
+Memory: 1756/1777 1801/1845
+-----      Current Progress:  56 % - Assembling residual
+-----      Current Progress:  56 % - 
+-----      Current Progress:  56 % - Assembling residual
+-----      Current Progress:  56 % - 
+Memory: 1752/1777 1797/1845
+-----      Current Progress:  56 % - Assembling residual
+   -  2.7062e-05           - out
+ 217  2.7125e-05    1.25e-07 out  421    2  421     2     -      0 29317  0.00098        -
+-----      Current Progress:  56 % - 
+Memory: 1778/1778 1838/1845
+-----      Current Progress:  56 % - Assembling residual
+   -  2.7188e-05           - out
+ 218   2.725e-05    1.25e-07 out  423    2  423     2     -      0 29459  0.00098        -
+   -  2.7312e-05           - out
+ 219  2.7375e-05    1.25e-07 out  425    2  425     2     -      0 29601  0.00097        -
+-----      Current Progress:  57 % - Assembling residual
+Memory: 1778/1781 1838/1845
+-----      Current Progress:  57 % - 
+Memory: 1777/1781 1834/1845
+-----      Current Progress:  57 % - Assembling residual
+Memory: 1773/1781 1830/1845
+-----      Current Progress:  57 % - 
+-----      Current Progress:  57 % - Assembling residual
+-----      Current Progress:  57 % - 
+-----      Current Progress:  57 % - Assembling residual
+   -  2.7437e-05           - out
+ 220    2.75e-05    1.25e-07 out  427    2  427     2     -      0 29743  0.00096        -
+-----      Current Progress:  57 % - 
+Memory: 1777/1781 1834/1845
+-----      Current Progress:  57 % - Assembling residual
+   -  2.7562e-05           - out
+ 221  2.7625e-05    1.25e-07 out  429    2  429     2     -      0 29885  0.00094        -
+-----      Current Progress:  57 % - 
+Memory: 1777/1781 1822/1845
+-----      Current Progress:  57 % - Assembling residual
+   -  2.7687e-05           - out
+ 222   2.775e-05    1.25e-07 out  431    2  431     2     -      0 30027  0.00093        -
+   -  2.7812e-05           - out
+ 223  2.7875e-05    1.25e-07 out  433    2  433     2     -      0 30169  0.00091        -
+-----      Current Progress:  58 % - Assembling residual
+Memory: 1781/1781 1834/1845
+   -  2.7937e-05           - out
+ 224     2.8e-05    1.25e-07 out  435    2  435     2     -      0 30311  0.00091        -
+   -  2.8062e-05           - out
+ 225  2.8125e-05    1.25e-07 out  437    2  437     2     -      0 30453  0.00091        -
+   -  2.8187e-05           - out
+ 226   2.825e-05    1.25e-07 out  439    2  439     2     -      0 30592  0.00099        -
+-----      Current Progress:  58 % - 
+Memory: 1781/1781 1830/1845
+-----      Current Progress:  58 % - Assembling residual
+   -  2.8313e-05           - out
+ 227  2.8375e-05    1.25e-07 out  441    2  441     2     -      0 30733  0.00096        -
+-----      Current Progress:  59 % - Assembling residual
+-----      Current Progress:  59 % - 
+-----      Current Progress:  59 % - Assembling residual
+-----      Current Progress:  59 % - 
+-----      Current Progress:  59 % - Assembling residual
+   -  2.8438e-05           - out
+ 228    2.85e-05    1.25e-07 out  443    2  443     2     -      0 30874  0.00096        -
+-----      Current Progress:  59 % - 
+Memory: 1777/1781 1834/1845
+-----      Current Progress:  59 % - Assembling residual
+   -  2.8562e-05           - out
+ 229  2.8625e-05    1.25e-07 out  445    2  445     2     -      0 31015  0.00091        -
+-----      Current Progress:  59 % - 
+Memory: 1777/1781 1830/1845
+-----      Current Progress:  59 % - Assembling residual
+   -  2.8687e-05           - out
+ 230   2.875e-05    1.25e-07 out  447    2  447     2     -      0 31155    0.001        -
+   -  2.8812e-05           - out
+ 231  2.8875e-05    1.25e-07 out  449    2  449     2     -      0 31296  0.00092        -
+------     Current Progress:  60 % - Assembling residual
+Memory: 1781/1781 1838/1854
+------     Current Progress:  60 % - 
+Memory: 1778/1781 1830/1854
+------     Current Progress:  60 % - Assembling residual
+   -  2.8937e-05           - out
+ 232     2.9e-05    1.25e-07 out  451    2  451     2     -      0 31437  0.00095        -
+   -  2.9062e-05           - out
+ 233  2.9125e-05    1.25e-07 out  453    2  453     2     -      0 31578  0.00097        -
+------     Current Progress:  60 % - 
+Memory: 1781/1781 1830/1854
+------     Current Progress:  60 % - Assembling residual
+Memory: 1777/1781 1826/1854
+   -  2.9187e-05           - out
+ 234   2.925e-05    1.25e-07 out  455    2  455     2     -      0 31720  0.00089        -
+   -  2.9312e-05           - out
+ 235  2.9375e-05    1.25e-07 out  457    2  457     2     -      0 31862  0.00091        -
+------     Current Progress:  60 % - 
+Memory: 1777/1781 1822/1854
+------     Current Progress:  60 % - Assembling residual
+------     Current Progress:  60 % - 
+Memory: 1777/1781 1834/1854
+------     Current Progress:  60 % - Assembling residual
+   -  2.9437e-05           - out
+ 236    2.95e-05    1.25e-07 out  459    2  459     2     -      0 32004  0.00093        -
+------     Current Progress:  61 % - Assembling residual
+Memory: 1778/1781 1830/1854
+------     Current Progress:  61 % - 
+Memory: 1777/1781 1826/1854
+------     Current Progress:  61 % - Assembling residual
+------     Current Progress:  61 % - 
+Memory: 1774/1781 1822/1854
+------     Current Progress:  61 % - Assembling residual
+   -  2.9563e-05           - out
+ 237  2.9625e-05    1.25e-07 out  461    2  461     2     -      0 32146  0.00093        -
+   -  2.9687e-05           - out
+ 238   2.975e-05    1.25e-07 out  463    2  463     2     -      0 32288  0.00094        -
+------     Current Progress:  61 % - 
+Memory: 1781/1781 1850/1870
+------     Current Progress:  61 % - Assembling residual
+------     Current Progress:  61 % - 
+   -  2.9812e-05           - out
+ 239  2.9875e-05    1.25e-07 out  465    2  465     2     -      0 32430  0.00093        -
+------     Current Progress:  61 % - Assembling residual
+------     Current Progress:  61 % - 
+------     Current Progress:  61 % - Assembling residual
+   -  2.9937e-05           - out
+ 240       3e-05    1.25e-07 out  467    2  467     2     -      0 32572  0.00093        -
+------     Current Progress:  62 % - Assembling residual
+------     Current Progress:  62 % - 
+------     Current Progress:  62 % - Assembling residual
+   -  3.0062e-05           - out
+ 241  3.0125e-05    1.25e-07 out  469    2  469     2     -      0 32714  0.00092        -
+   -  3.0187e-05           - out
+ 242   3.025e-05    1.25e-07 out  471    2  471     2     -      0 32856  0.00091        -
+   -  3.0312e-05           - out
+ 243  3.0375e-05    1.25e-07 out  473    2  473     2     -      0 32998  0.00091        -
+------     Current Progress:  62 % - 
+Memory: 1778/1781 1834/1870
+------     Current Progress:  62 % - Assembling residual
+Memory: 1781/1781 1834/1870
+   -  3.0437e-05           - out
+ 244    3.05e-05    1.25e-07 out  475    2  475     2     -      0 33140  0.00091        -
+------     Current Progress:  63 % - Assembling residual
+Memory: 1781/1781 1826/1870
+   -  3.0562e-05           - out
+ 245  3.0625e-05    1.25e-07 out  477    2  477     2     -      0 33282  0.00092        -
+------     Current Progress:  63 % - 
+------     Current Progress:  63 % - Assembling residual
+   -  3.0688e-05           - out
+ 246   3.075e-05    1.25e-07 out  479    2  479     2     -      0 33423  0.00095        -
+------     Current Progress:  63 % - 
+------     Current Progress:  63 % - Assembling residual
+------     Current Progress:  63 % - 
+------     Current Progress:  63 % - Assembling residual
+   -  3.0812e-05           - out
+ 247  3.0875e-05    1.25e-07 out  481    2  481     2     -      0 33562    0.001        -
+------     Current Progress:  63 % - 
+------     Current Progress:  63 % - Assembling residual
+   -  3.0937e-05           - out
+ 248     3.1e-05    1.25e-07 out  483    2  483     2     -      0 33703  0.00098        -
+------     Current Progress:  64 % - Assembling residual
+   -  3.1062e-05           - out
+ 249  3.1125e-05    1.25e-07 out  485    2  485     2     -      0 33844  0.00098        -
+   -  3.1187e-05           - out
+ 250   3.125e-05    1.25e-07 out  487    2  487     2     -      0 33985  0.00095        -
+------     Current Progress:  64 % - 
+------     Current Progress:  64 % - Assembling residual
+   -  3.1312e-05           - out
+ 251  3.1375e-05    1.25e-07 out  489    2  489     2     -      0 34126  0.00094        -
+   -  3.1437e-05           - out
+ 252    3.15e-05    1.25e-07 out  491    2  491     2     -      0 34267  0.00094        -
+------     Current Progress:  65 % - Assembling residual
+------     Current Progress:  65 % - 
+------     Current Progress:  65 % - Assembling residual
+------     Current Progress:  65 % - 
+   -  3.1563e-05           - out
+ 253  3.1625e-05    1.25e-07 out  493    2  493     2     -      0 34408  0.00094        -
+------     Current Progress:  65 % - Assembling residual
+------     Current Progress:  65 % - 
+------     Current Progress:  65 % - Assembling residual
+   -  3.1687e-05           - out
+ 254   3.175e-05    1.25e-07 out  495    2  495     2     -      0 34549  0.00095        -
+------     Current Progress:  65 % - 
+------     Current Progress:  65 % - Assembling residual
+   -  3.1813e-05           - out
+ 255  3.1875e-05    1.25e-07 out  497    2  497     2     -      0 34690  0.00096        -
+------     Current Progress:  65 % - 
+Memory: 1779/1781 1850/1870
+------     Current Progress:  65 % - Assembling residual
+------     Current Progress:  65 % - 
+Memory: 1777/1781 1846/1870
+   -  3.1937e-05           - out
+ 256     3.2e-05    1.25e-07 out  499    2  499     2     -      0 34831  0.00097        -
+------     Current Progress:  66 % - Assembling residual
+Memory: 1781/1781 1846/1870
+   -  3.2063e-05           - out
+ 257  3.2125e-05    1.25e-07 out  501    2  501     2     -      0 34972  0.00098        -
+   -  3.2187e-05           - out
+ 258   3.225e-05    1.25e-07 out  503    2  503     2     -      0 35113  0.00099        -
+   -  3.2312e-05           - out
+ 259  3.2375e-05    1.25e-07 out  505    2  505     2     -      0 35254    0.001        -
+------     Current Progress:  66 % - 
+Memory: 1777/1781 1846/1870
+------     Current Progress:  66 % - Assembling residual
+   -  3.2437e-05           - out
+ 260    3.25e-05    1.25e-07 out  507    2  507     2     -      0 35396  0.00091        -
+   -  3.2562e-05           - out
+ 261  3.2625e-05    1.25e-07 out  509    2  509     2     -      0 35538  0.00092        -
+------     Current Progress:  67 % - Assembling residual
+Memory: 1779/1781 1826/1870
+   -  3.2688e-05           - out
+ 262   3.275e-05    1.25e-07 out  511    2  511     2     -      0 35680  0.00092        -
+   -  3.2812e-05           - out
+ 263  3.2875e-05    1.25e-07 out  513    2  513     2     -      0 35822  0.00092        -
+------     Current Progress:  67 % - 
+Memory: 1777/1781 1822/1870
+------     Current Progress:  67 % - Assembling residual
+   -  3.2938e-05           - out
+ 264     3.3e-05    1.25e-07 out  515    2  515     2     -      0 35964  0.00091        -
+------     Current Progress:  67 % - 
+Memory: 1778/1781 1850/1870
+------     Current Progress:  67 % - Assembling residual
+   -  3.3062e-05           - out
+ 265  3.3125e-05    1.25e-07 out  517    2  517     2     -      0 36105  0.00098        -
+------     Current Progress:  68 % - Assembling residual
+Memory: 1781/1781 1846/1870
+   -  3.3188e-05           - out
+ 266   3.325e-05    1.25e-07 out  519    2  519     2     -      0 36246  0.00093        -
+------     Current Progress:  68 % - 
+Memory: 1777/1781 1826/1870
+------     Current Progress:  68 % - Assembling residual
+   -  3.3312e-05           - out
+ 267  3.3375e-05    1.25e-07 out  521    2  521     2     -      0 36386  0.00097        -
+------     Current Progress:  68 % - 
+------     Current Progress:  68 % - Assembling residual
+   -  3.3437e-05           - out
+ 268    3.35e-05    1.25e-07 out  523    2  523     2     -      0 36526  0.00096        -
+------     Current Progress:  68 % - 
+Memory: 1781/1781 1826/1870
+------     Current Progress:  68 % - Assembling residual
+------     Current Progress:  68 % - 
+------     Current Progress:  68 % - Assembling residual
+   -  3.3562e-05           - out
+   -  3.3625e-05           - out
+ 269  3.3625e-05    1.25e-07      525    2  525     2     -      0 36667  0.00092        -
+------     Current Progress:  69 % - Assembling residual
+Memory: 1779/1781 1854/1870
+   -  3.3687e-05           - out
+   -   3.375e-05           - out
+ 270   3.375e-05    1.25e-07      527    2  527     2     -      0 36808  0.00096        -
+   -  3.3812e-05           - out
+   -  3.3875e-05           - out
+ 271  3.3875e-05    1.25e-07      529    2  529     2     -      0 36949  0.00097        -
+   -  3.3937e-05           - out
+   -     3.4e-05           - out
+ 272     3.4e-05    1.25e-07      531    2  531     2     -      0 37090  0.00096        -
+------     Current Progress:  69 % - 
+Memory: 1781/1781 1846/1870
+------     Current Progress:  69 % - Assembling residual
+------     Current Progress:  69 % - 
+------     Current Progress:  69 % - Assembling residual
+------     Current Progress:  69 % - 
+------     Current Progress:  69 % - Assembling residual
+------     Current Progress:  69 % - 
+------     Current Progress:  69 % - Assembling residual
+   -  3.4063e-05           - out
+   -  3.4125e-05           - out
+ 273  3.4125e-05    1.25e-07      533    2  533     2     -      0 37231  0.00096        -
+-------    Current Progress:  70 % - Assembling residual
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Assembling residual
+   -  3.4187e-05           - out
+   -   3.425e-05           - out
+ 274   3.425e-05    1.25e-07      535    2  535     2     -      0 37372  0.00096        -
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Assembling residual
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Assembling residual
+   -  3.4313e-05           - out
+   -  3.4375e-05           - out
+ 275  3.4375e-05    1.25e-07      537    2  537     2     -      0 37513  0.00097        -
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Assembling residual
+-------    Current Progress:  70 % - 
+Memory: 1781/1781 1842/1870
+-------    Current Progress:  70 % - Assembling residual
+   -  3.4437e-05           - out
+   -    3.45e-05           - out
+ 276    3.45e-05    1.25e-07      539    2  539     2     -      0 37654  0.00098        -
+   -  3.4562e-05           - out
+   -  3.4625e-05           - out
+ 277  3.4625e-05    1.25e-07      541    2  541     2     -      0 37795    0.001        -
+-------    Current Progress:  71 % - Assembling residual
+-------    Current Progress:  71 % - 
+Memory: 1781/1781 1838/1870
+-------    Current Progress:  71 % - Assembling residual
+   -  3.4687e-05           - out
+   -   3.475e-05           - out
+ 278   3.475e-05    1.25e-07      543    2  543     2     -      0 37937  0.00092        -
+-------    Current Progress:  71 % - 
+Memory: 1781/1781 1834/1870
+-------    Current Progress:  71 % - Assembling residual
+Memory: 1781/1781 1830/1870
+   -  3.4812e-05           - out
+   -  3.4875e-05           - out
+ 279  3.4875e-05    1.25e-07      545    2  545     2     -      0 38079  0.00093        -
+   -  3.4937e-05           - out
+   -     3.5e-05           - out
+ 280     3.5e-05    1.25e-07      547    2  547     2     -      0 38221  0.00094        -
+-------    Current Progress:  71 % - 
+Memory: 1777/1781 1822/1870
+-------    Current Progress:  71 % - Assembling residual
+   -  3.5062e-05           - out
+   -  3.5125e-05           - out
+ 281  3.5125e-05    1.25e-07      549    2  549     2     -      0 38363  0.00094        -
+-------    Current Progress:  72 % - Assembling residual
+Memory: 1781/1781 1850/1870
+-------    Current Progress:  72 % - 
+Memory: 1777/1781 1846/1870
+-------    Current Progress:  72 % - Assembling residual
+   -  3.5188e-05           - out
+   -   3.525e-05           - out
+ 282   3.525e-05    1.25e-07      551    2  551     2     -      0 38505  0.00093        -
+   -  3.5312e-05           - out
+   -  3.5375e-05           - out
+ 283  3.5375e-05    1.25e-07      553    2  553     2     -      0 38646  0.00099        -
+-------    Current Progress:  72 % - 
+Memory: 1777/1781 1834/1870
+-------    Current Progress:  72 % - Assembling residual
+   -  3.5438e-05           - out
+   -    3.55e-05           - out
+ 284    3.55e-05    1.25e-07      555    2  555     2     -      0 38787  0.00095        -
+-------    Current Progress:  72 % - 
+Memory: 1781/1781 1830/1870
+-------    Current Progress:  72 % - Assembling residual
+-------    Current Progress:  72 % - 
+-------    Current Progress:  72 % - Assembling residual
+   -  3.5562e-05           - out
+   -  3.5625e-05           - out
+ 285  3.5625e-05    1.25e-07      557    2  557     2     -      0 38927  0.00099        -
+-------    Current Progress:  72 % - 
+-------    Current Progress:  72 % - Assembling residual
+   -  3.5688e-05           - out
+   -   3.575e-05           - out
+ 286   3.575e-05    1.25e-07      559    2  559     2     -      0 39067  0.00096        -
+-------    Current Progress:  73 % - Assembling residual
+Memory: 1779/1781 1838/1870
+-------    Current Progress:  73 % - 
+Memory: 1777/1781 1834/1870
+-------    Current Progress:  73 % - Assembling residual
+   -  3.5812e-05           - out
+   -  3.5875e-05           - out
+ 287  3.5875e-05    1.25e-07      561    2  561     2     -      0 39207  0.00097        -
+-------    Current Progress:  73 % - 
+Memory: 1777/1781 1826/1870
+-------    Current Progress:  73 % - Assembling residual
+   -  3.5937e-05           - out
+   -     3.6e-05           - out
+ 288     3.6e-05    1.25e-07      563    2  563     2     -      0 39348  0.00091        -
+-------    Current Progress:  73 % - 
+Memory: 1777/1781 1834/1870
+-------    Current Progress:  73 % - Assembling residual
+   -  3.6062e-05           - out
+   -  3.6125e-05           - out
+ 289  3.6125e-05    1.25e-07      565    2  565     2     -      0 39489  0.00095        -
+   -  3.6187e-05           - out
+   -   3.625e-05           - out
+ 290   3.625e-05    1.25e-07      567    2  567     2     -      0 39630  0.00097        -
+-------    Current Progress:  74 % - Assembling residual
+Memory: 1780/1781 1826/1870
+-------    Current Progress:  74 % - Solving linear system
+Memory: 1781/1781 1826/1870
+-------    Current Progress:  74 % - Assembling residual
+   -  3.6313e-05           - out
+   -  3.6375e-05           - out
+ 291  3.6375e-05    1.25e-07      569    2  569     2     -      0 39771  0.00098        -
+-------    Current Progress:  74 % - 
+Memory: 1777/1781 1826/1870
+-------    Current Progress:  74 % - Assembling residual
+   -  3.6437e-05           - out
+   -    3.65e-05           - out
+ 292    3.65e-05    1.25e-07      571    2  571     2     -      0 39912  0.00099        -
+   -  3.6563e-05           - out
+   -  3.6625e-05           - out
+ 293  3.6625e-05    1.25e-07      573    2  573     2     -      0 40054  0.00091        -
+   -  3.6687e-05           - out
+   -   3.675e-05           - out
+ 294   3.675e-05    1.25e-07      575    2  575     2     -      0 40196  0.00093        -
+-------    Current Progress:  75 % - Assembling residual
+Memory: 1777/1781 1830/1870
+-------    Current Progress:  75 % - 
+Memory: 1779/1781 1850/1870
+-------    Current Progress:  75 % - Assembling residual
+   -  3.6813e-05           - out
+   -  3.6875e-05           - out
+ 295  3.6875e-05    1.25e-07      577    2  577     2     -      0 40338  0.00094        -
+-------    Current Progress:  75 % - 
+Memory: 1781/1781 1842/1870
+-------    Current Progress:  75 % - Assembling residual
+   -  3.6937e-05           - out
+   -     3.7e-05           - out
+ 296     3.7e-05    1.25e-07      579    2  579     2     -      0 40480  0.00096        -
+-------    Current Progress:  75 % - 
+Memory: 1781/1781 1838/1870
+-------    Current Progress:  75 % - Assembling residual
+Memory: 1781/1781 1834/1870
+-------    Current Progress:  75 % - 
+-------    Current Progress:  75 % - Assembling residual
+   -  3.7062e-05           - out
+   -  3.7125e-05           - out
+ 297  3.7125e-05    1.25e-07      581    2  581     2     -      0 40622  0.00099        -
+   -  3.7187e-05           - out
+   -   3.725e-05           - out
+ 298   3.725e-05    1.25e-07      583    2  583     2     -      0 40765  0.00098        -
+-------    Current Progress:  76 % - Assembling residual
+-------    Current Progress:  76 % - 
+-------    Current Progress:  76 % - Assembling residual
+   -  3.7312e-05           - out
+   -  3.7375e-05           - out
+ 299  3.7375e-05    1.25e-07      585    2  585     2     -      0 40908  0.00099        -
+-------    Current Progress:  76 % - 
+-------    Current Progress:  76 % - Assembling residual
+-------    Current Progress:  76 % - 
+-------    Current Progress:  76 % - Assembling residual
+-------    Current Progress:  76 % - 
+   -  3.7437e-05           - out
+   -    3.75e-05           - out
+ 300    3.75e-05    1.25e-07      587    2  587     2     -      0 41051  0.00099        -
+-------    Current Progress:  76 % - Assembling residual
+   -  3.7562e-05           - out
+   -  3.7625e-05           - out
+ 301  3.7625e-05    1.25e-07      589    2  589     2     -      0 41193  0.00099        -
+   -  3.7688e-05           - out
+   -   3.775e-05           - out
+ 302   3.775e-05    1.25e-07      591    2  591     2     -      0 41335  0.00095        -
+-------    Current Progress:  77 % - Assembling residual
+Memory: 1781/1781 1846/1870
+-------    Current Progress:  77 % - 
+Memory: 1777/1781 1842/1870
+-------    Current Progress:  77 % - Assembling residual
+   -  3.7812e-05           - out
+   -  3.7875e-05           - out
+ 303  3.7875e-05    1.25e-07      593    2  593     2     -      0 41476  0.00097        -
+   -  3.7938e-05           - out
+   -     3.8e-05           - out
+ 304     3.8e-05    1.25e-07      595    2  595     2     -      0 41616  0.00098        -
+-------    Current Progress:  77 % - 
+Memory: 1781/1781 1826/1870
+-------    Current Progress:  77 % - Assembling residual
+   -  3.8062e-05           - out
+   -  3.8125e-05           - out
+ 305  3.8125e-05    1.25e-07      597    2  597     2     -      0 41755  0.00097        -
+-------    Current Progress:  77 % - 
+-------    Current Progress:  77 % - Assembling residual
+   -  3.8187e-05           - out
+   -   3.825e-05           - out
+ 306   3.825e-05    1.25e-07      599    2  599     2     -      0 41894  0.00099        -
+-------    Current Progress:  77 % - 
+-------    Current Progress:  77 % - Assembling residual
+   -  3.8312e-05           - out
+   -  3.8375e-05           - out
+ 307  3.8375e-05    1.25e-07      601    2  601     2     -      0 42035  0.00094        -
+-------    Current Progress:  78 % - Assembling residual
+-------    Current Progress:  78 % - 
+-------    Current Progress:  78 % - Assembling residual
+   -  3.8437e-05           - out
+   -    3.85e-05           - out
+ 308    3.85e-05    1.25e-07      603    2  603     2     -      0 42177  0.00093        -
+   -  3.8562e-05           - out
+   -  3.8625e-05           - out
+ 309  3.8625e-05    1.25e-07      605    2  605     2     -      0 42319  0.00097        -
+   -  3.8687e-05           - out
+   -   3.875e-05           - out
+ 310   3.875e-05    1.25e-07      607    2  607     2     -      0 42461    0.001        -
+-------    Current Progress:  78 % - 
+Memory: 1777/1781 1842/1870
+-------    Current Progress:  78 % - Assembling residual
+   -  3.8813e-05           - out
+   -  3.8875e-05           - out
+ 311  3.8875e-05    1.25e-07      609    2  609     2     -      0 42604  0.00099        -
+-------    Current Progress:  79 % - Assembling residual
+Memory: 1781/1781 1838/1870
+-------    Current Progress:  79 % - 
+-------    Current Progress:  79 % - Assembling residual
+   -  3.8937e-05           - out
+   -     3.9e-05           - out
+ 312     3.9e-05    1.25e-07      611    2  611     2     -      0 42748  0.00098        -
+   -  3.9063e-05           - out
+   -  3.9125e-05           - out
+ 313  3.9125e-05    1.25e-07      613    2  613     2     -      0 42892    0.001        -
+   -  3.9187e-05           - out
+   -   3.925e-05           - out
+ 314   3.925e-05    1.25e-07      615    2  615     2     -      0 43038  0.00092        -
+-------    Current Progress:  79 % - 
+Memory: 1781/1781 1830/1870
+-------    Current Progress:  79 % - Assembling residual
+-------    Current Progress:  79 % - 
+-------    Current Progress:  79 % - Assembling residual
+   -  3.9313e-05           - out
+   -  3.9375e-05           - out
+ 315  3.9375e-05    1.25e-07      617    2  617     2     -      0 43184  0.00094        -
+--------   Current Progress:  80 % - Assembling residual
+--------   Current Progress:  80 % - 
+Memory: 1781/1781 1826/1870
+   -  3.9437e-05           - out
+   -    3.95e-05           - out
+ 316    3.95e-05    1.25e-07      619    2  619     2     -      0 43330  0.00095        -
+--------   Current Progress:  80 % - Assembling residual
+--------   Current Progress:  80 % - 
+--------   Current Progress:  80 % - Assembling residual
+--------   Current Progress:  80 % - 
+--------   Current Progress:  80 % - Assembling residual
+   -  3.9562e-05           - out
+   -  3.9625e-05           - out
+ 317  3.9625e-05    1.25e-07      621    2  621     2     -      0 43476  0.00096        -
+   -  3.9687e-05           - out
+   -   3.975e-05           - out
+ 318   3.975e-05    1.25e-07      623    2  623     2     -      0 43622  0.00097        -
+--------   Current Progress:  80 % - 
+Memory: 1777/1781 1822/1870
+--------   Current Progress:  80 % - Assembling residual
+   -  3.9812e-05           - out
+   -  3.9875e-05           - out
+ 319  3.9875e-05    1.25e-07      625    2  625     2     -      0 43768  0.00097        -
+--------   Current Progress:  81 % - Assembling residual
+Memory: 1781/1781 1826/1870
+--------   Current Progress:  81 % - 
+Memory: 1777/1781 1834/1870
+   -  3.9937e-05           - out
+   -       4e-05           - out
+ 320       4e-05    1.25e-07      627    2  627     2     -      0 43914  0.00096        -
+--------   Current Progress:  81 % - Assembling residual
+Memory: 1781/1781 1830/1870
+   -  4.0062e-05           - out
+   -  4.0125e-05           - out
+ 321  4.0125e-05    1.25e-07      629    2  629     2     -      0 44060  0.00094        -
+   -  4.0188e-05           - out
+   -   4.025e-05           - out
+ 322   4.025e-05    1.25e-07      631    2  631     2     -      0 44206   0.0009        -
+--------   Current Progress:  81 % - 
+Memory: 1781/1781 1834/1870
+--------   Current Progress:  81 % - Assembling residual
+   -  4.0312e-05           - out
+   -  4.0375e-05           - out
+ 323  4.0375e-05    1.25e-07      633    2  633     2     -      0 44349  0.00099        -
+--------   Current Progress:  82 % - Assembling residual
+Memory: 1780/1781 1850/1870
+--------   Current Progress:  82 % - 
+Memory: 1781/1781 1850/1870
+--------   Current Progress:  82 % - Assembling residual
+--------   Current Progress:  82 % - 
+Memory: 1779/1781 1846/1870
+--------   Current Progress:  82 % - Assembling residual
+   -  4.0438e-05           - out
+   -    4.05e-05           - out
+ 324    4.05e-05    1.25e-07      635    2  635     2     -      0 44490  0.00098        -
+--------   Current Progress:  82 % - 
+Memory: 1781/1781 1846/1870
+--------   Current Progress:  82 % - Assembling residual
+--------   Current Progress:  82 % - 
+Memory: 1777/1781 1842/1870
+--------   Current Progress:  82 % - Assembling residual
+   -  4.0562e-05           - out
+   -  4.0625e-05           - out
+ 325  4.0625e-05    1.25e-07      637    2  637     2     -      0 44629  0.00099        -
+--------   Current Progress:  82 % - 
+Memory: 1781/1781 1842/1870
+--------   Current Progress:  82 % - Assembling residual
+--------   Current Progress:  82 % - 
+--------   Current Progress:  82 % - Assembling residual
+   -  4.0687e-05           - out
+   -   4.075e-05           - out
+ 326   4.075e-05    1.25e-07      639    2  639     2     -      0 44768  0.00099        -
+--------   Current Progress:  82 % - 
+Memory: 1781/1781 1838/1870
+--------   Current Progress:  82 % - Assembling residual
+--------   Current Progress:  82 % - 
+Memory: 1781/1781 1839/1870
+--------   Current Progress:  82 % - Assembling residual
+   -  4.0812e-05           - out
+   -  4.0875e-05           - out
+ 327  4.0875e-05    1.25e-07      641    2  641     2     -      0 44909  0.00098        -
+--------   Current Progress:  83 % - Assembling residual
+   -  4.0937e-05           - out
+   -     4.1e-05           - out
+ 328     4.1e-05    1.25e-07      643    2  643     2     -      0 45051    0.001        -
+--------   Current Progress:  83 % - 
+Memory: 1781/1781 1835/1870
+--------   Current Progress:  83 % - Assembling residual
+--------   Current Progress:  83 % - 
+--------   Current Progress:  83 % - Assembling residual
+--------   Current Progress:  83 % - 
+   -  4.1062e-05           - out
+   -  4.1125e-05           - out
+ 329  4.1125e-05    1.25e-07      645    2  645     2     -      0 45196    0.001        -
+--------   Current Progress:  83 % - Assembling residual
+Memory: 1781/1781 1831/1870
+   -  4.1187e-05           - out
+   -   4.125e-05           - out
+ 330   4.125e-05    1.25e-07      647    2  647     2     -      0 45342  0.00096        -
+--------   Current Progress:  83 % - 
+Memory: 1777/1781 1827/1870
+--------   Current Progress:  83 % - Assembling residual
+   -  4.1313e-05           - out
+   -  4.1375e-05           - out
+ 331  4.1375e-05    1.25e-07      649    2  649     2     -      0 45488    0.001        -
+   -  4.1437e-05           - out
+   -    4.15e-05           - out
+ 332    4.15e-05    1.25e-07      651    2  651     2     -      0 45635  0.00096        -
+--------   Current Progress:  84 % - Assembling residual
+Memory: 1781/1781 1843/1870
+   -  4.1563e-05           - out
+   -  4.1625e-05           - out
+ 333  4.1625e-05    1.25e-07      653    2  653     2     -      0 45782  0.00098        -
+--------   Current Progress:  84 % - 
+Memory: 1777/1781 1839/1870
+   -  4.1687e-05           - out
+   -   4.175e-05           - out
+ 334   4.175e-05    1.25e-07      655    2  655     2     -      0 45929  0.00099        -
+--------   Current Progress:  84 % - Assembling residual
+Memory: 1781/1781 1835/1870
+--------   Current Progress:  84 % - 
+Memory: 1777/1781 1831/1870
+--------   Current Progress:  84 % - Assembling residual
+   -  4.1812e-05           - out
+   -  4.1875e-05           - out
+ 335  4.1875e-05    1.25e-07      657    2  657     2     -      0 46076  0.00099        -
+--------   Current Progress:  84 % - 
+Memory: 1780/1782 1843/1870
+--------   Current Progress:  84 % - Assembling residual
+   -  4.1937e-05           - out
+   -     4.2e-05           - out
+ 336     4.2e-05    1.25e-07      659    2  659     2     -      0 46223  0.00099        -
+--------   Current Progress:  85 % - Assembling residual
+Memory: 1781/1782 1839/1870
+--------   Current Progress:  85 % - 
+Memory: 1777/1782 1831/1870
+--------   Current Progress:  85 % - Assembling residual
+--------   Current Progress:  85 % - 
+Memory: 1777/1782 1823/1870
+--------   Current Progress:  85 % - Assembling residual
+   -  4.2062e-05           - out
+   -  4.2125e-05           - out
+ 337  4.2125e-05    1.25e-07      661    2  661     2     -      0 46370  0.00098        -
+--------   Current Progress:  85 % - 
+Memory: 1781/1782 1851/1870
+--------   Current Progress:  85 % - Assembling residual
+   -  4.2187e-05           - out
+   -   4.225e-05           - out
+ 338   4.225e-05    1.25e-07      663    2  663     2     -      0 46517  0.00096        -
+   -  4.2312e-05           - out
+   -  4.2375e-05           - out
+ 339  4.2375e-05    1.25e-07      665    2  665     2     -      0 46664  0.00095        -
+--------   Current Progress:  85 % - 
+Memory: 1781/1782 1843/1870
+--------   Current Progress:  85 % - Assembling residual
+--------   Current Progress:  85 % - 
+--------   Current Progress:  85 % - Assembling residual
+   -  4.2437e-05           - out
+   -    4.25e-05           - out
+ 340    4.25e-05    1.25e-07      667    2  667     2     -      0 46810  0.00099        -
+--------   Current Progress:  86 % - Assembling residual
+Memory: 1781/1782 1839/1870
+--------   Current Progress:  86 % - 
+--------   Current Progress:  86 % - Assembling residual
+--------   Current Progress:  86 % - 
+--------   Current Progress:  86 % - Assembling residual
+   -  4.2562e-05           - out
+   -  4.2625e-05           - out
+ 341  4.2625e-05    1.25e-07      669    2  669     2     -      0 46956  0.00097        -
+--------   Current Progress:  86 % - 
+Memory: 1777/1782 1827/1870
+   -  4.2688e-05           - out
+   -   4.275e-05           - out
+ 342   4.275e-05    1.25e-07      671    2  671     2     -      0 47102  0.00094        -
+--------   Current Progress:  86 % - Assembling residual
+Memory: 1781/1782 1827/1870
+--------   Current Progress:  86 % - 
+Memory: 1777/1782 1823/1870
+--------   Current Progress:  86 % - Assembling residual
+   -  4.2812e-05           - out
+   -  4.2875e-05           - out
+ 343  4.2875e-05    1.25e-07      673    2  673     2     -      0 47248   0.0009        -
+--------   Current Progress:  86 % - 
+Memory: 1777/1782 1835/1870
+   -  4.2938e-05           - out
+   -     4.3e-05           - out
+ 344     4.3e-05    1.25e-07      675    2  675     2     -      0 47391  0.00099        -
+--------   Current Progress:  87 % - Assembling residual
+Memory: 1781/1782 1835/1870
+--------   Current Progress:  87 % - 
+Memory: 1777/1782 1831/1870
+--------   Current Progress:  87 % - Assembling residual
+   -  4.3062e-05           - out
+   -  4.3125e-05           - out
+ 345  4.3125e-05    1.25e-07      677    2  677     2     -      0 47532  0.00095        -
+   -  4.3187e-05           - out
+   -   4.325e-05           - out
+ 346   4.325e-05    1.25e-07      679    2  679     2     -      0 47671  0.00098        -
+--------   Current Progress:  87 % - 
+Memory: 1781/1782 1831/1870
+--------   Current Progress:  87 % - Assembling residual
+--------   Current Progress:  87 % - 
+   -  4.3312e-05           - out
+   -  4.3375e-05           - out
+ 347  4.3375e-05    1.25e-07      681    2  681     2     -      0 47812  0.00098        -
+--------   Current Progress:  87 % - Assembling residual
+--------   Current Progress:  87 % - 
+--------   Current Progress:  87 % - Assembling residual
+   -  4.3437e-05           - out
+   -    4.35e-05           - out
+ 348    4.35e-05    1.25e-07      683    2  683     2     -      0 47955    0.001        -
+--------   Current Progress:  88 % - Assembling residual
+Memory: 1781/1782 1827/1870
+   -  4.3562e-05           - out
+   -  4.3625e-05           - out
+ 349  4.3625e-05    1.25e-07      685    2  685     2     -      0 48101  0.00093        -
+   -  4.3687e-05           - out
+   -   4.375e-05           - out
+ 350   4.375e-05    1.25e-07      687    2  687     2     -      0 48248  0.00093        -
+--------   Current Progress:  88 % - 
+--------   Current Progress:  88 % - Assembling residual
+--------   Current Progress:  88 % - 
+--------   Current Progress:  88 % - Assembling residual
+   -  4.3813e-05           - out
+   -  4.3875e-05           - out
+ 351  4.3875e-05    1.25e-07      689    2  689     2     -      0 48395  0.00099        -
+--------   Current Progress:  88 % - 
+--------   Current Progress:  88 % - Assembling residual
+   -  4.3937e-05           - out
+   -     4.4e-05           - out
+ 352     4.4e-05    1.25e-07      691    2  691     2     -      0 48543  0.00096        -
+--------   Current Progress:  89 % - Assembling residual
+--------   Current Progress:  89 % - 
+--------   Current Progress:  89 % - Assembling residual
+--------   Current Progress:  89 % - 
+--------   Current Progress:  89 % - Assembling residual
+--------   Current Progress:  89 % - 
+   -  4.4063e-05           - out
+   -  4.4125e-05           - out
+ 353  4.4125e-05    1.25e-07      693    2  693     2     -      0 48691  0.00098        -
+--------   Current Progress:  89 % - Assembling residual
+--------   Current Progress:  89 % - 
+--------   Current Progress:  89 % - Assembling residual
+   -  4.4187e-05           - out
+   -   4.425e-05           - out
+ 354   4.425e-05    1.25e-07      695    2  695     2     -      0 48839  0.00099        -
+   -  4.4312e-05           - out
+   -  4.4375e-05           - out
+ 355  4.4375e-05    1.25e-07      697    2  697     2     -      0 48987  0.00098        -
+--------   Current Progress:  89 % - 
+--------   Current Progress:  89 % - Assembling residual
+   -  4.4437e-05           - out
+   -    4.45e-05           - out
+ 356    4.45e-05    1.25e-07      699    2  699     2     -      0 49135  0.00096        -
+   -  4.4562e-05           - out
+   -  4.4625e-05           - out
+ 357  4.4625e-05    1.25e-07      701    2  701     2     -      0 49282  0.00099        -
+---------  Current Progress:  90 % - Assembling residual
+   -  4.4687e-05           - out
+   -   4.475e-05           - out
+ 358   4.475e-05    1.25e-07      703    2  703     2     -      0 49429  0.00096        -
+---------  Current Progress:  90 % - 
+Memory: 1777/1782 1835/1870
+---------  Current Progress:  90 % - Assembling residual
+   -  4.4812e-05           - out
+   -  4.4875e-05           - out
+ 359  4.4875e-05    1.25e-07      705    2  705     2     -      0 49575  0.00099        -
+---------  Current Progress:  90 % - 
+Memory: 1781/1782 1831/1870
+---------  Current Progress:  90 % - Assembling residual
+---------  Current Progress:  90 % - 
+   -  4.4938e-05           - out
+   -     4.5e-05           - out
+ 360     4.5e-05    1.25e-07      707    2  707     2     -      0 49721  0.00096        -
+---------  Current Progress:  90 % - Assembling residual
+Memory: 1781/1782 1827/1870
+   -  4.5062e-05           - out
+   -  4.5125e-05           - out
+ 361  4.5125e-05    1.25e-07      709    2  709     2     -      0 49867  0.00094        -
+---------  Current Progress:  91 % - Assembling residual
+---------  Current Progress:  91 % - 
+---------  Current Progress:  91 % - Assembling residual
+   -  4.5188e-05           - out
+   -   4.525e-05           - out
+ 362   4.525e-05    1.25e-07      711    2  711     2     -      0 50013  0.00091        -
+---------  Current Progress:  91 % - 
+---------  Current Progress:  91 % - Assembling residual
+   -  4.5312e-05           - out
+   -  4.5375e-05           - out
+ 363  4.5375e-05    1.25e-07      713    2  713     2     -      0 50158  0.00099        -
+   -  4.5437e-05           - out
+   -    4.55e-05           - out
+ 364    4.55e-05    1.25e-07      715    2  715     2     -      0 50302  0.00099        -
+---------  Current Progress:  91 % - 
+---------  Current Progress:  91 % - Assembling residual
+   -  4.5562e-05           - out
+   -  4.5625e-05           - out
+ 365  4.5625e-05    1.25e-07      717    2  717     2     -      0 50444  0.00099        -
+---------  Current Progress:  92 % - Assembling residual
+---------  Current Progress:  92 % - 
+Memory: 1782/1782 1843/1870
+   -  4.5687e-05           - out
+   -   4.575e-05           - out
+ 366   4.575e-05    1.25e-07      719    2  719     2     -      0 50586  0.00093        -
+---------  Current Progress:  92 % - Assembling residual
+Memory: 1781/1782 1839/1870
+---------  Current Progress:  92 % - 
+---------  Current Progress:  92 % - Assembling residual
+   -  4.5812e-05           - out
+   -  4.5875e-05           - out
+ 367  4.5875e-05    1.25e-07      721    2  721     2     -      0 50728  0.00097        -
+---------  Current Progress:  92 % - 
+Memory: 1781/1782 1835/1870
+---------  Current Progress:  92 % - Assembling residual
+---------  Current Progress:  92 % - 
+---------  Current Progress:  92 % - Assembling residual
+---------  Current Progress:  92 % - 
+   -  4.5937e-05           - out
+   -     4.6e-05           - out
+ 368     4.6e-05    1.25e-07      723    2  723     2     -      0 50872  0.00098        -
+---------  Current Progress:  92 % - Assembling residual
+Memory: 1782/1782 1835/1870
+   -  4.6062e-05           - out
+   -  4.6125e-05           - out
+ 369  4.6125e-05    1.25e-07      725    2  725     2     -      0 51018  0.00092        -
+---------  Current Progress:  93 % - Assembling residual
+Memory: 1781/1782 1827/1870
+---------  Current Progress:  93 % - 
+---------  Current Progress:  93 % - Assembling residual
+   -  4.6187e-05           - out
+   -   4.625e-05           - out
+ 370   4.625e-05    1.25e-07      727    2  727     2     -      0 51164  0.00098        -
+---------  Current Progress:  93 % - 
+Memory: 1781/1782 1839/1870
+   -  4.6313e-05           - out
+   -  4.6375e-05           - out
+ 371  4.6375e-05    1.25e-07      729    2  729     2     -      0 51311  0.00096        -
+---------  Current Progress:  93 % - Assembling residual
+Memory: 1782/1782 1839/1870
+---------  Current Progress:  93 % - 
+Memory: 1781/1782 1827/1870
+---------  Current Progress:  93 % - Assembling residual
+   -  4.6437e-05           - out
+   -    4.65e-05           - out
+ 372    4.65e-05    1.25e-07      731    2  731     2     -      0 51458  0.00099        -
+---------  Current Progress:  93 % - 
+---------  Current Progress:  93 % - Assembling residual
+   -  4.6563e-05           - out
+   -  4.6625e-05           - out
+ 373  4.6625e-05    1.25e-07      733    2  733     2     -      0 51606  0.00095        -
+---------  Current Progress:  94 % - Assembling residual
+Memory: 1782/1782 1839/1870
+---------  Current Progress:  94 % - 
+Memory: 1781/1782 1831/1870
+---------  Current Progress:  94 % - Assembling residual
+   -  4.6687e-05           - out
+   -   4.675e-05           - out
+ 374   4.675e-05    1.25e-07      735    2  735     2     -      0 51754  0.00095        -
+---------  Current Progress:  94 % - 
+---------  Current Progress:  94 % - Assembling residual
+   -  4.6812e-05           - out
+   -  4.6875e-05           - out
+ 375  4.6875e-05    1.25e-07      737    2  737     2     -      0 51901  0.00099        -
+---------  Current Progress:  94 % - 
+Memory: 1781/1782 1839/1870
+---------  Current Progress:  94 % - Assembling residual
+   -  4.6937e-05           - out
+   -     4.7e-05           - out
+ 376     4.7e-05    1.25e-07      739    2  739     2     -      0 52048  0.00097        -
+---------  Current Progress:  94 % - 
+Memory: 1781/1782 1831/1870
+---------  Current Progress:  94 % - Assembling residual
+---------  Current Progress:  94 % - 
+---------  Current Progress:  94 % - Assembling residual
+   -  4.7062e-05           - out
+   -  4.7125e-05           - out
+ 377  4.7125e-05    1.25e-07      741    2  741     2     -      0 52195  0.00095        -
+---------  Current Progress:  94 % - 
+---------  Current Progress:  94 % - Assembling residual
+---------  Current Progress:  94 % - 
+---------  Current Progress:  94 % - Assembling residual
+   -  4.7187e-05           - out
+   -   4.725e-05           - out
+ 378   4.725e-05    1.25e-07      743    2  743     2     -      0 52341  0.00098        -
+---------  Current Progress:  95 % - Assembling residual
+Memory: 1782/1782 1831/1870
+   -  4.7312e-05           - out
+   -  4.7375e-05           - out
+ 379  4.7375e-05    1.25e-07      745    2  745     2     -      0 52487  0.00095        -
+   -  4.7438e-05           - out
+   -    4.75e-05           - out
+ 380    4.75e-05    1.25e-07      747    2  747     2     -      0 52633  0.00092        -
+---------  Current Progress:  95 % - 
+Memory: 1782/1782 1843/1870
+---------  Current Progress:  95 % - Assembling residual
+---------  Current Progress:  95 % - 
+Memory: 1781/1782 1839/1870
+---------  Current Progress:  95 % - Assembling residual
+Memory: 1782/1782 1839/1870
+---------  Current Progress:  95 % - 
+Memory: 1781/1782 1835/1870
+   -  4.7562e-05           - out
+   -  4.7625e-05           - out
+ 381  4.7625e-05    1.25e-07      749    2  749     2     -      0 52778  0.00098        -
+---------  Current Progress:  95 % - Assembling residual
+Memory: 1781/1782 1831/1870
+---------  Current Progress:  95 % - 
+---------  Current Progress:  95 % - Assembling residual
+   -  4.7688e-05           - out
+   -   4.775e-05           - out
+ 382   4.775e-05    1.25e-07      751    2  751     2     -      0 52922  0.00098        -
+---------  Current Progress:  96 % - Assembling residual
+Memory: 1782/1782 1831/1870
+---------  Current Progress:  96 % - 
+Memory: 1781/1782 1827/1870
+---------  Current Progress:  96 % - Assembling residual
+---------  Current Progress:  96 % - 
+---------  Current Progress:  96 % - Assembling residual
+---------  Current Progress:  96 % - 
+---------  Current Progress:  96 % - Assembling residual
+   -  4.7812e-05           - out
+   -  4.7875e-05           - out
+ 383  4.7875e-05    1.25e-07      753    2  753     2     -      0 53065    0.001        -
+---------  Current Progress:  96 % - 
+Memory: 1781/1785 1835/1870
+---------  Current Progress:  96 % - Assembling residual
+   -  4.7937e-05           - out
+   -     4.8e-05           - out
+ 384     4.8e-05    1.25e-07      755    2  755     2     -      0 53208  0.00099        -
+---------  Current Progress:  96 % - 
+---------  Current Progress:  96 % - Assembling residual
+---------  Current Progress:  96 % - 
+---------  Current Progress:  96 % - Assembling residual
+   -  4.8062e-05           - out
+   -  4.8125e-05           - out
+ 385  4.8125e-05    1.25e-07      757    2  757     2     -      0 53351  0.00099        -
+---------  Current Progress:  96 % - 
+Memory: 1781/1785 1831/1870
+---------  Current Progress:  96 % - Assembling residual
+Memory: 1782/1785 1831/1870
+---------  Current Progress:  96 % - 
+Memory: 1781/1785 1827/1870
+---------  Current Progress:  96 % - Assembling residual
+---------  Current Progress:  96 % - 
+Memory: 1782/1785 1843/1870
+   -  4.8187e-05           - out
+   -   4.825e-05           - out
+ 386   4.825e-05    1.25e-07      759    2  759     2     -      0 53494  0.00099        -
+---------  Current Progress:  97 % - Assembling residual
+---------  Current Progress:  97 % - 
+---------  Current Progress:  97 % - Assembling residual
+   -  4.8312e-05           - out
+   -  4.8375e-05           - out
+ 387  4.8375e-05    1.25e-07      761    2  761     2     -      0 53637  0.00099        -
+---------  Current Progress:  97 % - 
+---------  Current Progress:  97 % - Assembling residual
+---------  Current Progress:  97 % - 
+---------  Current Progress:  97 % - Assembling residual
+   -  4.8437e-05           - out
+   -    4.85e-05           - out
+ 388    4.85e-05    1.25e-07      763    2  763     2     -      0 53781  0.00097        -
+---------  Current Progress:  97 % - 
+Memory: 1781/1785 1835/1870
+---------  Current Progress:  97 % - Assembling residual
+   -  4.8562e-05           - out
+   -  4.8625e-05           - out
+ 389  4.8625e-05    1.25e-07      765    2  765     2     -      0 53925  0.00099        -
+   -  4.8687e-05           - out
+   -   4.875e-05           - out
+ 390   4.875e-05    1.25e-07      767    2  767     2     -      0 54070    0.001        -
+---------  Current Progress:  98 % - Assembling residual
+Memory: 1781/1785 1827/1870
+---------  Current Progress:  98 % - 
+---------  Current Progress:  98 % - Assembling residual
+---------  Current Progress:  98 % - 
+---------  Current Progress:  98 % - Assembling residual
+---------  Current Progress:  98 % - 
+   -  4.8813e-05           - out
+   -  4.8875e-05           - out
+ 391  4.8875e-05    1.25e-07      769    2  769     2     -      0 54216  0.00093        -
+---------  Current Progress:  98 % - Assembling residual
+---------  Current Progress:  98 % - 
+---------  Current Progress:  98 % - Assembling residual
+   -  4.8937e-05           - out
+   -     4.9e-05           - out
+ 392     4.9e-05    1.25e-07      771    2  771     2     -      0 54362  0.00095        -
+   -  4.9062e-05           - out
+   -  4.9125e-05           - out
+ 393  4.9125e-05    1.25e-07      773    2  773     2     -      0 54508  0.00096        -
+   -  4.9187e-05           - out
+   -   4.925e-05           - out
+ 394   4.925e-05    1.25e-07      775    2  775     2     -      0 54654  0.00097        -
+---------  Current Progress:  99 % - Assembling residual
+Memory: 1781/1785 1831/1870
+---------  Current Progress:  99 % - 
+---------  Current Progress:  99 % - Assembling residual
+---------  Current Progress:  99 % - 
+   -  4.9312e-05           - out
+   -  4.9375e-05           - out
+ 395  4.9375e-05    1.25e-07      777    2  777     2     -      0 54800  0.00096        -
+---------  Current Progress:  99 % - Assembling residual
+---------  Current Progress:  99 % - 
+Memory: 1781/1785 1839/1870
+---------  Current Progress:  99 % - Assembling residual
+   -  4.9437e-05           - out
+   -    4.95e-05           - out
+ 396    4.95e-05    1.25e-07      779    2  779     2     -      0 54946  0.00095        -
+---------  Current Progress:  99 % - 
+Memory: 1777/1785 1827/1870
+---------  Current Progress:  99 % - Assembling residual
+---------  Current Progress:  99 % - 
+---------  Current Progress:  99 % - Assembling residual
+   -  4.9562e-05           - out
+   -  4.9625e-05           - out
+ 397  4.9625e-05    1.25e-07      781    2  781     2     -      0 55092  0.00093        -
+---------  Current Progress:  99 % - 
+Memory: 1782/1785 1839/1870
+   -  4.9687e-05           - out
+   -   4.975e-05           - out
+ 398   4.975e-05    1.25e-07      783    2  783     2     -      0 55238  0.00092        -
+---------- Current Progress: 100 % - Assembling residual
+   -  4.9812e-05           - out
+   -  4.9875e-05           - out
+ 399  4.9875e-05    1.25e-07      785    2  785     2     -      0 55382  0.00099        -
+---------- Current Progress: 100 % - 
+Memory: 1782/1785 1831/1870
+---------- Current Progress: 100 % - Assembling residual
+   -  4.9938e-05           - out
+   -       5e-05           - out
+ 400       5e-05    1.25e-07      787    2  787     2     -      0 55525    0.001        -
+---------- Current Progress: 100 % - 
+Memory: 1782/1785 1844/1870
+Solution time: 5345 s. (1 hour, 29 minutes, 5 seconds)
+Physical memory: 1.79 GB
+Virtual memory: 1.89 GB
+Ended at Dec 20, 2026, 4:18:20 AM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 5358 s.
+Total time: 5358 s.

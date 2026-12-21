@@ -1,0 +1,18 @@
+﻿2026-12-20T02:12:29  start, 16 cases, caps 24 GB / 150 min
+2026-12-20T02:13:19  d3_direct_h1000_dt250: exit 0, wall 47.38 s, peak working set 1747.3 MB, peak private 2172.7 MB
+2026-12-20T02:14:48  d3_amg_h1000_dt250: exit 0, wall 86.17 s, peak working set 1447 MB, peak private 1779.2 MB
+2026-12-20T02:23:16  d3_mf_h1000_dt250: exit 0, wall 505.69 s, peak working set 1187.4 MB, peak private 1256.3 MB
+2026-12-20T02:23:47  d3_cg1_h500: exit 0, wall 28.25 s, peak working set 1120.1 MB, peak private 1200.4 MB
+2026-12-20T02:30:47  d3_dg4_h4000: exit 0, wall 417.5 s, peak working set 1077.4 MB, peak private 1244.1 MB
+2026-12-20T02:35:12  d3_direct_h500_dt125: exit 0, wall 262.2 s, peak working set 5832.8 MB, peak private 6676 MB
+2026-12-20T02:48:59  d3_amg_h500_dt125: exit 0, wall 824.26 s, peak working set 3044.4 MB, peak private 3438.1 MB
+2026-12-20T04:18:22  d3_mf_h500_dt125: exit 0, wall 5360.38 s, peak working set 1844.1 MB, peak private 1901.8 MB
+2026-12-20T04:20:03  d3_cg1_h250: exit 0, wall 98.18 s, peak working set 1686.2 MB, peak private 1765.5 MB
+2026-12-20T04:40:22  d3_dg4_h2000: exit 0, wall 1217.14 s, peak working set 1721.4 MB, peak private 1925.2 MB
+2026-12-20T04:42:06  d3_direct_h250_dt62p5: exit 1, wall 101.48 s, peak working set 18912.8 MB, peak private 29616.1 MB
+2026-12-20T04:42:06  skip d3_amg_h250_dt62p5 (stopped before: deferred: estimated 2.5 h at about 2.2M DOF, at the 150 min cap; rerun alone with -MaxMinutes 240)
+2026-12-20T05:01:34  d3_cg1_h125: exit 0, wall 1165.2 s, peak working set 5596.2 MB, peak private 5915.7 MB
+2026-12-20T06:22:40  d3_dg4_h1000: exit 0, wall 4864.35 s, peak working set 4108.7 MB, peak private 4342.9 MB
+2026-12-20T06:25:57  d3_cudss_h500_dt125: exit 0, wall 194.1 s, peak working set 4640.3 MB, peak private 9264.3 MB
+2026-12-20T06:26:32  d3_cudss_h250_dt62p5: exit 1, wall 32.64 s, peak working set 14129.1 MB, peak private 30387.3 MB
+2026-12-20T06:26:32  end

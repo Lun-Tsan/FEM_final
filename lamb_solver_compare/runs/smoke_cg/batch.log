@@ -1,0 +1,172 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Thu Dec 17 18:20:26 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\smoke_cg\Lamb_smoke_cg.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 520/536 593/613
+           Current Progress:   0 % - Rectangle 1
+Memory: 553/553 610/613
+           Current Progress:   5 % - Rectangle 2
+Memory: 554/554 610/613
+-          Current Progress:  10 % - Rectangle 3
+-          Current Progress:  14 % - Rectangle 4
+-          Current Progress:  19 % - Rectangle 5
+Memory: 555/555 610/613
+--         Current Progress:  24 % - Rectangle 6
+--         Current Progress:  29 % - Rectangle 7
+---        Current Progress:  33 % - Rectangle 8
+---        Current Progress:  38 % - Rectangle 9
+----       Current Progress:  43 % - Rectangle 10
+----       Current Progress:  48 % - Rectangle 11
+-----      Current Progress:  52 % - Form Union
+Memory: 556/556 610/613
+---------  Current Progress:  92 % - Resolving domains and void regions
+Memory: 558/558 622/622
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 564/564 624/624
+           Current Progress:   0 % - Mapped 1
+Memory: 711/717 769/775
+Number of vertex elements: 21
+Number of boundary elements: 1512
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 708/717 765/775
+----       Current Progress:  47 % - Generating equations
+Memory: 743/753 800/812
+------     Current Progress:  60 % - Generating equations
+Memory: 744/755 803/812
+-----      Current Progress:  54 % - Generating equations
+Memory: 755/759 811/815
+<---- Compile Equations: Explicit Dynamics in Study 1/Solution 1 (sol1) --------
+Started at Dec 17, 2026, 6:20:33 PM.
+Geometry shape function: Linear Lagrange
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 764/779 824/836
+           Current Progress:   2 % - Compile Equations: Explicit Dynamics
+Memory: 779/779 832/836
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 788/794 909/916
+Time: 1 s.
+Physical memory: 797 MB
+Virtual memory: 916 MB
+Ended at Dec 17, 2026, 6:20:34 PM.
+----- Compile Equations: Explicit Dynamics in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 17, 2026, 6:20:34 PM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 795/801 906/916
+Solution time: 0 s.
+Physical memory: 801 MB
+Virtual memory: 913 MB
+Ended at Dec 17, 2026, 6:20:34 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 17, 2026, 6:20:34 PM.
+Time-dependent solver (Verlet)
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Analysis of Variables:
+FEM Variables with second-order time derivatives:
+comp1.u
+comp1.v
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Number of degrees of freedom solved for: 3004 (plus 3 internal DOFs).
+Step        Time    Stepsize      Res
+   -           0           - out
+   -    6.25e-08           - out
+   1  6.8025e-08  6.8025e-08        2
+   -   5.625e-07           - out
+   9  6.1222e-07  6.8025e-08       10
+   -    1.25e-06           - out
+  19  1.2925e-06  6.8025e-08       20
+   -  2.0625e-06           - out
+  31  2.1088e-06  6.8025e-08       32
+   -  2.9375e-06           - out
+  44  2.9931e-06  6.8025e-08       45
+   -  3.8125e-06           - out
+   -   3.875e-06           - out
+  57  3.8774e-06  6.8025e-08       58
+   -  4.8125e-06           - out
+  71  4.8298e-06  6.8025e-08       72
+   -    5.75e-06           - out
+  85  5.7821e-06  6.8025e-08       86
+   -  6.5625e-06           - out
+  97  6.5984e-06  6.8025e-08       98
+   -     7.5e-06           - out
+ 111  7.5508e-06  6.8025e-08      112
+   -  8.4375e-06           - out
+   -     8.5e-06           - out
+ 125  8.5031e-06  6.8025e-08      126
+   -  9.4375e-06           - out
+ 139  9.4554e-06  6.8025e-08      140
+   -  1.0437e-05           - out
+ 154  1.0476e-05  6.8025e-08      155
+   -  1.1187e-05           - out
+ 165  1.1224e-05  6.8025e-08      166
+   -  1.1875e-05           - out
+ 175  1.1904e-05  6.8025e-08      176
+   -  1.2625e-05           - out
+ 186  1.2653e-05  6.8025e-08      187
+   -  1.3375e-05           - out
+ 197  1.3401e-05  6.8025e-08      198
+   -  1.4125e-05           - out
+ 208  1.4149e-05  6.8025e-08      209
+   -  1.4875e-05           - out
+ 219  1.4897e-05  6.8025e-08      220
+   -  1.5687e-05           - out
+ 231  1.5714e-05  6.8025e-08      232
+   -  1.6437e-05           - out
+ 242  1.6462e-05  6.8025e-08      243
+   -  1.7187e-05           - out
+ 253   1.721e-05  6.8025e-08      254
+   -  1.7937e-05           - out
+ 264  1.7959e-05  6.8025e-08      265
+   -  1.8688e-05           - out
+ 275  1.8707e-05  6.8025e-08      276
+   -    1.95e-05           - out
+ 287  1.9523e-05  6.8025e-08      288
+   -   2.025e-05           - out
+ 298  2.0271e-05  6.8025e-08      299
+   -     2.1e-05           - out
+ 309   2.102e-05  6.8025e-08      310
+   -   2.175e-05           - out
+ 320  2.1768e-05  6.8025e-08      321
+   -  2.2687e-05           - out
+ 334   2.272e-05  6.8025e-08      335
+   -  2.3687e-05           - out
+ 349  2.3741e-05  6.8025e-08      350
+   -   2.475e-05           - out
+ 364  2.4761e-05  6.8025e-08      365
+   -  2.5812e-05           - out
+ 380  2.5849e-05  6.8025e-08      381
+   -  2.6875e-05           - out
+   -  2.6937e-05           - out
+ 396  2.6938e-05  6.8025e-08      397
+   -  2.7937e-05           - out
+ 411  2.7958e-05  6.8025e-08      412
+   -     2.9e-05           - out
+ 427  2.9047e-05  6.8025e-08      428
+   -  2.9812e-05           - out
+ 439  2.9863e-05  6.8025e-08      440
+ 442  3.0067e-05  6.8025e-08      443
+---------- Current Progress: 100 % - 
+Memory: 851/855 919/923
+Solution time: 1 s.
+Physical memory: 857 MB
+Virtual memory: 962 MB
+Ended at Dec 17, 2026, 6:20:34 PM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 9 s.
+Total time: 9 s.

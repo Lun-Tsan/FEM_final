@@ -1,0 +1,2000 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sat Dec 19 23:44:14 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\mf_h250_dt250\Lamb_mf_h250_dt250.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 549/554 603/608
+           Current Progress:   0 % - Rectangle 1
+Memory: 554/554 608/608
+           Current Progress:   5 % - Rectangle 2
+Memory: 555/555 608/608
+-          Current Progress:  10 % - Rectangle 3
+Memory: 557/557 611/612
+-          Current Progress:  14 % - Rectangle 4
+Memory: 559/559 612/612
+-          Current Progress:  19 % - Rectangle 5
+--         Current Progress:  24 % - Rectangle 6
+--         Current Progress:  29 % - Rectangle 7
+Memory: 556/559 609/612
+---        Current Progress:  33 % - Rectangle 8
+---        Current Progress:  38 % - Rectangle 9
+----       Current Progress:  43 % - Rectangle 10
+----       Current Progress:  48 % - Rectangle 11
+-----      Current Progress:  52 % - Form Union
+---------  Current Progress:  92 % - Resolving domains and void regions
+Memory: 558/559 617/617
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 549/560 604/619
+           Current Progress:   0 % - Mapped 1
+Memory: 820/824 888/892
+Number of vertex elements: 21
+Number of boundary elements: 3024
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 824/826 888/892
+----       Current Progress:  47 % - Generating equations
+Memory: 828/838 893/901
+------     Current Progress:  60 % - Generating equations
+Memory: 828/838 881/901
+-----      Current Progress:  54 % - Generating equations
+Memory: 848/851 901/903
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 19, 2026, 11:44:23 PM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 836/851 887/903
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 863/863 910/910
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 875/876 922/926
+Time: 1 s.
+Physical memory: 880 MB
+Virtual memory: 926 MB
+Ended at Dec 19, 2026, 11:44:24 PM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 19, 2026, 11:44:24 PM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 879/880 923/926
+Solution time: 0 s.
+Physical memory: 879 MB
+Virtual memory: 923 MB
+Ended at Dec 19, 2026, 11:44:24 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 19, 2026, 11:44:24 PM.
+Time-dependent solver (Generalized alpha)
+Number of degrees of freedom solved for: 27978 (plus 3 internal DOFs).
+Symmetry detection has been postponed.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail LinIt   LinErr   LinRes
+   -           0           - out
+Symmetry detection has been postponed.
+   -    6.25e-08           - out
+   -    1.25e-07           - out
+   -   1.875e-07           - out
+   1     2.5e-07     2.5e-07 out    2    2    2     2     -      0   130  0.00098        -
+           Current Progress:   4 % - Assembling residual
+Memory: 926/930 981/985
+   -   3.125e-07           - out
+   -    3.75e-07           - out
+   -   4.375e-07           - out
+   2       5e-07     2.5e-07 out    4    2    4     2     -      0   261  0.00092        -
+   -   5.625e-07           - out
+   -    6.25e-07           - out
+   -   6.875e-07           - out
+   3     7.5e-07     2.5e-07 out    6    2    6     2     -      0   391  0.00091        -
+           Current Progress:   5 % - Assembling residual
+Memory: 910/930 959/985
+   -   8.125e-07           - out
+   -    8.75e-07           - out
+   -   9.375e-07           - out
+   4       1e-06     2.5e-07 out    8    2    8     2     -      0   518   0.0009        -
+           Current Progress:   5 % - 
+Memory: 912/930 959/985
+   -  1.0625e-06           - out
+   -   1.125e-06           - out
+   -  1.1875e-06           - out
+   5    1.25e-06     2.5e-07 out   10    2   10     2     -      0   643  0.00099        -
+   -  1.3125e-06           - out
+   -   1.375e-06           - out
+   -  1.4375e-06           - out
+   6     1.5e-06     2.5e-07 out   12    2   12     2     -      0   769   0.0009        -
+           Current Progress:   6 % - Assembling residual
+Memory: 913/930 959/985
+   -  1.5625e-06           - out
+   -   1.625e-06           - out
+   -  1.6875e-06           - out
+   7    1.75e-06     2.5e-07 out   14    2   14     2     -      0   896  0.00088        -
+   -  1.8125e-06           - out
+   -   1.875e-06           - out
+   -  1.9375e-06           - out
+   8       2e-06     2.5e-07 out   16    2   16     2     -      0  1023  0.00097        -
+   -  2.0625e-06           - out
+   -   2.125e-06           - out
+   -  2.1875e-06           - out
+   9    2.25e-06     2.5e-07 out   18    2   18     2     -      0  1152  0.00093        -
+   -  2.3125e-06           - out
+   -   2.375e-06           - out
+   -  2.4375e-06           - out
+   -     2.5e-06           - out
+  10     2.5e-06     2.5e-07       20    2   20     2     -      0  1284    0.001        -
+           Current Progress:   7 % - Assembling residual
+Memory: 914/930 962/985
+   -  2.5625e-06           - out
+   -   2.625e-06           - out
+   -  2.6875e-06           - out
+   -    2.75e-06           - out
+  11    2.75e-06     2.5e-07       22    2   22     2     -      0  1416  0.00092        -
+   -  2.8125e-06           - out
+   -   2.875e-06           - out
+   -  2.9375e-06           - out
+   -       3e-06           - out
+  12       3e-06     2.5e-07       24    2   24     2     -      0  1543  0.00093        -
+   -  3.0625e-06           - out
+   -   3.125e-06           - out
+   -  3.1875e-06           - out
+   -    3.25e-06           - out
+  13    3.25e-06     2.5e-07       26    2   26     2     -      0  1667  0.00096        -
+   -  3.3125e-06           - out
+   -   3.375e-06           - out
+   -  3.4375e-06           - out
+   -     3.5e-06           - out
+  14     3.5e-06     2.5e-07       28    2   28     2     -      0  1791  0.00095        -
+   -  3.5625e-06           - out
+   -   3.625e-06           - out
+   -  3.6875e-06           - out
+   -    3.75e-06           - out
+  15    3.75e-06     2.5e-07       30    2   30     2     -      0  1916  0.00097        -
+           Current Progress:   8 % - Assembling residual
+Memory: 915/930 962/985
+   -  3.8125e-06           - out
+   -   3.875e-06           - out
+   -  3.9375e-06           - out
+   -       4e-06           - out
+  16       4e-06     2.5e-07       32    2   32     2     -      0  2042  0.00091        -
+           Current Progress:   8 % - 
+Memory: 863/930 934/985
+   -  4.0625e-06           - out
+   -   4.125e-06           - out
+   -  4.1875e-06           - out
+   -    4.25e-06           - out
+  17    4.25e-06     2.5e-07       34    2   34     2     -      0  2168  0.00096        -
+   -  4.3125e-06           - out
+   -   4.375e-06           - out
+   -  4.4375e-06           - out
+   -     4.5e-06           - out
+  18     4.5e-06     2.5e-07       36    2   36     2     -      0  2295   0.0009        -
+           Current Progress:   9 % - Assembling residual
+   -  4.5625e-06           - out
+   -   4.625e-06           - out
+   -  4.6875e-06           - out
+   -    4.75e-06           - out
+  19    4.75e-06     2.5e-07       38    2   38     2     -      0  2423  0.00096        -
+   -  4.8125e-06           - out
+   -   4.875e-06           - out
+   -  4.9375e-06           - out
+   -       5e-06           - out
+  20       5e-06     2.5e-07       40    2   40     2     -      0  2554   0.0009        -
+   -  5.0625e-06           - out
+   -   5.125e-06           - out
+   -  5.1875e-06           - out
+   -    5.25e-06           - out
+  21    5.25e-06     2.5e-07       42    2   42     2     -      0  2677  0.00094        -
+   -  5.3125e-06           - out
+   -   5.375e-06           - out
+   -  5.4375e-06           - out
+   -     5.5e-06           - out
+  22     5.5e-06     2.5e-07       44    2   44     2     -      0  2798  0.00095        -
+   -  5.5625e-06           - out
+   -   5.625e-06           - out
+   -  5.6875e-06           - out
+   -    5.75e-06           - out
+  23    5.75e-06     2.5e-07       46    2   46     2     -      0  2920  0.00094        -
+   -  5.8125e-06           - out
+   -   5.875e-06           - out
+   -  5.9375e-06           - out
+   -       6e-06           - out
+  24       6e-06     2.5e-07       48    2   48     2     -      0  3043  0.00092        -
+-          Current Progress:  10 % - 
+   -  6.0625e-06           - out
+   -   6.125e-06           - out
+   -  6.1875e-06           - out
+   -    6.25e-06           - out
+  25    6.25e-06     2.5e-07       50    2   50     2     -      0  3167  0.00089        -
+   -  6.3125e-06           - out
+   -   6.375e-06           - out
+   -  6.4375e-06           - out
+   -     6.5e-06           - out
+  26     6.5e-06     2.5e-07       52    2   52     2     -      0  3291  0.00097        -
+   -  6.5625e-06           - out
+   -   6.625e-06           - out
+   -  6.6875e-06           - out
+   -    6.75e-06           - out
+  27    6.75e-06     2.5e-07       54    2   54     2     -      0  3416    0.001        -
+-          Current Progress:  11 % - Assembling residual
+   -  6.8125e-06           - out
+   -   6.875e-06           - out
+   -  6.9375e-06           - out
+   -       7e-06           - out
+  28       7e-06     2.5e-07       56    2   56     2     -      0  3543   0.0009        -
+   -  7.0625e-06           - out
+   -   7.125e-06           - out
+   -  7.1875e-06           - out
+   -    7.25e-06           - out
+  29    7.25e-06     2.5e-07       58    2   58     2     -      0  3672  0.00097        -
+   -  7.3125e-06           - out
+   -   7.375e-06           - out
+   -  7.4375e-06           - out
+   -     7.5e-06           - out
+  30     7.5e-06     2.5e-07       60    2   60     2     -      0  3804  0.00095        -
+   -  7.5625e-06           - out
+   -   7.625e-06           - out
+   -  7.6875e-06           - out
+   -    7.75e-06           - out
+  31    7.75e-06     2.5e-07       62    2   62     2     -      0  3930  0.00095        -
+   -  7.8125e-06           - out
+   -   7.875e-06           - out
+   -  7.9375e-06           - out
+   -       8e-06           - out
+  32       8e-06     2.5e-07       64    2   64     2     -      0  4050  0.00099        -
+-          Current Progress:  12 % - Solving linear system
+   -  8.0625e-06           - out
+   -   8.125e-06           - out
+   -  8.1875e-06           - out
+   -    8.25e-06           - out
+  33    8.25e-06     2.5e-07       66    2   66     2     -      0  4168  0.00099        -
+   -  8.3125e-06           - out
+   -   8.375e-06           - out
+   -  8.4375e-06           - out
+  34     8.5e-06     2.5e-07 out   68    2   68     2     -      0  4287  0.00099        -
+-          Current Progress:  12 % - Assembling residual
+   -  8.5625e-06           - out
+   -   8.625e-06           - out
+   -  8.6875e-06           - out
+  35    8.75e-06     2.5e-07 out   70    2   70     2     -      0  4408  0.00097        -
+   -  8.8125e-06           - out
+   -   8.875e-06           - out
+   -  8.9375e-06           - out
+  36       9e-06     2.5e-07 out   72    2   72     2     -      0  4531  0.00094        -
+-          Current Progress:  13 % - 
+   -  9.0625e-06           - out
+   -   9.125e-06           - out
+   -  9.1875e-06           - out
+  37    9.25e-06     2.5e-07 out   74    2   74     2     -      0  4655  0.00098        -
+   -  9.3125e-06           - out
+   -   9.375e-06           - out
+   -  9.4375e-06           - out
+  38     9.5e-06     2.5e-07 out   76    2   76     2     -      0  4781  0.00096        -
+-          Current Progress:  13 % - Assembling residual
+   -  9.5625e-06           - out
+   -   9.625e-06           - out
+   -  9.6875e-06           - out
+  39    9.75e-06     2.5e-07 out   78    2   78     2     -      0  4910    0.001        -
+-          Current Progress:  14 % - Assembling residual
+   -  9.8125e-06           - out
+   -   9.875e-06           - out
+   -  9.9375e-06           - out
+  40       1e-05     2.5e-07 out   80    2   80     2     -      0  5042  0.00097        -
+   -  1.0062e-05           - out
+   -  1.0125e-05           - out
+   -  1.0188e-05           - out
+  41   1.025e-05     2.5e-07 out   82    2   82     2     -      0  5170  0.00097        -
+   -  1.0312e-05           - out
+   -  1.0375e-05           - out
+   -  1.0437e-05           - out
+  42    1.05e-05     2.5e-07 out   84    2   84     2     -      0  5292    0.001        -
+   -  1.0562e-05           - out
+   -  1.0625e-05           - out
+   -  1.0687e-05           - out
+  43   1.075e-05     2.5e-07 out   86    2   86     2     -      0  5412  0.00097        -
+-          Current Progress:  15 % - Assembling residual
+   -  1.0813e-05           - out
+   -  1.0875e-05           - out
+   -  1.0937e-05           - out
+  44     1.1e-05     2.5e-07 out   88    2   88     2     -      0  5531  0.00093        -
+   -  1.1062e-05           - out
+   -  1.1125e-05           - out
+   -  1.1187e-05           - out
+  45   1.125e-05     2.5e-07 out   90    2   90     2     -      0  5650  0.00096        -
+   -  1.1312e-05           - out
+   -  1.1375e-05           - out
+   -  1.1438e-05           - out
+  46    1.15e-05     2.5e-07 out   92    2   92     2     -      0  5771  0.00096        -
+   -  1.1562e-05           - out
+   -  1.1625e-05           - out
+   -  1.1687e-05           - out
+  47   1.175e-05     2.5e-07 out   94    2   94     2     -      0  5895   0.0009        -
+   -  1.1812e-05           - out
+   -  1.1875e-05           - out
+   -  1.1937e-05           - out
+  48     1.2e-05     2.5e-07 out   96    2   96     2     -      0  6021  0.00092        -
+-          Current Progress:  16 % - 
+   -  1.2063e-05           - out
+   -  1.2125e-05           - out
+   -  1.2187e-05           - out
+  49   1.225e-05     2.5e-07 out   98    2   98     2     -      0  6150  0.00099        -
+   -  1.2312e-05           - out
+   -  1.2375e-05           - out
+   -  1.2437e-05           - out
+  50    1.25e-05     2.5e-07 out  100    2  100     2     -      0  6281    0.001        -
+-          Current Progress:  16 % - Assembling residual
+   -  1.2562e-05           - out
+   -  1.2625e-05           - out
+   -  1.2688e-05           - out
+  51   1.275e-05     2.5e-07 out  102    2  102     2     -      0  6410  0.00088        -
+   -  1.2812e-05           - out
+   -  1.2875e-05           - out
+   -  1.2937e-05           - out
+  52     1.3e-05     2.5e-07 out  104    2  104     2     -      0  6535  0.00095        -
+-          Current Progress:  17 % - Assembling residual
+   -  1.3062e-05           - out
+   -  1.3125e-05           - out
+   -  1.3187e-05           - out
+  53   1.325e-05     2.5e-07 out  106    2  106     2     -      0  6657  0.00092        -
+   -  1.3313e-05           - out
+   -  1.3375e-05           - out
+   -  1.3437e-05           - out
+  54    1.35e-05     2.5e-07 out  108    2  108     2     -      0  6777    0.001        -
+-          Current Progress:  17 % - 
+   -  1.3562e-05           - out
+   -  1.3625e-05           - out
+   -  1.3687e-05           - out
+  55   1.375e-05     2.5e-07 out  110    2  110     2     -      0  6896    0.001        -
+   -  1.3812e-05           - out
+   -  1.3875e-05           - out
+   -  1.3937e-05           - out
+  56     1.4e-05     2.5e-07 out  112    2  112     2     -      0  7015  0.00099        -
+-          Current Progress:  18 % - Assembling residual
+   -  1.4062e-05           - out
+   -  1.4125e-05           - out
+   -  1.4187e-05           - out
+  57   1.425e-05     2.5e-07 out  114    2  114     2     -      0  7137  0.00097        -
+   -  1.4312e-05           - out
+   -  1.4375e-05           - out
+   -  1.4437e-05           - out
+  58    1.45e-05     2.5e-07 out  116    2  116     2     -      0  7263  0.00087        -
+   -  1.4562e-05           - out
+   -  1.4625e-05           - out
+   -  1.4687e-05           - out
+  59   1.475e-05     2.5e-07 out  118    2  118     2     -      0  7392  0.00094        -
+   -  1.4812e-05           - out
+   -  1.4875e-05           - out
+   -  1.4937e-05           - out
+  60     1.5e-05     2.5e-07 out  120    2  120     2     -      0  7522  0.00093        -
+   -  1.5062e-05           - out
+   -  1.5125e-05           - out
+   -  1.5187e-05           - out
+  61   1.525e-05     2.5e-07 out  122    2  122     2     -      0  7650  0.00099        -
+-          Current Progress:  19 % - 
+Memory: 864/930 935/985
+   -  1.5312e-05           - out
+   -  1.5375e-05           - out
+   -  1.5437e-05           - out
+  62    1.55e-05     2.5e-07 out  124    2  124     2     -      0  7776  0.00089        -
+   -  1.5562e-05           - out
+   -  1.5625e-05           - out
+   -  1.5687e-05           - out
+  63   1.575e-05     2.5e-07 out  126    2  126     2     -      0  7900  0.00093        -
+-          Current Progress:  19 % - Assembling residual
+   -  1.5812e-05           - out
+   -  1.5875e-05           - out
+   -  1.5937e-05           - out
+  64     1.6e-05     2.5e-07 out  128    2  128     2     -      0  8022  0.00095        -
+   -  1.6063e-05           - out
+   -  1.6125e-05           - out
+   -  1.6188e-05           - out
+  65   1.625e-05     2.5e-07 out  130    2  130     2     -      0  8144  0.00092        -
+--         Current Progress:  20 % - Assembling residual
+   -  1.6313e-05           - out
+   -  1.6375e-05           - out
+   -  1.6437e-05           - out
+  66    1.65e-05     2.5e-07 out  132    2  132     2     -      0  8263    0.001        -
+--         Current Progress:  20 % - 
+   -  1.6562e-05           - out
+   -  1.6625e-05           - out
+   -  1.6687e-05           - out
+  67   1.675e-05     2.5e-07 out  134    2  134     2     -      0  8383  0.00094        -
+   -  1.6812e-05           - out
+   -  1.6875e-05           - out
+   -  1.6937e-05           - out
+  68     1.7e-05     2.5e-07 out  136    2  136     2     -      0  8508   0.0009        -
+--         Current Progress:  21 % - Assembling residual
+   -  1.7062e-05           - out
+   -  1.7125e-05           - out
+   -  1.7187e-05           - out
+  69   1.725e-05     2.5e-07 out  138    2  138     2     -      0  8635  0.00097        -
+   -  1.7313e-05           - out
+   -  1.7375e-05           - out
+   -  1.7438e-05           - out
+  70    1.75e-05     2.5e-07 out  140    2  140     2     -      0  8763  0.00093        -
+   -  1.7562e-05           - out
+   -  1.7625e-05           - out
+   -  1.7687e-05           - out
+  71   1.775e-05     2.5e-07 out  142    2  142     2     -      0  8889  0.00096        -
+   -  1.7812e-05           - out
+   -  1.7875e-05           - out
+   -  1.7937e-05           - out
+  72     1.8e-05     2.5e-07 out  144    2  144     2     -      0  9015  0.00088        -
+   -  1.8062e-05           - out
+   -  1.8125e-05           - out
+   -  1.8187e-05           - out
+  73   1.825e-05     2.5e-07 out  146    2  146     2     -      0  9140  0.00098        -
+--         Current Progress:  22 % - Assembling residual
+   -  1.8312e-05           - out
+   -  1.8375e-05           - out
+   -  1.8437e-05           - out
+  74    1.85e-05     2.5e-07 out  148    2  148     2     -      0  9264  0.00094        -
+   -  1.8563e-05           - out
+   -  1.8625e-05           - out
+   -  1.8688e-05           - out
+  75   1.875e-05     2.5e-07 out  150    2  150     2     -      0  9386  0.00096        -
+   -  1.8812e-05           - out
+   -  1.8875e-05           - out
+   -  1.8937e-05           - out
+  76     1.9e-05     2.5e-07 out  152    2  152     2     -      0  9495  0.00095        -
+   -  1.9062e-05           - out
+   -  1.9125e-05           - out
+   -  1.9187e-05           - out
+  77   1.925e-05     2.5e-07 out  154    2  154     2     -      0  9610  0.00099        -
+--         Current Progress:  23 % - Assembling residual
+   -  1.9312e-05           - out
+   -  1.9375e-05           - out
+   -  1.9437e-05           - out
+  78    1.95e-05     2.5e-07 out  156    2  156     2     -      0  9730  0.00099        -
+   -  1.9562e-05           - out
+   -  1.9625e-05           - out
+   -  1.9687e-05           - out
+  79   1.975e-05     2.5e-07 out  158    2  158     2     -      0  9853  0.00098        -
+   -  1.9813e-05           - out
+   -  1.9875e-05           - out
+   -  1.9938e-05           - out
+  80       2e-05     2.5e-07 out  160    2  160     2     -      0  9977  0.00099        -
+   -  2.0062e-05           - out
+   -  2.0125e-05           - out
+   -  2.0187e-05           - out
+  81   2.025e-05     2.5e-07 out  162    2  162     2     -      0 10101    0.001        -
+--         Current Progress:  24 % - Assembling residual
+Memory: 865/930 935/985
+   -  2.0312e-05           - out
+   -  2.0375e-05           - out
+   -  2.0437e-05           - out
+  82    2.05e-05     2.5e-07 out  164    2  164     2     -      0 10226  0.00088        -
+   -  2.0562e-05           - out
+   -  2.0625e-05           - out
+   -  2.0687e-05           - out
+  83   2.075e-05     2.5e-07 out  166    2  166     2     -      0 10350  0.00097        -
+   -  2.0812e-05           - out
+   -  2.0875e-05           - out
+   -  2.0938e-05           - out
+  84     2.1e-05     2.5e-07 out  168    2  168     2     -      0 10474   0.0009        -
+   -  2.1063e-05           - out
+   -  2.1125e-05           - out
+   -  2.1188e-05           - out
+  85   2.125e-05     2.5e-07 out  170    2  170     2     -      0 10597   0.0009        -
+   -  2.1312e-05           - out
+   -  2.1375e-05           - out
+   -  2.1437e-05           - out
+  86    2.15e-05     2.5e-07 out  172    2  172     2     -      0 10716  0.00097        -
+--         Current Progress:  25 % - Assembling residual
+Memory: 865/930 936/985
+   -  2.1562e-05           - out
+   -  2.1625e-05           - out
+   -  2.1687e-05           - out
+  87   2.175e-05     2.5e-07 out  174    2  174     2     -      0 10829    0.001        -
+   -  2.1812e-05           - out
+   -  2.1875e-05           - out
+   -  2.1937e-05           - out
+  88     2.2e-05     2.5e-07 out  176    2  176     2     -      0 10942  0.00098        -
+   -  2.2062e-05           - out
+   -  2.2125e-05           - out
+   -  2.2188e-05           - out
+  89   2.225e-05     2.5e-07 out  178    2  178     2     -      0 11060  0.00086        -
+   -  2.2313e-05           - out
+   -  2.2375e-05           - out
+   -  2.2437e-05           - out
+  90    2.25e-05     2.5e-07 out  180    2  180     2     -      0 11179   0.0009        -
+--         Current Progress:  26 % - Assembling residual
+   -  2.2562e-05           - out
+   -  2.2625e-05           - out
+   -  2.2687e-05           - out
+  91   2.275e-05     2.5e-07 out  182    2  182     2     -      0 11299  0.00089        -
+   -  2.2812e-05           - out
+   -  2.2875e-05           - out
+   -  2.2937e-05           - out
+  92     2.3e-05     2.5e-07 out  184    2  184     2     -      0 11419  0.00094        -
+   -  2.3062e-05           - out
+   -  2.3125e-05           - out
+   -  2.3187e-05           - out
+  93   2.325e-05     2.5e-07 out  186    2  186     2     -      0 11539  0.00092        -
+   -  2.3312e-05           - out
+   -  2.3375e-05           - out
+   -  2.3438e-05           - out
+  94    2.35e-05     2.5e-07 out  188    2  188     2     -      0 11658  0.00096        -
+--         Current Progress:  27 % - 
+   -  2.3563e-05           - out
+   -  2.3625e-05           - out
+   -  2.3687e-05           - out
+  95   2.375e-05     2.5e-07 out  190    2  190     2     -      0 11775    0.001        -
+   -  2.3812e-05           - out
+   -  2.3875e-05           - out
+   -  2.3937e-05           - out
+  96     2.4e-05     2.5e-07 out  192    2  192     2     -      0 11891  0.00089        -
+--         Current Progress:  27 % - Assembling residual
+   -  2.4062e-05           - out
+   -  2.4125e-05           - out
+   -  2.4187e-05           - out
+  97   2.425e-05     2.5e-07 out  194    2  194     2     -      0 12002  0.00098        -
+   -  2.4312e-05           - out
+   -  2.4375e-05           - out
+   -  2.4437e-05           - out
+  98    2.45e-05     2.5e-07 out  196    2  196     2     -      0 12110  0.00098        -
+--         Current Progress:  28 % - 
+   -  2.4562e-05           - out
+   -  2.4625e-05           - out
+   -  2.4688e-05           - out
+  99   2.475e-05     2.5e-07 out  198    2  198     2     -      0 12218  0.00093        -
+   -  2.4813e-05           - out
+   -  2.4875e-05           - out
+   -  2.4937e-05           - out
+ 100     2.5e-05     2.5e-07 out  200    2  200     2     -      0 12330  0.00098        -
+--         Current Progress:  28 % - Assembling residual
+   -  2.5062e-05           - out
+   -  2.5125e-05           - out
+   -  2.5187e-05           - out
+ 101   2.525e-05     2.5e-07 out  202    2  202     2     -      0 12442  0.00096        -
+   -  2.5312e-05           - out
+   -  2.5375e-05           - out
+   -  2.5437e-05           - out
+ 102    2.55e-05     2.5e-07 out  204    2  204     2     -      0 12551  0.00094        -
+--         Current Progress:  29 % - Assembling residual
+   -  2.5562e-05           - out
+   -  2.5625e-05           - out
+   -  2.5687e-05           - out
+ 103   2.575e-05     2.5e-07 out  206    2  206     2     -      0 12657  0.00099        -
+   -  2.5812e-05           - out
+   -  2.5875e-05           - out
+   -  2.5938e-05           - out
+ 104     2.6e-05     2.5e-07 out  208    2  208     2     -      0 12762  0.00095        -
+   -  2.6062e-05           - out
+   -  2.6125e-05           - out
+   -  2.6187e-05           - out
+ 105   2.625e-05     2.5e-07 out  210    2  210     2     -      0 12870  0.00094        -
+   -  2.6312e-05           - out
+   -  2.6375e-05           - out
+   -  2.6437e-05           - out
+ 106    2.65e-05     2.5e-07 out  212    2  212     2     -      0 12980  0.00094        -
+---        Current Progress:  30 % - Assembling residual
+   -  2.6562e-05           - out
+   -  2.6625e-05           - out
+   -  2.6687e-05           - out
+ 107   2.675e-05     2.5e-07 out  214    2  214     2     -      0 13091   0.0009        -
+   -  2.6812e-05           - out
+   -  2.6875e-05           - out
+   -  2.6937e-05           - out
+ 108     2.7e-05     2.5e-07 out  216    2  216     2     -      0 13201  0.00097        -
+   -  2.7062e-05           - out
+   -  2.7125e-05           - out
+   -  2.7188e-05           - out
+ 109   2.725e-05     2.5e-07 out  218    2  218     2     -      0 13310  0.00096        -
+   -  2.7312e-05           - out
+   -  2.7375e-05           - out
+   -  2.7437e-05           - out
+ 110    2.75e-05     2.5e-07 out  220    2  220     2     -      0 13418   0.0009        -
+---        Current Progress:  31 % - Assembling residual
+   -  2.7562e-05           - out
+   -  2.7625e-05           - out
+   -  2.7687e-05           - out
+ 111   2.775e-05     2.5e-07 out  222    2  222     2     -      0 13519  0.00096        -
+   -  2.7812e-05           - out
+   -  2.7875e-05           - out
+   -  2.7937e-05           - out
+ 112     2.8e-05     2.5e-07 out  224    2  224     2     -      0 13620   0.0008        -
+---        Current Progress:  31 % - 
+   -  2.8062e-05           - out
+   -  2.8125e-05           - out
+   -  2.8187e-05           - out
+ 113   2.825e-05     2.5e-07 out  226    2  226     2     -      0 13721  0.00089        -
+   -  2.8313e-05           - out
+   -  2.8375e-05           - out
+   -  2.8438e-05           - out
+ 114    2.85e-05     2.5e-07 out  228    2  228     2     -      0 13824  0.00097        -
+---        Current Progress:  32 % - Assembling residual
+   -  2.8562e-05           - out
+   -  2.8625e-05           - out
+   -  2.8687e-05           - out
+ 115   2.875e-05     2.5e-07 out  230    2  230     2     -      0 13932  0.00097        -
+   -  2.8812e-05           - out
+   -  2.8875e-05           - out
+   -  2.8937e-05           - out
+ 116     2.9e-05     2.5e-07 out  232    2  232     2     -      0 14041  0.00099        -
+   -  2.9062e-05           - out
+   -  2.9125e-05           - out
+   -  2.9187e-05           - out
+ 117   2.925e-05     2.5e-07 out  234    2  234     2     -      0 14151  0.00093        -
+   -  2.9312e-05           - out
+   -  2.9375e-05           - out
+   -  2.9437e-05           - out
+ 118    2.95e-05     2.5e-07 out  236    2  236     2     -      0 14261   0.0009        -
+   -  2.9563e-05           - out
+   -  2.9625e-05           - out
+   -  2.9687e-05           - out
+ 119   2.975e-05     2.5e-07 out  238    2  238     2     -      0 14369    0.001        -
+   -  2.9812e-05           - out
+   -  2.9875e-05           - out
+   -  2.9937e-05           - out
+ 120       3e-05     2.5e-07 out  240    2  240     2     -      0 14474  0.00095        -
+---        Current Progress:  33 % - Assembling residual
+   -  3.0062e-05           - out
+   -  3.0125e-05           - out
+   -  3.0187e-05           - out
+ 121   3.025e-05     2.5e-07 out  242    2  242     2     -      0 14575  0.00084        -
+   -  3.0312e-05           - out
+   -  3.0375e-05           - out
+   -  3.0437e-05           - out
+ 122    3.05e-05     2.5e-07 out  244    2  244     2     -      0 14676  0.00075        -
+   -  3.0562e-05           - out
+   -  3.0625e-05           - out
+   -  3.0688e-05           - out
+ 123   3.075e-05     2.5e-07 out  246    2  246     2     -      0 14778  0.00097        -
+   -  3.0812e-05           - out
+   -  3.0875e-05           - out
+   -  3.0937e-05           - out
+ 124     3.1e-05     2.5e-07 out  248    2  248     2     -      0 14886  0.00095        -
+---        Current Progress:  34 % - 
+Memory: 883/930 929/985
+   -  3.1062e-05           - out
+   -  3.1125e-05           - out
+   -  3.1187e-05           - out
+ 125   3.125e-05     2.5e-07 out  250    2  250     2     -      0 14996  0.00091        -
+   -  3.1312e-05           - out
+   -  3.1375e-05           - out
+   -  3.1437e-05           - out
+ 126    3.15e-05     2.5e-07 out  252    2  252     2     -      0 15106  0.00099        -
+---        Current Progress:  34 % - Assembling residual
+   -  3.1563e-05           - out
+   -  3.1625e-05           - out
+   -  3.1687e-05           - out
+ 127   3.175e-05     2.5e-07 out  254    2  254     2     -      0 15216  0.00098        -
+   -  3.1813e-05           - out
+   -  3.1875e-05           - out
+   -  3.1937e-05           - out
+ 128     3.2e-05     2.5e-07 out  256    2  256     2     -      0 15326   0.0009        -
+---        Current Progress:  35 % - 
+   -  3.2063e-05           - out
+   -  3.2125e-05           - out
+   -  3.2187e-05           - out
+ 129   3.225e-05     2.5e-07 out  258    2  258     2     -      0 15434  0.00093        -
+   -  3.2312e-05           - out
+   -  3.2375e-05           - out
+   -  3.2437e-05           - out
+ 130    3.25e-05     2.5e-07 out  260    2  260     2     -      0 15535  0.00098        -
+---        Current Progress:  35 % - Assembling residual
+   -  3.2562e-05           - out
+   -  3.2625e-05           - out
+   -  3.2688e-05           - out
+ 131   3.275e-05     2.5e-07 out  262    2  262     2     -      0 15636  0.00075        -
+   -  3.2812e-05           - out
+   -  3.2875e-05           - out
+   -  3.2938e-05           - out
+ 132     3.3e-05     2.5e-07 out  264    2  264     2     -      0 15737  0.00077        -
+---        Current Progress:  36 % - 
+Memory: 883/930 928/985
+   -  3.3062e-05           - out
+   -  3.3125e-05           - out
+   -  3.3188e-05           - out
+ 133   3.325e-05     2.5e-07 out  266    2  266     2     -      0 15841  0.00099        -
+   -  3.3312e-05           - out
+   -  3.3375e-05           - out
+   -  3.3437e-05           - out
+ 134    3.35e-05     2.5e-07 out  268    2  268     2     -      0 15950  0.00093        -
+---        Current Progress:  36 % - Assembling residual
+   -  3.3562e-05           - out
+   -  3.3625e-05           - out
+   -  3.3687e-05           - out
+ 135   3.375e-05     2.5e-07 out  270    2  270     2     -      0 16060  0.00092        -
+   -  3.3812e-05           - out
+   -  3.3875e-05           - out
+   -  3.3937e-05           - out
+ 136     3.4e-05     2.5e-07 out  272    2  272     2     -      0 16170  0.00094        -
+---        Current Progress:  37 % - Assembling residual
+   -  3.4063e-05           - out
+   -  3.4125e-05           - out
+   -  3.4187e-05           - out
+ 137   3.425e-05     2.5e-07 out  274    2  274     2     -      0 16279  0.00099        -
+   -  3.4313e-05           - out
+   -  3.4375e-05           - out
+   -  3.4437e-05           - out
+ 138    3.45e-05     2.5e-07 out  276    2  276     2     -      0 16387  0.00095        -
+   -  3.4562e-05           - out
+   -  3.4625e-05           - out
+   -  3.4687e-05           - out
+ 139   3.475e-05     2.5e-07 out  278    2  278     2     -      0 16489  0.00099        -
+---        Current Progress:  38 % - 
+Memory: 883/930 929/985
+   -  3.4812e-05           - out
+   -  3.4875e-05           - out
+   -  3.4937e-05           - out
+ 140     3.5e-05     2.5e-07 out  280    2  280     2     -      0 16590  0.00077        -
+   -  3.5062e-05           - out
+   -  3.5125e-05           - out
+   -  3.5188e-05           - out
+ 141   3.525e-05     2.5e-07 out  281    2  281     2     -      0 16684  0.00099        -
+   -  3.5312e-05           - out
+   -  3.5375e-05           - out
+   -  3.5438e-05           - out
+ 142    3.55e-05     2.5e-07 out  283    2  283     2     -      0 16785  0.00089        -
+   -  3.5562e-05           - out
+   -  3.5625e-05           - out
+   -  3.5688e-05           - out
+ 143   3.575e-05     2.5e-07 out  285    2  285     2     -      0 16889    0.001        -
+---        Current Progress:  38 % - Assembling residual
+   -  3.5812e-05           - out
+   -  3.5875e-05           - out
+   -  3.5937e-05           - out
+ 144     3.6e-05     2.5e-07 out  287    2  287     2     -      0 16997  0.00095        -
+   -  3.6062e-05           - out
+   -  3.6125e-05           - out
+   -  3.6187e-05           - out
+ 145   3.625e-05     2.5e-07 out  289    2  289     2     -      0 17105  0.00099        -
+---        Current Progress:  39 % - Assembling residual
+   -  3.6313e-05           - out
+   -  3.6375e-05           - out
+   -  3.6437e-05           - out
+ 146    3.65e-05     2.5e-07 out  291    2  291     2     -      0 17213  0.00094        -
+   -  3.6563e-05           - out
+   -  3.6625e-05           - out
+   -  3.6687e-05           - out
+ 147   3.675e-05     2.5e-07 out  293    2  293     2     -      0 17318  0.00097        -
+   -  3.6813e-05           - out
+   -  3.6875e-05           - out
+   -  3.6937e-05           - out
+ 148     3.7e-05     2.5e-07 out  295    2  295     2     -      0 17419  0.00092        -
+   -  3.7062e-05           - out
+   -  3.7125e-05           - out
+   -  3.7187e-05           - out
+ 149   3.725e-05     2.5e-07 out  297    2  297     2     -      0 17520  0.00068        -
+----       Current Progress:  40 % - 
+   -  3.7312e-05           - out
+   -  3.7375e-05           - out
+   -  3.7437e-05           - out
+ 150    3.75e-05     2.5e-07 out  298    2  298     2     -      0 17615  0.00098        -
+   -  3.7562e-05           - out
+   -  3.7625e-05           - out
+   -  3.7688e-05           - out
+ 151   3.775e-05     2.5e-07 out  299    2  299     2     -      0 17711  0.00093        -
+   -  3.7812e-05           - out
+   -  3.7875e-05           - out
+   -  3.7938e-05           - out
+ 152     3.8e-05     2.5e-07 out  301    2  301     2     -      0 17812  0.00081        -
+   -  3.8062e-05           - out
+   -  3.8125e-05           - out
+   -  3.8187e-05           - out
+ 153   3.825e-05     2.5e-07 out  303    2  303     2     -      0 17913  0.00092        -
+   -  3.8312e-05           - out
+   -  3.8375e-05           - out
+   -  3.8437e-05           - out
+ 154    3.85e-05     2.5e-07 out  305    2  305     2     -      0 18014  0.00093        -
+----       Current Progress:  41 % - Assembling residual
+   -  3.8562e-05           - out
+   -  3.8625e-05           - out
+   -  3.8687e-05           - out
+ 155   3.875e-05     2.5e-07 out  307    2  307     2     -      0 18115  0.00088        -
+   -  3.8813e-05           - out
+   -  3.8875e-05           - out
+   -  3.8937e-05           - out
+ 156     3.9e-05     2.5e-07 out  309    2  309     2     -      0 18216  0.00079        -
+----       Current Progress:  42 % - Assembling residual
+   -  3.9063e-05           - out
+   -  3.9125e-05           - out
+   -  3.9187e-05           - out
+ 157   3.925e-05     2.5e-07 out  311    2  311     2     -      0 18317  0.00072        -
+   -  3.9313e-05           - out
+   -  3.9375e-05           - out
+   -  3.9437e-05           - out
+ 158    3.95e-05     2.5e-07 out  312    2  312     2     -      0 18416  0.00097        -
+   -  3.9562e-05           - out
+   -  3.9625e-05           - out
+   -  3.9687e-05           - out
+ 159   3.975e-05     2.5e-07 out  313    2  313     2     -      0 18513  0.00098        -
+   -  3.9812e-05           - out
+   -  3.9875e-05           - out
+   -  3.9937e-05           - out
+ 160       4e-05     2.5e-07 out  314    2  314     2     -      0 18608  0.00098        -
+----       Current Progress:  43 % - Assembling residual
+   -  4.0062e-05           - out
+   -  4.0125e-05           - out
+   -  4.0188e-05           - out
+ 161   4.025e-05     2.5e-07 out  315    2  315     2     -      0 18699  0.00098        -
+   -  4.0312e-05           - out
+   -  4.0375e-05           - out
+   -  4.0438e-05           - out
+ 162    4.05e-05     2.5e-07 out  316    2  316     2     -      0 18794  0.00097        -
+   -  4.0562e-05           - out
+   -  4.0625e-05           - out
+   -  4.0687e-05           - out
+ 163   4.075e-05     2.5e-07 out  318    2  318     2     -      0 18895  0.00065        -
+   -  4.0812e-05           - out
+   -  4.0875e-05           - out
+   -  4.0937e-05           - out
+ 164     4.1e-05     2.5e-07 out  320    2  320     2     -      0 18996  0.00083        -
+----       Current Progress:  43 % - 
+Memory: 860/930 906/985
+   -  4.1062e-05           - out
+   -  4.1125e-05           - out
+   -  4.1187e-05           - out
+ 165   4.125e-05     2.5e-07 out  322    2  322     2     -      0 19097  0.00092        -
+   -  4.1313e-05           - out
+   -  4.1375e-05           - out
+   -  4.1437e-05           - out
+ 166    4.15e-05     2.5e-07 out  324    2  324     2     -      0 19198  0.00091        -
+   -  4.1563e-05           - out
+   -  4.1625e-05           - out
+   -  4.1687e-05           - out
+ 167   4.175e-05     2.5e-07 out  326    2  326     2     -      0 19299  0.00084        -
+----       Current Progress:  44 % - Assembling residual
+   -  4.1812e-05           - out
+   -  4.1875e-05           - out
+   -  4.1937e-05           - out
+ 168     4.2e-05     2.5e-07 out  328    2  328     2     -      0 19400  0.00073        -
+   -  4.2062e-05           - out
+   -  4.2125e-05           - out
+   -  4.2187e-05           - out
+ 169   4.225e-05     2.5e-07 out  330    2  330     2     -      0 19501  0.00067        -
+----       Current Progress:  45 % - Assembling residual
+Memory: 861/930 906/985
+   -  4.2312e-05           - out
+   -  4.2375e-05           - out
+   -  4.2437e-05           - out
+ 170    4.25e-05     2.5e-07 out  331    2  331     2     -      0 19599    0.001        -
+   -  4.2562e-05           - out
+   -  4.2625e-05           - out
+   -  4.2688e-05           - out
+ 171   4.275e-05     2.5e-07 out  333    2  333     2     -      0 19700  0.00089        -
+   -  4.2812e-05           - out
+   -  4.2875e-05           - out
+   -  4.2938e-05           - out
+ 172     4.3e-05     2.5e-07 out  335    2  335     2     -      0 19805  0.00096        -
+   -  4.3062e-05           - out
+   -  4.3125e-05           - out
+   -  4.3187e-05           - out
+ 173   4.325e-05     2.5e-07 out  337    2  337     2     -      0 19911  0.00099        -
+----       Current Progress:  46 % - Assembling residual
+   -  4.3312e-05           - out
+   -  4.3375e-05           - out
+   -  4.3437e-05           - out
+ 174    4.35e-05     2.5e-07 out  339    2  339     2     -      0 20017  0.00098        -
+   -  4.3562e-05           - out
+   -  4.3625e-05           - out
+   -  4.3687e-05           - out
+ 175   4.375e-05     2.5e-07 out  341    2  341     2     -      0 20122  0.00095        -
+   -  4.3813e-05           - out
+   -  4.3875e-05           - out
+   -  4.3937e-05           - out
+ 176     4.4e-05     2.5e-07 out  343    2  343     2     -      0 20227   0.0009        -
+   -  4.4063e-05           - out
+   -  4.4125e-05           - out
+   -  4.4187e-05           - out
+ 177   4.425e-05     2.5e-07 out  345    2  345     2     -      0 20332  0.00092        -
+----       Current Progress:  47 % - Assembling residual
+   -  4.4312e-05           - out
+   -  4.4375e-05           - out
+   -  4.4437e-05           - out
+ 178    4.45e-05     2.5e-07 out  347    2  347     2     -      0 20435  0.00099        -
+   -  4.4562e-05           - out
+   -  4.4625e-05           - out
+   -  4.4687e-05           - out
+ 179   4.475e-05     2.5e-07 out  349    2  349     2     -      0 20540  0.00096        -
+   -  4.4812e-05           - out
+   -  4.4875e-05           - out
+   -  4.4938e-05           - out
+ 180     4.5e-05     2.5e-07 out  351    2  351     2     -      0 20650  0.00099        -
+   -  4.5062e-05           - out
+   -  4.5125e-05           - out
+   -  4.5188e-05           - out
+ 181   4.525e-05     2.5e-07 out  353    2  353     2     -      0 20763  0.00095        -
+----       Current Progress:  48 % - 
+   -  4.5312e-05           - out
+   -  4.5375e-05           - out
+   -  4.5437e-05           - out
+ 182    4.55e-05     2.5e-07 out  355    2  355     2     -      0 20876  0.00096        -
+   -  4.5562e-05           - out
+   -  4.5625e-05           - out
+   -  4.5687e-05           - out
+ 183   4.575e-05     2.5e-07 out  357    2  357     2     -      0 20989  0.00091        -
+----       Current Progress:  48 % - Assembling residual
+   -  4.5812e-05           - out
+   -  4.5875e-05           - out
+   -  4.5937e-05           - out
+ 184     4.6e-05     2.5e-07 out  359    2  359     2     -      0 21101  0.00096        -
+   -  4.6062e-05           - out
+   -  4.6125e-05           - out
+   -  4.6187e-05           - out
+ 185   4.625e-05     2.5e-07 out  361    2  361     2     -      0 21213  0.00099        -
+----       Current Progress:  49 % - Assembling residual
+Memory: 861/930 907/985
+   -  4.6313e-05           - out
+   -  4.6375e-05           - out
+   -  4.6437e-05           - out
+ 186    4.65e-05     2.5e-07 out  363    2  363     2     -      0 21326  0.00094        -
+   -  4.6563e-05           - out
+   -  4.6625e-05           - out
+   -  4.6687e-05           - out
+ 187   4.675e-05     2.5e-07 out  365    2  365     2     -      0 21437  0.00098        -
+   -  4.6812e-05           - out
+   -  4.6875e-05           - out
+   -  4.6937e-05           - out
+ 188     4.7e-05     2.5e-07 out  367    2  367     2     -      0 21548  0.00093        -
+   -  4.7062e-05           - out
+   -  4.7125e-05           - out
+   -  4.7187e-05           - out
+ 189   4.725e-05     2.5e-07 out  369    2  369     2     -      0 21663  0.00097        -
+   -  4.7312e-05           - out
+   -  4.7375e-05           - out
+   -  4.7438e-05           - out
+ 190    4.75e-05     2.5e-07 out  371    2  371     2     -      0 21780   0.0009        -
+   -  4.7562e-05           - out
+   -  4.7625e-05           - out
+   -  4.7688e-05           - out
+ 191   4.775e-05     2.5e-07 out  373    2  373     2     -      0 21897  0.00093        -
+-----      Current Progress:  50 % - Assembling residual
+   -  4.7812e-05           - out
+   -  4.7875e-05           - out
+   -  4.7937e-05           - out
+ 192     4.8e-05     2.5e-07 out  375    2  375     2     -      0 22014  0.00089        -
+   -  4.8062e-05           - out
+   -  4.8125e-05           - out
+   -  4.8187e-05           - out
+ 193   4.825e-05     2.5e-07 out  377    2  377     2     -      0 22130  0.00099        -
+   -  4.8312e-05           - out
+   -  4.8375e-05           - out
+   -  4.8437e-05           - out
+ 194    4.85e-05     2.5e-07 out  379    2  379     2     -      0 22247  0.00089        -
+   -  4.8562e-05           - out
+   -  4.8625e-05           - out
+   -  4.8687e-05           - out
+ 195   4.875e-05     2.5e-07 out  381    2  381     2     -      0 22364  0.00096        -
+-----      Current Progress:  51 % - Assembling residual
+   -  4.8813e-05           - out
+   -  4.8875e-05           - out
+   -  4.8937e-05           - out
+ 196     4.9e-05     2.5e-07 out  383    2  383     2     -      0 22482  0.00084        -
+   -  4.9062e-05           - out
+   -  4.9125e-05           - out
+   -  4.9187e-05           - out
+ 197   4.925e-05     2.5e-07 out  385    2  385     2     -      0 22597  0.00096        -
+   -  4.9312e-05           - out
+   -  4.9375e-05           - out
+   -  4.9437e-05           - out
+ 198    4.95e-05     2.5e-07 out  387    2  387     2     -      0 22714  0.00099        -
+-----      Current Progress:  52 % - Assembling residual
+   -  4.9562e-05           - out
+   -  4.9625e-05           - out
+   -  4.9687e-05           - out
+ 199   4.975e-05     2.5e-07 out  389    2  389     2     -      0 22833   0.0009        -
+   -  4.9812e-05           - out
+   -  4.9875e-05           - out
+   -  4.9938e-05           - out
+ 200       5e-05     2.5e-07 out  391    2  391     2     -      0 22952  0.00098        -
+   -  5.0062e-05           - out
+   -  5.0125e-05           - out
+   -  5.0188e-05           - out
+ 201   5.025e-05     2.5e-07 out  393    2  393     2     -      0 23072  0.00093        -
+   -  5.0312e-05           - out
+   -  5.0375e-05           - out
+   -  5.0437e-05           - out
+ 202    5.05e-05     2.5e-07 out  395    2  395     2     -      0 23191  0.00098        -
+-----      Current Progress:  53 % - Assembling residual
+   -  5.0562e-05           - out
+   -  5.0625e-05           - out
+   -  5.0687e-05           - out
+ 203   5.075e-05     2.5e-07 out  397    2  397     2     -      0 23310  0.00096        -
+   -  5.0812e-05           - out
+   -  5.0875e-05           - out
+   -  5.0937e-05           - out
+ 204     5.1e-05     2.5e-07 out  399    2  399     2     -      0 23430  0.00093        -
+   -  5.1062e-05           - out
+   -  5.1125e-05           - out
+   -  5.1187e-05           - out
+ 205   5.125e-05     2.5e-07 out  401    2  401     2     -      0 23551  0.00098        -
+   -  5.1313e-05           - out
+   -  5.1375e-05           - out
+   -  5.1437e-05           - out
+ 206    5.15e-05     2.5e-07 out  403    2  403     2     -      0 23674  0.00091        -
+-----      Current Progress:  54 % - Assembling residual
+   -  5.1562e-05           - out
+   -  5.1625e-05           - out
+   -  5.1687e-05           - out
+ 207   5.175e-05     2.5e-07 out  405    2  405     2     -      0 23796  0.00096        -
+   -  5.1812e-05           - out
+   -  5.1875e-05           - out
+   -  5.1937e-05           - out
+ 208     5.2e-05     2.5e-07 out  407    2  407     2     -      0 23914  0.00094        -
+   -  5.2062e-05           - out
+   -  5.2125e-05           - out
+   -  5.2187e-05           - out
+ 209   5.225e-05     2.5e-07 out  409    2  409     2     -      0 24037  0.00098        -
+   -  5.2312e-05           - out
+   -  5.2375e-05           - out
+   -  5.2438e-05           - out
+ 210    5.25e-05     2.5e-07 out  411    2  411     2     -      0 24161  0.00099        -
+   -  5.2562e-05           - out
+   -  5.2625e-05           - out
+   -  5.2687e-05           - out
+ 211   5.275e-05     2.5e-07 out  413    2  413     2     -      0 24286  0.00094        -
+-----      Current Progress:  55 % - Assembling residual
+Memory: 862/930 907/985
+   -  5.2812e-05           - out
+   -  5.2875e-05           - out
+   -  5.2937e-05           - out
+ 212     5.3e-05     2.5e-07 out  415    2  415     2     -      0 24410  0.00095        -
+   -  5.3062e-05           - out
+   -  5.3125e-05           - out
+   -  5.3187e-05           - out
+ 213   5.325e-05     2.5e-07 out  417    2  417     2     -      0 24533  0.00096        -
+-----      Current Progress:  55 % - 
+   -  5.3312e-05           - out
+   -  5.3375e-05           - out
+   -  5.3437e-05           - out
+ 214    5.35e-05     2.5e-07 out  419    2  419     2     -      0 24657  0.00094        -
+-----      Current Progress:  55 % - Assembling residual
+Memory: 862/930 908/985
+   -  5.3563e-05           - out
+   -  5.3625e-05           - out
+   -  5.3687e-05           - out
+ 215   5.375e-05     2.5e-07 out  421    2  421     2     -      0 24783  0.00088        -
+   -  5.3813e-05           - out
+   -  5.3875e-05           - out
+   -  5.3937e-05           - out
+ 216     5.4e-05     2.5e-07 out  423    2  423     2     -      0 24909  0.00097        -
+-----      Current Progress:  56 % - Assembling residual
+   -  5.4062e-05           - out
+   -  5.4125e-05           - out
+   -  5.4187e-05           - out
+ 217   5.425e-05     2.5e-07 out  425    2  425     2     -      0 25035  0.00095        -
+   -  5.4312e-05           - out
+   -  5.4375e-05           - out
+   -  5.4437e-05           - out
+ 218    5.45e-05     2.5e-07 out  427    2  427     2     -      0 25159  0.00093        -
+   -  5.4562e-05           - out
+   -  5.4625e-05           - out
+   -  5.4687e-05           - out
+ 219   5.475e-05     2.5e-07 out  429    2  429     2     -      0 25283  0.00092        -
+   -  5.4812e-05           - out
+   -  5.4875e-05           - out
+   -  5.4938e-05           - out
+ 220     5.5e-05     2.5e-07 out  431    2  431     2     -      0 25409  0.00095        -
+-----      Current Progress:  57 % - 
+   -  5.5062e-05           - out
+   -  5.5125e-05           - out
+   -  5.5187e-05           - out
+ 221   5.525e-05     2.5e-07 out  433    2  433     2     -      0 25536  0.00093        -
+-----      Current Progress:  57 % - Assembling residual
+   -  5.5312e-05           - out
+   -  5.5375e-05           - out
+   -  5.5437e-05           - out
+ 222    5.55e-05     2.5e-07 out  435    2  435     2     -      0 25663  0.00094        -
+   -  5.5562e-05           - out
+   -  5.5625e-05           - out
+   -  5.5687e-05           - out
+ 223   5.575e-05     2.5e-07 out  437    2  437     2     -      0 25789  0.00093        -
+-----      Current Progress:  58 % - Assembling residual
+   -  5.5812e-05           - out
+   -  5.5875e-05           - out
+   -  5.5937e-05           - out
+ 224     5.6e-05     2.5e-07 out  439    2  439     2     -      0 25915  0.00088        -
+   -  5.6063e-05           - out
+   -  5.6125e-05           - out
+   -  5.6187e-05           - out
+ 225   5.625e-05     2.5e-07 out  441    2  441     2     -      0 26041  0.00099        -
+   -  5.6312e-05           - out
+   -  5.6375e-05           - out
+   -  5.6437e-05           - out
+ 226    5.65e-05     2.5e-07 out  443    2  443     2     -      0 26169  0.00099        -
+   -  5.6562e-05           - out
+   -  5.6625e-05           - out
+   -  5.6687e-05           - out
+ 227   5.675e-05     2.5e-07 out  445    2  445     2     -      0 26298  0.00089        -
+-----      Current Progress:  59 % - 
+   -  5.6812e-05           - out
+   -  5.6875e-05           - out
+   -  5.6937e-05           - out
+ 228     5.7e-05     2.5e-07 out  447    2  447     2     -      0 26425  0.00097        -
+   -  5.7062e-05           - out
+   -  5.7125e-05           - out
+   -  5.7187e-05           - out
+ 229   5.725e-05     2.5e-07 out  449    2  449     2     -      0 26550  0.00099        -
+   -  5.7312e-05           - out
+   -  5.7375e-05           - out
+   -  5.7438e-05           - out
+ 230    5.75e-05     2.5e-07 out  451    2  451     2     -      0 26675  0.00098        -
+-----      Current Progress:  59 % - Assembling residual
+   -  5.7562e-05           - out
+   -  5.7625e-05           - out
+   -  5.7687e-05           - out
+ 231   5.775e-05     2.5e-07 out  453    2  453     2     -      0 26802  0.00095        -
+   -  5.7812e-05           - out
+   -  5.7875e-05           - out
+   -  5.7937e-05           - out
+ 232     5.8e-05     2.5e-07 out  455    2  455     2     -      0 26931  0.00088        -
+------     Current Progress:  60 % - Assembling residual
+   -  5.8062e-05           - out
+   -  5.8125e-05           - out
+   -  5.8187e-05           - out
+ 233   5.825e-05     2.5e-07 out  457    2  457     2     -      0 27060  0.00085        -
+   -  5.8312e-05           - out
+   -  5.8375e-05           - out
+   -  5.8437e-05           - out
+ 234    5.85e-05     2.5e-07 out  459    2  459     2     -      0 27187  0.00096        -
+------     Current Progress:  60 % - 
+   -  5.8563e-05           - out
+   -  5.8625e-05           - out
+   -  5.8687e-05           - out
+ 235   5.875e-05     2.5e-07 out  461    2  461     2     -      0 27313  0.00097        -
+------     Current Progress:  60 % - Assembling residual
+   -  5.8812e-05           - out
+   -  5.8875e-05           - out
+   -  5.8937e-05           - out
+ 236     5.9e-05     2.5e-07 out  463    2  463     2     -      0 27441  0.00097        -
+   -  5.9062e-05           - out
+   -  5.9125e-05           - out
+   -  5.9187e-05           - out
+ 237   5.925e-05     2.5e-07 out  465    2  465     2     -      0 27570  0.00091        -
+------     Current Progress:  61 % - Assembling residual
+   -  5.9312e-05           - out
+   -  5.9375e-05           - out
+   -  5.9437e-05           - out
+ 238    5.95e-05     2.5e-07 out  467    2  467     2     -      0 27699  0.00094        -
+   -  5.9562e-05           - out
+   -  5.9625e-05           - out
+   -  5.9687e-05           - out
+ 239   5.975e-05     2.5e-07 out  469    2  469     2     -      0 27827  0.00099        -
+   -  5.9812e-05           - out
+   -  5.9875e-05           - out
+   -  5.9938e-05           - out
+ 240       6e-05     2.5e-07 out  471    2  471     2     -      0 27953  0.00087        -
+------     Current Progress:  62 % - Assembling residual
+   -  6.0062e-05           - out
+   -  6.0125e-05           - out
+   -  6.0187e-05           - out
+ 241   6.025e-05     2.5e-07 out  473    2  473     2     -      0 28078  0.00095        -
+   -  6.0312e-05           - out
+   -  6.0375e-05           - out
+   -  6.0437e-05           - out
+ 242    6.05e-05     2.5e-07 out  475    2  475     2     -      0 28205  0.00094        -
+------     Current Progress:  62 % - 
+   -  6.0562e-05           - out
+   -  6.0625e-05           - out
+   -  6.0687e-05           - out
+ 243   6.075e-05     2.5e-07 out  477    2  477     2     -      0 28333  0.00099        -
+   -  6.0812e-05           - out
+   -  6.0875e-05           - out
+   -  6.0937e-05           - out
+ 244     6.1e-05     2.5e-07 out  479    2  479     2     -      0 28461  0.00096        -
+------     Current Progress:  63 % - Assembling residual
+   -  6.1063e-05           - out
+   -  6.1125e-05           - out
+   -  6.1188e-05           - out
+ 245   6.125e-05     2.5e-07 out  481    2  481     2     -      0 28587  0.00095        -
+   -  6.1312e-05           - out
+   -  6.1375e-05           - out
+   -  6.1437e-05           - out
+ 246    6.15e-05     2.5e-07 out  483    2  483     2     -      0 28713  0.00092        -
+   -  6.1562e-05           - out
+   -  6.1625e-05           - out
+   -  6.1688e-05           - out
+ 247   6.175e-05     2.5e-07 out  485    2  485     2     -      0 28840  0.00099        -
+------     Current Progress:  63 % - 
+   -  6.1812e-05           - out
+   -  6.1875e-05           - out
+   -  6.1937e-05           - out
+ 248     6.2e-05     2.5e-07 out  487    2  487     2     -      0 28969  0.00086        -
+   -  6.2062e-05           - out
+   -  6.2125e-05           - out
+   -  6.2188e-05           - out
+ 249   6.225e-05     2.5e-07 out  489    2  489     2     -      0 29098  0.00088        -
+------     Current Progress:  64 % - Assembling residual
+   -  6.2313e-05           - out
+   -  6.2375e-05           - out
+   -  6.2437e-05           - out
+ 250    6.25e-05     2.5e-07 out  491    2  491     2     -      0 29225  0.00095        -
+   -  6.2562e-05           - out
+   -  6.2625e-05           - out
+   -  6.2687e-05           - out
+ 251   6.275e-05     2.5e-07 out  493    2  493     2     -      0 29351  0.00084        -
+   -  6.2813e-05           - out
+   -  6.2875e-05           - out
+   -  6.2937e-05           - out
+ 252     6.3e-05     2.5e-07 out  495    2  495     2     -      0 29475  0.00098        -
+   -  6.3062e-05           - out
+   -  6.3125e-05           - out
+   -  6.3187e-05           - out
+ 253   6.325e-05     2.5e-07 out  497    2  497     2     -      0 29601  0.00097        -
+------     Current Progress:  65 % - Assembling residual
+   -  6.3313e-05           - out
+   -  6.3375e-05           - out
+   -  6.3438e-05           - out
+ 254    6.35e-05     2.5e-07 out  499    2  499     2     -      0 29727  0.00099        -
+   -  6.3562e-05           - out
+   -  6.3625e-05           - out
+   -  6.3687e-05           - out
+ 255   6.375e-05     2.5e-07 out  501    2  501     2     -      0 29853  0.00089        -
+   -  6.3812e-05           - out
+   -  6.3875e-05           - out
+   -  6.3938e-05           - out
+ 256     6.4e-05     2.5e-07 out  503    2  503     2     -      0 29977  0.00097        -
+------     Current Progress:  66 % - 
+   -  6.4062e-05           - out
+   -  6.4125e-05           - out
+   -  6.4187e-05           - out
+ 257   6.425e-05     2.5e-07 out  505    2  505     2     -      0 30102  0.00097        -
+   -  6.4312e-05           - out
+   -  6.4375e-05           - out
+   -  6.4438e-05           - out
+ 258    6.45e-05     2.5e-07 out  507    2  507     2     -      0 30228    0.001        -
+------     Current Progress:  66 % - Assembling residual
+   -  6.4562e-05           - out
+   -  6.4625e-05           - out
+   -  6.4687e-05           - out
+ 259   6.475e-05     2.5e-07 out  509    2  509     2     -      0 30355  0.00097        -
+   -  6.4812e-05           - out
+   -  6.4875e-05           - out
+   -  6.4937e-05           - out
+ 260     6.5e-05     2.5e-07 out  511    2  511     2     -      0 30482  0.00091        -
+   -  6.5063e-05           - out
+   -  6.5125e-05           - out
+   -  6.5187e-05           - out
+ 261   6.525e-05     2.5e-07 out  513    2  513     2     -      0 30608  0.00091        -
+------     Current Progress:  67 % - Assembling residual
+   -  6.5312e-05           - out
+   -  6.5375e-05           - out
+   -  6.5437e-05           - out
+ 262    6.55e-05     2.5e-07 out  515    2  515     2     -      0 30730  0.00098        -
+   -  6.5563e-05           - out
+   -  6.5625e-05           - out
+   -  6.5687e-05           - out
+ 263   6.575e-05     2.5e-07 out  517    2  517     2     -      0 30852  0.00096        -
+   -  6.5812e-05           - out
+   -  6.5875e-05           - out
+   -  6.5937e-05           - out
+ 264     6.6e-05     2.5e-07 out  519    2  519     2     -      0 30976  0.00096        -
+   -  6.6062e-05           - out
+   -  6.6125e-05           - out
+   -  6.6188e-05           - out
+ 265   6.625e-05     2.5e-07 out  521    2  521     2     -      0 31101  0.00098        -
+------     Current Progress:  68 % - Assembling residual
+   -  6.6312e-05           - out
+   -  6.6375e-05           - out
+   -  6.6437e-05           - out
+ 266    6.65e-05     2.5e-07 out  523    2  523     2     -      0 31226  0.00098        -
+   -  6.6562e-05           - out
+   -  6.6625e-05           - out
+   -  6.6688e-05           - out
+ 267   6.675e-05     2.5e-07 out  525    2  525     2     -      0 31351  0.00096        -
+------     Current Progress:  68 % - 
+   -  6.6812e-05           - out
+   -  6.6875e-05           - out
+   -  6.6937e-05           - out
+ 268     6.7e-05     2.5e-07 out  527    2  527     2     -      0 31475  0.00099        -
+   -  6.7062e-05           - out
+   -  6.7125e-05           - out
+   -  6.7188e-05           - out
+   -   6.725e-05           - out
+ 269   6.725e-05     2.5e-07      529    2  529     2     -      0 31598  0.00096        -
+------     Current Progress:  69 % - Assembling residual
+   -  6.7313e-05           - out
+   -  6.7375e-05           - out
+   -  6.7437e-05           - out
+   -    6.75e-05           - out
+ 270    6.75e-05     2.5e-07      531    2  531     2     -      0 31720  0.00098        -
+   -  6.7562e-05           - out
+   -  6.7625e-05           - out
+   -  6.7687e-05           - out
+   -   6.775e-05           - out
+ 271   6.775e-05     2.5e-07      533    2  533     2     -      0 31843  0.00089        -
+   -  6.7813e-05           - out
+   -  6.7875e-05           - out
+   -  6.7937e-05           - out
+   -     6.8e-05           - out
+ 272     6.8e-05     2.5e-07      535    2  535     2     -      0 31966  0.00099        -
+   -  6.8062e-05           - out
+   -  6.8125e-05           - out
+   -  6.8187e-05           - out
+   -   6.825e-05           - out
+ 273   6.825e-05     2.5e-07      537    2  537     2     -      0 32089  0.00098        -
+   -  6.8313e-05           - out
+   -  6.8375e-05           - out
+   -  6.8438e-05           - out
+   -    6.85e-05           - out
+ 274    6.85e-05     2.5e-07      539    2  539     2     -      0 32208  0.00094        -
+-------    Current Progress:  70 % - Assembling residual
+   -  6.8562e-05           - out
+   -  6.8625e-05           - out
+   -  6.8687e-05           - out
+   -   6.875e-05           - out
+ 275   6.875e-05     2.5e-07      541    2  541     2     -      0 32326   0.0009        -
+   -  6.8812e-05           - out
+   -  6.8875e-05           - out
+   -  6.8938e-05           - out
+   -     6.9e-05           - out
+ 276     6.9e-05     2.5e-07      543    2  543     2     -      0 32445   0.0009        -
+   -  6.9062e-05           - out
+   -  6.9125e-05           - out
+   -  6.9187e-05           - out
+   -   6.925e-05           - out
+ 277   6.925e-05     2.5e-07      545    2  545     2     -      0 32564  0.00099        -
+   -  6.9312e-05           - out
+   -  6.9375e-05           - out
+   -  6.9438e-05           - out
+   -    6.95e-05           - out
+ 278    6.95e-05     2.5e-07      547    2  547     2     -      0 32682    0.001        -
+-------    Current Progress:  71 % - 
+   -  6.9563e-05           - out
+   -  6.9625e-05           - out
+   -  6.9687e-05           - out
+   -   6.975e-05           - out
+ 279   6.975e-05     2.5e-07      549    2  549     2     -      0 32799  0.00095        -
+   -  6.9812e-05           - out
+   -  6.9875e-05           - out
+   -  6.9937e-05           - out
+   -       7e-05           - out
+ 280       7e-05     2.5e-07      551    2  551     2     -      0 32919  0.00097        -
+   -  7.0063e-05           - out
+   -  7.0125e-05           - out
+   -  7.0187e-05           - out
+   -   7.025e-05           - out
+ 281   7.025e-05     2.5e-07      553    2  553     2     -      0 33043  0.00098        -
+-------    Current Progress:  72 % - Assembling residual
+Memory: 863/930 908/985
+   -  7.0312e-05           - out
+   -  7.0375e-05           - out
+   -  7.0437e-05           - out
+   -    7.05e-05           - out
+ 282    7.05e-05     2.5e-07      555    2  555     2     -      0 33167    0.001        -
+   -  7.0563e-05           - out
+   -  7.0625e-05           - out
+   -  7.0687e-05           - out
+   -   7.075e-05           - out
+ 283   7.075e-05     2.5e-07      557    2  557     2     -      0 33290  0.00095        -
+   -  7.0812e-05           - out
+   -  7.0875e-05           - out
+   -  7.0937e-05           - out
+   -     7.1e-05           - out
+ 284     7.1e-05     2.5e-07      559    2  559     2     -      0 33410    0.001        -
+   -  7.1062e-05           - out
+   -  7.1125e-05           - out
+   -  7.1188e-05           - out
+   -   7.125e-05           - out
+ 285   7.125e-05     2.5e-07      561    2  561     2     -      0 33529  0.00089        -
+-------    Current Progress:  72 % - 
+   -  7.1312e-05           - out
+   -  7.1375e-05           - out
+   -  7.1437e-05           - out
+   -    7.15e-05           - out
+ 286    7.15e-05     2.5e-07      563    2  563     2     -      0 33647   0.0009        -
+   -  7.1562e-05           - out
+   -  7.1625e-05           - out
+   -  7.1688e-05           - out
+   -   7.175e-05           - out
+ 287   7.175e-05     2.5e-07      565    2  565     2     -      0 33765  0.00085        -
+-------    Current Progress:  73 % - 
+   -  7.1812e-05           - out
+   -  7.1875e-05           - out
+   -  7.1937e-05           - out
+   -     7.2e-05           - out
+ 288     7.2e-05     2.5e-07      567    2  567     2     -      0 33875  0.00091        -
+   -  7.2062e-05           - out
+   -  7.2125e-05           - out
+   -  7.2187e-05           - out
+   -   7.225e-05           - out
+ 289   7.225e-05     2.5e-07      569    2  569     2     -      0 33994  0.00097        -
+-------    Current Progress:  73 % - Assembling residual
+   -  7.2313e-05           - out
+   -  7.2375e-05           - out
+   -  7.2437e-05           - out
+   -    7.25e-05           - out
+ 290    7.25e-05     2.5e-07      571    2  571     2     -      0 34116  0.00092        -
+   -  7.2562e-05           - out
+   -  7.2625e-05           - out
+   -  7.2687e-05           - out
+   -   7.275e-05           - out
+ 291   7.275e-05     2.5e-07      573    2  573     2     -      0 34239  0.00089        -
+-------    Current Progress:  74 % - Assembling residual
+   -  7.2813e-05           - out
+   -  7.2875e-05           - out
+   -  7.2937e-05           - out
+   -     7.3e-05           - out
+ 292     7.3e-05     2.5e-07      575    2  575     2     -      0 34362  0.00091        -
+   -  7.3062e-05           - out
+   -  7.3125e-05           - out
+   -  7.3187e-05           - out
+   -   7.325e-05           - out
+ 293   7.325e-05     2.5e-07      577    2  577     2     -      0 34485  0.00087        -
+   -  7.3312e-05           - out
+   -  7.3375e-05           - out
+   -  7.3438e-05           - out
+   -    7.35e-05           - out
+ 294    7.35e-05     2.5e-07      579    2  579     2     -      0 34605  0.00095        -
+-------    Current Progress:  75 % - Assembling residual
+   -  7.3562e-05           - out
+   -  7.3625e-05           - out
+   -  7.3687e-05           - out
+   -   7.375e-05           - out
+ 295   7.375e-05     2.5e-07      581    2  581     2     -      0 34723  0.00093        -
+   -  7.3812e-05           - out
+   -  7.3875e-05           - out
+   -  7.3938e-05           - out
+   -     7.4e-05           - out
+ 296     7.4e-05     2.5e-07      583    2  583     2     -      0 34839    0.001        -
+   -  7.4062e-05           - out
+   -  7.4125e-05           - out
+   -  7.4187e-05           - out
+   -   7.425e-05           - out
+ 297   7.425e-05     2.5e-07      585    2  585     2     -      0 34953  0.00092        -
+   -  7.4312e-05           - out
+   -  7.4375e-05           - out
+   -  7.4438e-05           - out
+   -    7.45e-05           - out
+ 298    7.45e-05     2.5e-07      587    2  587     2     -      0 35072  0.00092        -
+-------    Current Progress:  76 % - 
+   -  7.4563e-05           - out
+   -  7.4625e-05           - out
+   -  7.4687e-05           - out
+   -   7.475e-05           - out
+ 299   7.475e-05     2.5e-07      589    2  589     2     -      0 35194  0.00097        -
+   -  7.4812e-05           - out
+   -  7.4875e-05           - out
+   -  7.4937e-05           - out
+   -     7.5e-05           - out
+ 300     7.5e-05     2.5e-07      591    2  591     2     -      0 35317  0.00094        -
+   -  7.5063e-05           - out
+   -  7.5125e-05           - out
+   -  7.5187e-05           - out
+   -   7.525e-05           - out
+ 301   7.525e-05     2.5e-07      593    2  593     2     -      0 35440  0.00096        -
+   -  7.5312e-05           - out
+   -  7.5375e-05           - out
+   -  7.5437e-05           - out
+   -    7.55e-05           - out
+ 302    7.55e-05     2.5e-07      595    2  595     2     -      0 35563  0.00093        -
+-------    Current Progress:  77 % - Assembling residual
+   -  7.5563e-05           - out
+   -  7.5625e-05           - out
+   -  7.5687e-05           - out
+   -   7.575e-05           - out
+ 303   7.575e-05     2.5e-07      597    2  597     2     -      0 35685  0.00096        -
+   -  7.5812e-05           - out
+   -  7.5875e-05           - out
+   -  7.5937e-05           - out
+   -     7.6e-05           - out
+ 304     7.6e-05     2.5e-07      599    2  599     2     -      0 35804  0.00099        -
+   -  7.6062e-05           - out
+   -  7.6125e-05           - out
+   -  7.6188e-05           - out
+   -   7.625e-05           - out
+ 305   7.625e-05     2.5e-07      601    2  601     2     -      0 35921  0.00099        -
+   -  7.6312e-05           - out
+   -  7.6375e-05           - out
+   -  7.6437e-05           - out
+   -    7.65e-05           - out
+ 306    7.65e-05     2.5e-07      603    2  603     2     -      0 36033  0.00099        -
+   -  7.6562e-05           - out
+   -  7.6625e-05           - out
+   -  7.6688e-05           - out
+   -   7.675e-05           - out
+ 307   7.675e-05     2.5e-07      605    2  605     2     -      0 36144  0.00093        -
+-------    Current Progress:  78 % - Assembling residual
+   -  7.6812e-05           - out
+   -  7.6875e-05           - out
+   -  7.6937e-05           - out
+   -     7.7e-05           - out
+ 308     7.7e-05     2.5e-07      607    2  607     2     -      0 36262  0.00093        -
+   -  7.7062e-05           - out
+   -  7.7125e-05           - out
+   -  7.7187e-05           - out
+   -   7.725e-05           - out
+ 309   7.725e-05     2.5e-07      609    2  609     2     -      0 36383  0.00097        -
+   -  7.7313e-05           - out
+   -  7.7375e-05           - out
+   -  7.7437e-05           - out
+   -    7.75e-05           - out
+ 310    7.75e-05     2.5e-07      611    2  611     2     -      0 36506  0.00092        -
+   -  7.7562e-05           - out
+   -  7.7625e-05           - out
+   -  7.7687e-05           - out
+   -   7.775e-05           - out
+ 311   7.775e-05     2.5e-07      613    2  613     2     -      0 36630  0.00095        -
+-------    Current Progress:  79 % - Assembling residual
+   -  7.7813e-05           - out
+   -  7.7875e-05           - out
+   -  7.7937e-05           - out
+   -     7.8e-05           - out
+ 312     7.8e-05     2.5e-07      615    2  615     2     -      0 36754  0.00096        -
+   -  7.8062e-05           - out
+   -  7.8125e-05           - out
+   -  7.8187e-05           - out
+   -   7.825e-05           - out
+ 313   7.825e-05     2.5e-07      617    2  617     2     -      0 36877  0.00096        -
+   -  7.8312e-05           - out
+   -  7.8375e-05           - out
+   -  7.8438e-05           - out
+   -    7.85e-05           - out
+ 314    7.85e-05     2.5e-07      619    2  619     2     -      0 36999  0.00095        -
+-------    Current Progress:  79 % - 
+   -  7.8562e-05           - out
+   -  7.8625e-05           - out
+   -  7.8687e-05           - out
+   -   7.875e-05           - out
+ 315   7.875e-05     2.5e-07      621    2  621     2     -      0 37118  0.00099        -
+   -  7.8812e-05           - out
+   -  7.8875e-05           - out
+   -  7.8938e-05           - out
+   -     7.9e-05           - out
+ 316     7.9e-05     2.5e-07      623    2  623     2     -      0 37233  0.00096        -
+--------   Current Progress:  80 % - Assembling residual
+   -  7.9062e-05           - out
+   -  7.9125e-05           - out
+   -  7.9187e-05           - out
+   -   7.925e-05           - out
+ 317   7.925e-05     2.5e-07      625    2  625     2     -      0 37349  0.00095        -
+   -  7.9312e-05           - out
+   -  7.9375e-05           - out
+   -  7.9437e-05           - out
+   -    7.95e-05           - out
+ 318    7.95e-05     2.5e-07      627    2  627     2     -      0 37467  0.00088        -
+   -  7.9563e-05           - out
+   -  7.9625e-05           - out
+   -  7.9687e-05           - out
+   -   7.975e-05           - out
+ 319   7.975e-05     2.5e-07      629    2  629     2     -      0 37586  0.00095        -
+   -  7.9812e-05           - out
+   -  7.9875e-05           - out
+   -  7.9937e-05           - out
+   -       8e-05           - out
+ 320       8e-05     2.5e-07      631    2  631     2     -      0 37707    0.001        -
+--------   Current Progress:  81 % - Assembling residual
+Memory: 865/930 910/985
+   -  8.0063e-05           - out
+   -  8.0125e-05           - out
+   -  8.0187e-05           - out
+   -   8.025e-05           - out
+ 321   8.025e-05     2.5e-07      633    2  633     2     -      0 37829    0.001        -
+   -  8.0312e-05           - out
+   -  8.0375e-05           - out
+   -  8.0437e-05           - out
+   -    8.05e-05           - out
+ 322    8.05e-05     2.5e-07      635    2  635     2     -      0 37952  0.00093        -
+   -  8.0562e-05           - out
+   -  8.0625e-05           - out
+   -  8.0688e-05           - out
+   -   8.075e-05           - out
+ 323   8.075e-05     2.5e-07      637    2  637     2     -      0 38075  0.00092        -
+   -  8.0812e-05           - out
+   -  8.0875e-05           - out
+   -  8.0937e-05           - out
+   -     8.1e-05           - out
+ 324     8.1e-05     2.5e-07      639    2  639     2     -      0 38197  0.00096        -
+--------   Current Progress:  82 % - Assembling residual
+   -  8.1062e-05           - out
+   -  8.1125e-05           - out
+   -  8.1188e-05           - out
+   -   8.125e-05           - out
+ 325   8.125e-05     2.5e-07      641    2  641     2     -      0 38319  0.00088        -
+--------   Current Progress:  82 % - Solving linear system
+   -  8.1312e-05           - out
+   -  8.1375e-05           - out
+   -  8.1437e-05           - out
+   -    8.15e-05           - out
+ 326    8.15e-05     2.5e-07      643    2  643     2     -      0 38433  0.00091        -
+   -  8.1562e-05           - out
+   -  8.1625e-05           - out
+   -  8.1688e-05           - out
+   -   8.175e-05           - out
+ 327   8.175e-05     2.5e-07      645    2  645     2     -      0 38552  0.00098        -
+--------   Current Progress:  83 % - Assembling residual
+   -  8.1812e-05           - out
+   -  8.1875e-05           - out
+   -  8.1937e-05           - out
+   -     8.2e-05           - out
+ 328     8.2e-05     2.5e-07      647    2  647     2     -      0 38672  0.00097        -
+   -  8.2062e-05           - out
+   -  8.2125e-05           - out
+   -  8.2187e-05           - out
+   -   8.225e-05           - out
+ 329   8.225e-05     2.5e-07      649    2  649     2     -      0 38793  0.00094        -
+   -  8.2313e-05           - out
+   -  8.2375e-05           - out
+   -  8.2437e-05           - out
+   -    8.25e-05           - out
+ 330    8.25e-05     2.5e-07      651    2  651     2     -      0 38914  0.00099        -
+   -  8.2562e-05           - out
+   -  8.2625e-05           - out
+   -  8.2687e-05           - out
+   -   8.275e-05           - out
+ 331   8.275e-05     2.5e-07      653    2  653     2     -      0 39036  0.00091        -
+--------   Current Progress:  83 % - 
+   -  8.2813e-05           - out
+   -  8.2875e-05           - out
+   -  8.2937e-05           - out
+   -     8.3e-05           - out
+ 332     8.3e-05     2.5e-07      655    2  655     2     -      0 39158  0.00089        -
+   -  8.3062e-05           - out
+   -  8.3125e-05           - out
+   -  8.3187e-05           - out
+   -   8.325e-05           - out
+ 333   8.325e-05     2.5e-07      657    2  657     2     -      0 39279  0.00097        -
+--------   Current Progress:  84 % - 
+   -  8.3312e-05           - out
+   -  8.3375e-05           - out
+   -  8.3438e-05           - out
+   -    8.35e-05           - out
+ 334    8.35e-05     2.5e-07      659    2  659     2     -      0 39400  0.00094        -
+   -  8.3562e-05           - out
+   -  8.3625e-05           - out
+   -  8.3687e-05           - out
+   -   8.375e-05           - out
+ 335   8.375e-05     2.5e-07      661    2  661     2     -      0 39515  0.00094        -
+   -  8.3812e-05           - out
+   -  8.3875e-05           - out
+   -  8.3938e-05           - out
+   -     8.4e-05           - out
+ 336     8.4e-05     2.5e-07      663    2  663     2     -      0 39636  0.00098        -
+--------   Current Progress:  85 % - 
+   -  8.4062e-05           - out
+   -  8.4125e-05           - out
+   -  8.4187e-05           - out
+   -   8.425e-05           - out
+ 337   8.425e-05     2.5e-07      665    2  665     2     -      0 39758  0.00095        -
+   -  8.4312e-05           - out
+   -  8.4375e-05           - out
+   -  8.4437e-05           - out
+   -    8.45e-05           - out
+ 338    8.45e-05     2.5e-07      667    2  667     2     -      0 39881  0.00089        -
+   -  8.4563e-05           - out
+   -  8.4625e-05           - out
+   -  8.4687e-05           - out
+   -   8.475e-05           - out
+ 339   8.475e-05     2.5e-07      669    2  669     2     -      0 40004  0.00091        -
+   -  8.4812e-05           - out
+   -  8.4875e-05           - out
+   -  8.4937e-05           - out
+   -     8.5e-05           - out
+ 340     8.5e-05     2.5e-07      671    2  671     2     -      0 40126  0.00099        -
+--------   Current Progress:  86 % - Assembling residual
+   -  8.5063e-05           - out
+   -  8.5125e-05           - out
+   -  8.5187e-05           - out
+   -   8.525e-05           - out
+ 341   8.525e-05     2.5e-07      673    2  673     2     -      0 40248  0.00091        -
+   -  8.5312e-05           - out
+   -  8.5375e-05           - out
+   -  8.5437e-05           - out
+   -    8.55e-05           - out
+ 342    8.55e-05     2.5e-07      675    2  675     2     -      0 40368  0.00099        -
+--------   Current Progress:  86 % - 
+   -  8.5562e-05           - out
+   -  8.5625e-05           - out
+   -  8.5688e-05           - out
+   -   8.575e-05           - out
+ 343   8.575e-05     2.5e-07      677    2  677     2     -      0 40486  0.00095        -
+   -  8.5812e-05           - out
+   -  8.5875e-05           - out
+   -  8.5937e-05           - out
+   -     8.6e-05           - out
+ 344     8.6e-05     2.5e-07      679    2  679     2     -      0 40604  0.00096        -
+   -  8.6062e-05           - out
+   -  8.6125e-05           - out
+   -  8.6188e-05           - out
+   -   8.625e-05           - out
+ 345   8.625e-05     2.5e-07      681    2  681     2     -      0 40723   0.0009        -
+--------   Current Progress:  87 % - 
+Memory: 865/930 911/985
+   -  8.6312e-05           - out
+   -  8.6375e-05           - out
+   -  8.6437e-05           - out
+   -    8.65e-05           - out
+ 346    8.65e-05     2.5e-07      683    2  683     2     -      0 40843  0.00096        -
+   -  8.6562e-05           - out
+   -  8.6625e-05           - out
+   -  8.6687e-05           - out
+   -   8.675e-05           - out
+ 347   8.675e-05     2.5e-07      685    2  685     2     -      0 40965  0.00093        -
+--------   Current Progress:  87 % - Assembling residual
+   -  8.6813e-05           - out
+   -  8.6875e-05           - out
+   -  8.6937e-05           - out
+   -     8.7e-05           - out
+ 348     8.7e-05     2.5e-07      687    2  687     2     -      0 41087  0.00092        -
+   -  8.7062e-05           - out
+   -  8.7125e-05           - out
+   -  8.7187e-05           - out
+   -   8.725e-05           - out
+ 349   8.725e-05     2.5e-07      689    2  689     2     -      0 41208  0.00091        -
+--------   Current Progress:  88 % - Assembling residual
+   -  8.7313e-05           - out
+   -  8.7375e-05           - out
+   -  8.7437e-05           - out
+   -    8.75e-05           - out
+ 350    8.75e-05     2.5e-07      691    2  691     2     -      0 41329  0.00099        -
+   -  8.7562e-05           - out
+   -  8.7625e-05           - out
+   -  8.7687e-05           - out
+   -   8.775e-05           - out
+ 351   8.775e-05     2.5e-07      693    2  693     2     -      0 41451  0.00094        -
+   -  8.7812e-05           - out
+   -  8.7875e-05           - out
+   -  8.7937e-05           - out
+   -     8.8e-05           - out
+ 352     8.8e-05     2.5e-07      695    2  695     2     -      0 41573  0.00091        -
+   -  8.8062e-05           - out
+   -  8.8125e-05           - out
+   -  8.8187e-05           - out
+   -   8.825e-05           - out
+ 353   8.825e-05     2.5e-07      697    2  697     2     -      0 41694  0.00094        -
+--------   Current Progress:  89 % - 
+   -  8.8312e-05           - out
+   -  8.8375e-05           - out
+   -  8.8438e-05           - out
+   -    8.85e-05           - out
+ 354    8.85e-05     2.5e-07      699    2  699     2     -      0 41813  0.00097        -
+   -  8.8562e-05           - out
+   -  8.8625e-05           - out
+   -  8.8687e-05           - out
+   -   8.875e-05           - out
+ 355   8.875e-05     2.5e-07      701    2  701     2     -      0 41932  0.00092        -
+--------   Current Progress:  89 % - Assembling residual
+   -  8.8812e-05           - out
+   -  8.8875e-05           - out
+   -  8.8938e-05           - out
+   -     8.9e-05           - out
+ 356     8.9e-05     2.5e-07      703    2  703     2     -      0 42050  0.00099        -
+   -  8.9062e-05           - out
+   -  8.9125e-05           - out
+   -  8.9187e-05           - out
+   -   8.925e-05           - out
+ 357   8.925e-05     2.5e-07      705    2  705     2     -      0 42168  0.00095        -
+   -  8.9312e-05           - out
+   -  8.9375e-05           - out
+   -  8.9437e-05           - out
+   -    8.95e-05           - out
+ 358    8.95e-05     2.5e-07      707    2  707     2     -      0 42290  0.00092        -
+---------  Current Progress:  90 % - Assembling residual
+   -  8.9563e-05           - out
+   -  8.9625e-05           - out
+   -  8.9687e-05           - out
+   -   8.975e-05           - out
+ 359   8.975e-05     2.5e-07      709    2  709     2     -      0 42413  0.00088        -
+   -  8.9812e-05           - out
+   -  8.9875e-05           - out
+   -  8.9937e-05           - out
+   -       9e-05           - out
+ 360       9e-05     2.5e-07      711    2  711     2     -      0 42536  0.00092        -
+   -  9.0063e-05           - out
+   -  9.0125e-05           - out
+   -  9.0187e-05           - out
+   -   9.025e-05           - out
+ 361   9.025e-05     2.5e-07      713    2  713     2     -      0 42659  0.00092        -
+   -  9.0312e-05           - out
+   -  9.0375e-05           - out
+   -  9.0437e-05           - out
+   -    9.05e-05           - out
+ 362    9.05e-05     2.5e-07      715    2  715     2     -      0 42782  0.00091        -
+---------  Current Progress:  91 % - Assembling residual
+   -  9.0562e-05           - out
+   -  9.0625e-05           - out
+   -  9.0688e-05           - out
+   -   9.075e-05           - out
+ 363   9.075e-05     2.5e-07      717    2  717     2     -      0 42905  0.00088        -
+---------  Current Progress:  91 % - 
+   -  9.0812e-05           - out
+   -  9.0875e-05           - out
+   -  9.0937e-05           - out
+   -     9.1e-05           - out
+ 364     9.1e-05     2.5e-07      719    2  719     2     -      0 43027  0.00095        -
+   -  9.1062e-05           - out
+   -  9.1125e-05           - out
+   -  9.1188e-05           - out
+   -   9.125e-05           - out
+ 365   9.125e-05     2.5e-07      721    2  721     2     -      0 43146  0.00088        -
+---------  Current Progress:  92 % - Assembling residual
+   -  9.1312e-05           - out
+   -  9.1375e-05           - out
+   -  9.1437e-05           - out
+   -    9.15e-05           - out
+ 366    9.15e-05     2.5e-07      723    2  723     2     -      0 43266  0.00099        -
+   -  9.1562e-05           - out
+   -  9.1625e-05           - out
+   -  9.1687e-05           - out
+   -   9.175e-05           - out
+ 367   9.175e-05     2.5e-07      725    2  725     2     -      0 43387  0.00097        -
+   -  9.1813e-05           - out
+   -  9.1875e-05           - out
+   -  9.1937e-05           - out
+   -     9.2e-05           - out
+ 368     9.2e-05     2.5e-07      727    2  727     2     -      0 43508  0.00099        -
+   -  9.2062e-05           - out
+   -  9.2125e-05           - out
+   -  9.2187e-05           - out
+   -   9.225e-05           - out
+ 369   9.225e-05     2.5e-07      729    2  729     2     -      0 43629    0.001        -
+---------  Current Progress:  93 % - Assembling residual
+   -  9.2313e-05           - out
+   -  9.2375e-05           - out
+   -  9.2437e-05           - out
+   -    9.25e-05           - out
+ 370    9.25e-05     2.5e-07      731    2  731     2     -      0 43751  0.00091        -
+   -  9.2562e-05           - out
+   -  9.2625e-05           - out
+   -  9.2687e-05           - out
+   -   9.275e-05           - out
+ 371   9.275e-05     2.5e-07      733    2  733     2     -      0 43873  0.00091        -
+   -  9.2812e-05           - out
+   -  9.2875e-05           - out
+   -  9.2938e-05           - out
+   -     9.3e-05           - out
+ 372     9.3e-05     2.5e-07      735    2  735     2     -      0 43995  0.00094        -
+   -  9.3062e-05           - out
+   -  9.3125e-05           - out
+   -  9.3187e-05           - out
+   -   9.325e-05           - out
+ 373   9.325e-05     2.5e-07      737    2  737     2     -      0 44117  0.00099        -
+   -  9.3312e-05           - out
+   -  9.3375e-05           - out
+   -  9.3438e-05           - out
+   -    9.35e-05           - out
+ 374    9.35e-05     2.5e-07      739    2  739     2     -      0 44236  0.00096        -
+---------  Current Progress:  94 % - Assembling residual
+   -  9.3562e-05           - out
+   -  9.3625e-05           - out
+   -  9.3687e-05           - out
+   -   9.375e-05           - out
+ 375   9.375e-05     2.5e-07      741    2  741     2     -      0 44359   0.0009        -
+   -  9.3812e-05           - out
+   -  9.3875e-05           - out
+   -  9.3937e-05           - out
+   -     9.4e-05           - out
+ 376     9.4e-05     2.5e-07      743    2  743     2     -      0 44482  0.00093        -
+   -  9.4062e-05           - out
+   -  9.4125e-05           - out
+   -  9.4187e-05           - out
+   -   9.425e-05           - out
+ 377   9.425e-05     2.5e-07      745    2  745     2     -      0 44605  0.00093        -
+   -  9.4312e-05           - out
+   -  9.4375e-05           - out
+   -  9.4437e-05           - out
+   -    9.45e-05           - out
+ 378    9.45e-05     2.5e-07      747    2  747     2     -      0 44728  0.00091        -
+---------  Current Progress:  95 % - Assembling residual
+   -  9.4563e-05           - out
+   -  9.4625e-05           - out
+   -  9.4687e-05           - out
+   -   9.475e-05           - out
+ 379   9.475e-05     2.5e-07      749    2  749     2     -      0 44851  0.00088        -
+   -  9.4812e-05           - out
+   -  9.4875e-05           - out
+   -  9.4937e-05           - out
+   -     9.5e-05           - out
+ 380     9.5e-05     2.5e-07      751    2  751     2     -      0 44973  0.00095        -
+   -  9.5062e-05           - out
+   -  9.5125e-05           - out
+   -  9.5187e-05           - out
+   -   9.525e-05           - out
+ 381   9.525e-05     2.5e-07      753    2  753     2     -      0 45093  0.00099        -
+---------  Current Progress:  95 % - 
+   -  9.5312e-05           - out
+   -  9.5375e-05           - out
+   -  9.5437e-05           - out
+   -    9.55e-05           - out
+ 382    9.55e-05     2.5e-07      755    2  755     2     -      0 45212  0.00099        -
+   -  9.5562e-05           - out
+   -  9.5625e-05           - out
+   -  9.5688e-05           - out
+   -   9.575e-05           - out
+ 383   9.575e-05     2.5e-07      757    2  757     2     -      0 45329  0.00098        -
+---------  Current Progress:  96 % - 
+   -  9.5812e-05           - out
+   -  9.5875e-05           - out
+   -  9.5937e-05           - out
+   -     9.6e-05           - out
+ 384     9.6e-05     2.5e-07      759    2  759     2     -      0 45450  0.00096        -
+   -  9.6062e-05           - out
+   -  9.6125e-05           - out
+   -  9.6188e-05           - out
+   -   9.625e-05           - out
+ 385   9.625e-05     2.5e-07      761    2  761     2     -      0 45572  0.00097        -
+   -  9.6312e-05           - out
+   -  9.6375e-05           - out
+   -  9.6437e-05           - out
+   -    9.65e-05           - out
+ 386    9.65e-05     2.5e-07      763    2  763     2     -      0 45695  0.00092        -
+   -  9.6562e-05           - out
+   -  9.6625e-05           - out
+   -  9.6687e-05           - out
+   -   9.675e-05           - out
+ 387   9.675e-05     2.5e-07      765    2  765     2     -      0 45818  0.00098        -
+---------  Current Progress:  97 % - Assembling residual
+   -  9.6813e-05           - out
+   -  9.6875e-05           - out
+   -  9.6937e-05           - out
+   -     9.7e-05           - out
+ 388     9.7e-05     2.5e-07      767    2  767     2     -      0 45941  0.00099        -
+   -  9.7062e-05           - out
+   -  9.7125e-05           - out
+   -  9.7187e-05           - out
+   -   9.725e-05           - out
+ 389   9.725e-05     2.5e-07      769    2  769     2     -      0 46064  0.00095        -
+   -  9.7313e-05           - out
+   -  9.7375e-05           - out
+   -  9.7437e-05           - out
+   -    9.75e-05           - out
+ 390    9.75e-05     2.5e-07      771    2  771     2     -      0 46186  0.00098        -
+---------  Current Progress:  98 % - Assembling residual
+   -  9.7562e-05           - out
+   -  9.7625e-05           - out
+   -  9.7687e-05           - out
+   -   9.775e-05           - out
+ 391   9.775e-05     2.5e-07      773    2  773     2     -      0 46305  0.00095        -
+   -  9.7812e-05           - out
+   -  9.7875e-05           - out
+   -  9.7938e-05           - out
+   -     9.8e-05           - out
+ 392     9.8e-05     2.5e-07      775    2  775     2     -      0 46420  0.00098        -
+   -  9.8062e-05           - out
+   -  9.8125e-05           - out
+   -  9.8187e-05           - out
+   -   9.825e-05           - out
+ 393   9.825e-05     2.5e-07      777    2  777     2     -      0 46536  0.00097        -
+   -  9.8312e-05           - out
+   -  9.8375e-05           - out
+   -  9.8438e-05           - out
+   -    9.85e-05           - out
+ 394    9.85e-05     2.5e-07      779    2  779     2     -      0 46653    0.001        -
+---------  Current Progress:  99 % - Assembling residual
+   -  9.8562e-05           - out
+   -  9.8625e-05           - out
+   -  9.8687e-05           - out
+   -   9.875e-05           - out
+ 395   9.875e-05     2.5e-07      781    2  781     2     -      0 46772  0.00092        -
+   -  9.8812e-05           - out
+   -  9.8875e-05           - out
+   -  9.8937e-05           - out
+   -     9.9e-05           - out
+ 396     9.9e-05     2.5e-07      783    2  783     2     -      0 46893  0.00096        -
+   -  9.9062e-05           - out
+   -  9.9125e-05           - out
+   -  9.9187e-05           - out
+   -   9.925e-05           - out
+ 397   9.925e-05     2.5e-07      785    2  785     2     -      0 47016  0.00092        -
+---------  Current Progress:  99 % - 
+   -  9.9312e-05           - out
+   -  9.9375e-05           - out
+   -  9.9437e-05           - out
+   -    9.95e-05           - out
+ 398    9.95e-05     2.5e-07      787    2  787     2     -      0 47139  0.00096        -
+   -  9.9563e-05           - out
+   -  9.9625e-05           - out
+   -  9.9687e-05           - out
+   -   9.975e-05           - out
+ 399   9.975e-05     2.5e-07      789    2  789     2     -      0 47262  0.00093        -
+---------- Current Progress: 100 % - Assembling residual
+   -  9.9812e-05           - out
+   -  9.9875e-05           - out
+   -  9.9937e-05           - out
+   -      0.0001           - out
+ 400      0.0001     2.5e-07      791    2  791     2     -      0 47384  0.00096        -
+---------- Current Progress: 100 % - 
+Memory: 865/930 912/985
+Solution time: 57 s.
+Physical memory: 930 MB
+Virtual memory: 985 MB
+Ended at Dec 19, 2026, 11:45:22 PM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 69 s.
+Total time: 69 s.

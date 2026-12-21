@@ -1,0 +1,15 @@
+﻿{
+    "case":  "mf_h500_dt125",
+    "cfg":  "method=imp_mf;h=500e-6;dt=125e-9;tend=100e-6",
+    "np":  "",
+    "start":  "2026-12-19T23:30:41",
+    "wall_s":  34.68,
+    "exit":  0,
+    "peak_ws_mb":  917.1,
+    "peak_paged_mb":  976.8,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  74.9,
+    "template":  "LambPlate2D",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

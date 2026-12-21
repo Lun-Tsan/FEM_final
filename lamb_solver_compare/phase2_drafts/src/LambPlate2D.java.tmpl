@@ -1,0 +1,875 @@
+import com.comsol.model.*;
+import com.comsol.model.physics.*;
+import com.comsol.model.util.*;
+import java.io.*;
+import java.util.*;
+
+/**
+ * 2D plane-strain Lamb-wave plate with a surface notch, for comparing explicit,
+ * implicit and matrix-free time integration in COMSOL 6.4.
+ *
+ * run_case.ps1 makes one copy per case and fills in the class name and the case settings.
+ * COMSOL's default security preferences block System.getenv and java.io file
+ * writes, and comsolcompile keeps a single class (no inner classes), so the
+ * case settings are baked in and all output goes through System.out.println.
+ *
+ * CFG keys (';'-separated key=value, all optional):
+ *   method  imp_direct | imp_amg | imp_mf | imp_cg | exp_cg | exp_dg     anything else stops the run
+ *             imp_direct  generalized-alpha, direct solver
+ *             imp_amg     generalized-alpha, Krylov solver with a multigrid preconditioner
+ *             imp_mf      generalized-alpha, Krylov solver without preconditioner, matrix-free operator
+ *             imp_cg      generalized-alpha, Krylov solver without preconditioner, assembled sparse operator;
+ *                         the control for imp_mf: the two differ in the Advanced node's matrixformat only
+ *             exp_cg      Explicit Dynamics, linear elements
+ *             exp_dg      Elastic Waves Time Explicit, dG
+ *   h       target element size [m]                        default 0.5e-3
+ *   order   solid: 1|2|2s|3|3s|4|4s|5   elte: 1..4          default 2s / 4 (exp_cg is always 1)
+ *   dt      implicit time step [s]                          default 0.125e-6           implicit methods
+ *   rhoinf  generalized-alpha high-frequency damping        default 0.75 (COMSOL default), implicit methods
+ *   direct  mumps | pardiso | cudss (NVIDIA GPU)            imp_direct
+ *   notch   1 | 0   0 = pristine plate, same mesh blocks     default 1
+ *   mass    lumped | consistent                             exp_cg (default lumped)
+ *   dtexp   manual explicit time step [s]                   exp_cg; without it COMSOL chooses the step
+ *   krylov  cg | gmres | fgmres | bicgstab                  imp_amg, imp_mf, imp_cg (default cg)
+ *   mg      amg | saamg | gmg                               imp_amg (default amg)
+ *   tend    end time [s]                                    default 100e-6
+ *   dtout   probe / output interval [s]                     default 0.0625e-6
+ *   store   selection | all   fields kept in the solution   default selection (the two receiver points)
+ *   save    0 | 1  save model.mph (probe table, no fields)  default 0
+ *   runmode study | sol   study.run() (fills probes) or sol.runAll()   default study
+ *   diag    0 | 1  try candidate velocity expressions after the solve   default 0
+ *   dump    1 | 0  print the configuration in effect as CFG lines        default 1
+ *   outdir  run folder, set by the runner
+ * A key that is not in this list, a value outside the listed ones, or a key that the chosen
+ * method does not use stops the run: no input is ignored silently.
+ *
+ * stdout lines (the value is always the rest of the line):
+ *   META,key,value            one fact
+ *   WARN,where,msg            a problem
+ *   CFG,node,property,value   a property read back from the model (value cut at 400 characters)
+ *   HDR,t,R1vy,R1vx,R2vy,R2vx and SIG,t,a,b,c,d   the receiver signals
+ *   DIAG,...                  only with diag=1
+ *
+ * A run is complete only if it prints META,phase,done. comsolbatch returns exit code 0 even
+ * when this class throws, so the missing "done" is what marks a stopped run:
+ *   META,phase,config_error   a setting was rejected or read back differently; nothing was solved.
+ *                             The next line is WARN,<what>,<message>, then the class throws.
+ *   META,phase,failed         the solve (META,solve_failed,1) or the signal read-out
+ *                             (META,eval_failed,1) failed; no HDR and no SIG line is printed.
+ * META,readback_failed,<name> means that one read-back did not work; the run goes on.
+ *
+ * Timers, all from System.nanoTime [s]:
+ *   build_s     model, parameters, geometry, selections, material, physics
+ *   mesh_s      mesh sequence and mesh1.run()
+ *   meshread_s  reading the mesh back for num_elem, h_min_edge, h_max_edge
+ *   setup_s     study step, solver sequence and solver settings
+ *   readback_s  named read-backs, their checks and the CFG dump
+ *   solve_s     study.run(): equation compilation, assembly and time stepping (as before)
+ *   eval_s      the two Point Evaluations that return the receiver signals
+ *   print_s     printing the HDR and SIG lines
+ *   total_s     from the first statement of the class to just before META,phase,done
+ */
+public class @@CLASS@@ {
+  static final String CFG = "@@CFG@@";
+  static final String TEMPLATE = "LambPlate2D";
+  static final String TEMPLATE_REV = "2";
+  static final String[] KEYS = {"method", "h", "order", "dt", "rhoinf", "direct", "notch", "mass", "dtexp", "krylov", "mg",
+      "tend", "dtout", "store", "save", "runmode", "diag", "dump", "outdir"};
+  static final String[] PROP_GROUPS = {"ShapeProperty", "Type2D", "d", "EquationForm", "StructuralTransientBehavior",
+      "AdvancedSettings", "PhysicsSymbols"};   // tried when the property groups cannot be listed
+  static final int CLIP = 400;                 // longest value printed on a CFG or read-back line
+  static final int DUMP_DEPTH = 6;             // levels of sub-nodes the CFG dump follows
+  static final int MESH_READ_MAX = 3000000;    // with more elements than this the edge read-back is skipped
+
+  static Map<String, String> cfg = new HashMap<String, String>();
+  static LinkedHashMap<String, String> rb = new LinkedHashMap<String, String>();   // named read-backs
+  static ArrayList<String> rbMissing = new ArrayList<String>();
+  static boolean rbQuiet = false;              // true while the read-backs are repeated after the solve
+  static boolean reported = false;             // a config_error or failed marker has been printed
+  static String stage = "config";              // config | solve | eval | save
+  static int dumpLines = 0;
+
+  // the case, set once at the start of runCase
+  static String method, ptag, order, direct, krylov, mg, mass, rhoinf, store;
+  static boolean implicit, impDirect, impAmg, impMf, impCg, expcg, dg;
+  static double dt, dtexp;
+
+  static void p(String s) { System.out.println(s); }
+  static String trace(Throwable e) { StringWriter sw = new StringWriter(); e.printStackTrace(new PrintWriter(sw)); return sw.toString(); }
+  static String one(String s) { return s == null ? "null" : s.replace('\n', ' ').replace('\r', ' ').trim(); }
+  static String clip(String s, int n) { return s.length() <= n ? s : s.substring(0, n) + "...(+" + (s.length() - n) + " chars)"; }
+  static String msg(Throwable e) { String s = e.getMessage(); if (s == null || s.trim().length() == 0) s = e.toString(); return clip(one(s), 300); }
+  static boolean has(String k) { String v = cfg.get(k); return v != null && v.length() > 0; }
+  static String g(String k, String def) { return has(k) ? cfg.get(k) : def; }
+  static String num(double v) { return String.format(Locale.ROOT, "%.10g", v); }
+  static double secSince(long t0) { return (System.nanoTime() - t0) / 1e9; }
+
+  /** The one exit for a rejected or contradicted setting: mark the run, say what, stop. */
+  static RuntimeException fail(String what, String message) {
+    if (!reported) {
+      reported = true;
+      p("META,phase,config_error");
+      p("WARN," + what + "," + clip(one(message), CLIP));
+    }
+    throw new RuntimeException("config_error: " + what + ": " + message);
+  }
+
+  /** A positive, finite number from the case settings. */
+  static double gdPos(String k, double def) {
+    if (!has(k)) return def;
+    double v;
+    try { v = Double.parseDouble(cfg.get(k)); }
+    catch (NumberFormatException e) { throw fail("cfg", "key '" + k + "' is not a number: '" + cfg.get(k) + "'"); }
+    if (!(v > 0) || Double.isInfinite(v)) throw fail("cfg", "key '" + k + "' must be a positive number, got '" + cfg.get(k) + "'");
+    return v;
+  }
+
+  static String oneOf(String k, String def, String[] allowed) {
+    String v = g(k, def);
+    for (String a : allowed) if (a.equals(v)) return v;
+    throw fail("cfg", "key '" + k + "' = '" + v + "' is not one of " + String.join(" | ", allowed));
+  }
+
+  static void usedBy(String k, boolean used) {
+    if (has(k) && !used) throw fail("cfg", "key '" + k + "' has no effect for method " + method);
+  }
+
+  public static void main(String[] args) { run(); }
+
+  public static Model run() {
+    try {
+      return runCase();
+    } catch (Throwable e) {
+      if (!reported) {
+        // not one of the checked settings: still leave a marker, so the run cannot pass for a finished one
+        reported = true;
+        if (stage.equals("config")) {
+          p("META,phase,config_error");
+          p("WARN,setup," + msg(e));
+        } else {
+          p("WARN," + stage + "," + msg(e));
+          p("META,phase,failed");
+        }
+        p(trace(e));
+      }
+      if (e instanceof RuntimeException) throw (RuntimeException) e;
+      if (e instanceof Error) throw (Error) e;
+      throw new RuntimeException(e);
+    }
+  }
+
+  static Model runCase() {
+    long tRun0 = System.nanoTime();
+    p("META,template," + TEMPLATE);
+    p("META,template_rev," + TEMPLATE_REV);
+    for (String kv : CFG.split(";")) {
+      String s = kv.trim();
+      if (s.length() == 0) continue;
+      int i = s.indexOf('=');
+      if (i <= 0) throw fail("cfg", "entry '" + s + "' is not key=value");
+      cfg.put(s.substring(0, i).trim(), s.substring(i + 1).trim());
+    }
+    for (String k : cfg.keySet()) {
+      boolean known = false;
+      for (String a : KEYS) if (a.equals(k)) known = true;
+      if (!known) throw fail("cfg", "unknown key '" + k + "' (known: " + String.join(", ", KEYS) + ")");
+    }
+
+    // Method whitelist: every method is named in full, nothing is matched by prefix.
+    method = g("method", "imp_direct");
+    impDirect = method.equals("imp_direct");
+    impAmg = method.equals("imp_amg");
+    impMf = method.equals("imp_mf");
+    impCg = method.equals("imp_cg");
+    expcg = method.equals("exp_cg");
+    dg = method.equals("exp_dg");
+    implicit = impDirect || impAmg || impMf || impCg;
+    if (!(implicit || expcg || dg))
+      throw fail("method", "unknown method '" + method + "' (allowed: imp_direct, imp_amg, imp_mf, imp_cg, exp_cg, exp_dg)");
+    usedBy("dt", implicit);
+    usedBy("rhoinf", implicit);
+    usedBy("direct", impDirect);
+    usedBy("krylov", impAmg || impMf || impCg);
+    usedBy("mg", impAmg);
+    usedBy("mass", expcg);
+    usedBy("dtexp", expcg);
+    if (expcg && has("order") && !cfg.get("order").equals("1")) throw fail("cfg", "exp_cg always uses linear elements; order=" + cfg.get("order") + " cannot be honoured");
+
+    ptag = dg ? "elte" : "solid";
+    String phys = dg ? "ElasticWavesTimeExplicit" : (expcg ? "SolidMechanicsExplicit" : "SolidMechanics");
+    String step = expcg ? "ExplicitDynamics" : "Transient";
+    double h = gdPos("h", 0.5e-3);
+    order = expcg ? "1" : g("order", dg ? "4" : "2s");
+    dt = gdPos("dt", 0.125e-6);
+    double tend = gdPos("tend", 100e-6);
+    double dtout = gdPos("dtout", 0.0625e-6);
+    dtexp = gdPos("dtexp", 0);
+    String outdir = g("outdir", "");
+    direct = oneOf("direct", "mumps", new String[]{"mumps", "pardiso", "cudss"});
+    krylov = oneOf("krylov", "cg", new String[]{"cg", "gmres", "fgmres", "bicgstab"});
+    mg = oneOf("mg", "amg", new String[]{"amg", "saamg", "gmg"});
+    mass = oneOf("mass", "lumped", new String[]{"lumped", "consistent"});
+    store = oneOf("store", "selection", new String[]{"selection", "all"});
+    String runmode = oneOf("runmode", "study", new String[]{"study", "sol"});
+    String[] zeroOne = {"0", "1"};
+    boolean notch = oneOf("notch", "1", zeroOne).equals("1");
+    boolean save = oneOf("save", "0", zeroOne).equals("1");
+    boolean diag = oneOf("diag", "0", zeroOne).equals("1");
+    boolean dump = oneOf("dump", "1", zeroOne).equals("1");
+    rhoinf = g("rhoinf", "0.75");
+    double rhoinfNum;
+    try { rhoinfNum = Double.parseDouble(rhoinf); }
+    catch (NumberFormatException e) { throw fail("cfg", "key 'rhoinf' is not a number: '" + rhoinf + "'"); }
+    if (!(rhoinfNum >= 0 && rhoinfNum <= 1)) throw fail("cfg", "key 'rhoinf' must lie in [0, 1], got '" + rhoinf + "'");
+
+    // Plate, notch and receivers [m]. Columns are split at every feature so each
+    // block is a rectangle and the mapped mesher gives a structured quad mesh.
+    double L = 0.25, d = 1e-3, asrc = 5e-3, xR1 = 0.05, xn = 0.10, wn = 1e-3, hn = 0.5e-3, xR2 = 0.15;
+
+    p("META,method," + method);
+    p("META,physics," + phys);
+    p("META,notch," + (notch ? "1" : "0"));
+    p("META,h," + num(h));
+    p("META,order," + order);
+    if (implicit) p("META,dt," + num(dt));
+    p("META,tend," + num(tend));
+    p("META,dtout," + num(dtout));
+
+    Model m = ModelUtil.create("Model");
+    try { p("META,comsol_version," + one(ModelUtil.getComsolVersion())); } catch (Throwable e) { miss("comsol_version"); }
+    m.param().set("L", num(L) + "[m]", "Plate length");
+    m.param().set("d", num(d) + "[m]", "Plate thickness");
+    m.param().set("f0", "200[kHz]", "Center frequency of the tone burst");
+    m.param().set("Nc", "5", "Number of cycles in the burst");
+    m.param().set("P0", "1[MPa]", "Load amplitude");
+    m.param().set("h_el", num(h) + "[m]", "Target element size");
+
+    m.component().create("comp1", true);
+    m.component("comp1").geom().create("geom1", 2);
+    double[] xs = {0, asrc, xR1, xn - wn / 2, xn + wn / 2, xR2, L};
+    double[] ys = {0, d - hn, d};
+    int k = 0;
+    for (int i = 0; i < xs.length - 1; i++) {
+      for (int j = 0; j < ys.length - 1; j++) {
+        if (notch && i == 3 && j == 1) continue; // the notch: 1 mm wide, 0.5 mm deep, open to the top surface
+        k++;
+        String r = "r" + k;
+        m.component("comp1").geom("geom1").create(r, "Rectangle");
+        m.component("comp1").geom("geom1").feature(r).set("pos", new String[]{num(xs[i]), num(ys[j])});
+        m.component("comp1").geom("geom1").feature(r).set("size", new String[]{num(xs[i + 1] - xs[i]), num(ys[j + 1] - ys[j])});
+      }
+    }
+    m.component("comp1").geom("geom1").run();
+
+    double eps = 1e-7;
+    box(m, "src", 1, -eps, asrc + eps, d - eps, d + eps);   // loaded strip on the top surface
+    box(m, "rcv1", 0, xR1 - eps, xR1 + eps, d - eps, d + eps);
+    box(m, "rcv2", 0, xR2 - eps, xR2 + eps, d - eps, d + eps);
+    // the load and each receiver must sit on exactly one entity, or the signals mean something else
+    for (String s : new String[]{"src", "rcv1", "rcv2"}) {
+      int n;
+      try { n = m.component("comp1").selection(s).entities().length; }
+      catch (Throwable e) { throw fail("sel_" + s, msg(e)); }
+      p("META,sel_" + s + "," + n);
+      if (n != 1) throw fail("sel_" + s, "expected exactly 1 entity, found " + n);
+    }
+
+    m.component("comp1").material().create("mat1", "Common");
+    m.component("comp1").material("mat1").label("Steel");
+    m.component("comp1").material("mat1").propertyGroup("def").set("youngsmodulus", "200e9[Pa]");
+    m.component("comp1").material("mat1").propertyGroup("def").set("poissonsratio", "0.3");
+    m.component("comp1").material("mat1").propertyGroup("def").set("density", "7850[kg/m^3]");
+
+    m.component("comp1").physics().create(ptag, phys, "geom1");
+    try {
+      if (dg) {
+        m.component("comp1").physics(ptag).prop("ShapeProperty").set("order_velocity", order);
+        m.component("comp1").physics(ptag).prop("ShapeProperty").set("order_strain", order);
+      } else if (!expcg) {
+        m.component("comp1").physics(ptag).prop("ShapeProperty").set("order_displacement", order);
+      }
+    } catch (Throwable e) { throw fail("order", "element order '" + order + "' was rejected: " + msg(e)); }
+    m.component("comp1").physics(ptag).create("bndl1", "BoundaryLoad", 1);
+    m.component("comp1").physics(ptag).feature("bndl1").selection().named("src");
+    String pulse = "-P0*sin(2*pi*f0*t)*0.5*(1-cos(2*pi*f0*t/Nc))*(t<Nc/f0)"; // 5-cycle Hann burst
+    // In 6.4 the traction vector for forceType=ForceArea is forceReferenceArea ('force' is the total-force input).
+    m.component("comp1").physics(ptag).feature("bndl1").set("forceType", "ForceArea");
+    m.component("comp1").physics(ptag).feature("bndl1").set("forceReferenceArea", new String[]{"0", pulse, "0"});
+    p("META,build_s," + num(secSince(tRun0)));
+
+    long tMesh0 = System.nanoTime();
+    m.component("comp1").mesh().create("mesh1");
+    m.component("comp1").mesh("mesh1").feature("size").set("custom", "on");
+    m.component("comp1").mesh("mesh1").feature("size").set("hmax", num(h));
+    m.component("comp1").mesh("mesh1").feature("size").set("hmin", num(h / 10));
+    m.component("comp1").mesh("mesh1").create("map1", "Map");
+    m.component("comp1").mesh("mesh1").run();
+    p("META,mesh_s," + num(secSince(tMesh0)));
+    long tMeshRead0 = System.nanoTime();
+    try { p("META,num_elem," + m.component("comp1").mesh("mesh1").getNumElem()); }
+    catch (Throwable e) { p("WARN,num_elem," + msg(e)); }
+    meshEdges(m, "quad", 4, 2);
+    p("META,meshread_s," + num(secSince(tMeshRead0)));
+
+    // Receivers: vertical and horizontal velocity on the top surface. Probe tables stay
+    // empty in batch mode, so the fields are stored only at the two receiver points and
+    // read back with Point Evaluation after the solve.
+    String vy = dg ? "vy" : "vt";   // in results, d(v)/dt of the solid displacement is 'vt', not 'v_t'
+    String vx = dg ? "vx" : "ut";
+
+    long tSetup0 = System.nanoTime();
+    m.study().create("std1");
+    m.study("std1").create("st", step);
+    m.study("std1").feature("st").set("tlist", "range(0," + num(dtout) + "," + num(tend) + ")");
+    if (!store.equals("all")) {
+      try {
+        m.study("std1").feature("st").setEntry("outputmap", ptag, store);
+        if (store.equals("selection")) m.study("std1").feature("st").setEntry("outputselectionmap", ptag, "rcv1;rcv2");
+      } catch (Throwable e) { throw fail("outputmap", "storing the solution at the receivers only was rejected: " + msg(e)); }
+      p("META,store," + store);
+    }
+    if (expcg) {
+      // Explicit Dynamics mass matrix: lumped (default, diagonal) or consistent (a linear solve every step)
+      try { m.study("std1").feature("st").set("mlinsolver", mass); }
+      catch (Throwable e) { throw fail("mass", "mass matrix '" + mass + "' was rejected: " + msg(e)); }
+      p("META,mass," + mass);
+    }
+    m.study("std1").createAutoSequences("sol");
+
+    String sol = "sol1";
+    m.sol(sol).feature("t1").set("tout", "tlist");
+    m.sol(sol).feature("t1").set("probefreq", "tout");
+    if (implicit) {
+      m.sol(sol).feature("t1").set("timemethod", "genalpha");
+      m.sol(sol).feature("t1").set("tstepsgenalpha", "manual");
+      m.sol(sol).feature("t1").set("timestepgenalpha", num(dt));
+      m.sol(sol).feature("t1").set("rhoinf", rhoinf);
+      m.sol(sol).feature("t1").set("consistent", "off"); // zero initial state, load starts at zero
+      if (impDirect) {
+        m.sol(sol).feature("t1").feature("dDef").set("linsolver", direct);
+        m.sol(sol).feature("t1").feature("fc1").set("linsolver", "dDef");
+        p("META,linsolver," + direct);
+      } else if (impAmg) {
+        m.sol(sol).feature("t1").create("i1", "Iterative");
+        m.sol(sol).feature("t1").feature("i1").set("linsolver", krylov);
+        m.sol(sol).feature("t1").feature("i1").create("mg1", "Multigrid");
+        m.sol(sol).feature("t1").feature("i1").feature("mg1").set("prefun", mg);
+        p("META,linsolver," + krylov + "+" + mg);
+        m.sol(sol).feature("t1").feature("fc1").set("linsolver", "i1");
+      } else if (impMf || impCg) {
+        // The same Krylov solver without preconditioner for both; only the storage of the operator differs:
+        // imp_mf applies the Jacobian matrix-free, imp_cg assembles it in the sparse format.
+        // Matrix-free only stays matrix-free for an iterative solver without preconditioner.
+        String mformat = impMf ? "matrixfree" : "sparse";
+        m.sol(sol).feature("t1").create("i1", "Iterative");
+        m.sol(sol).feature("t1").feature("i1").set("linsolver", krylov);
+        m.sol(sol).feature("t1").feature("aDef").set("matrixformat", mformat);
+        removePrecond(m, sol);
+        p("META,linsolver," + krylov + "+none," + mformat);
+        m.sol(sol).feature("t1").feature("fc1").set("linsolver", "i1");
+      } else {
+        throw fail("method", "no solver branch for method " + method);
+      }
+    } else if (expcg && has("dtexp")) {
+      // Manual explicit step, so lumped and consistent mass can be run at one common step.
+      try {
+        m.sol(sol).feature("t1").set("tstepping", "manual");
+        m.sol(sol).feature("t1").set("rktimestep", num(dtexp));
+      } catch (Throwable e) { throw fail("dtexp", "the manual explicit time step was rejected: " + msg(e)); }
+      p("META,dtexp," + num(dtexp));
+    }
+    p("META,setup_s," + num(secSince(tSetup0)));
+
+    // What is in effect now, after createAutoSequences and after every setting above.
+    long tRb0 = System.nanoTime();
+    namedReadbacks(m);
+    expect("order", dg ? "order_velocity" : "order_displacement", order);
+    if (dg) expect("order", "order_strain", order);
+    if (store.equals("selection")) expect("outputmap", "st_outputmap", "selection");
+    if (implicit) {
+      expect("time_integrator", "t1_timemethod", "genalpha");
+      expect("time_integrator", "t1_tstepsgenalpha", "manual");
+      expectNum("time_integrator", "t1_timestepgenalpha", dt);
+      expectNum("time_integrator", "t1_rhoinf", rhoinfNum);
+      expect("time_integrator", "t1_consistent", "off");
+      expect("linsolver", "fc1_linsolver", impDirect ? "dDef" : "i1");
+      if (impDirect) expect("linsolver", "dDef_linsolver", direct); else expect("linsolver", "i1_linsolver", krylov);
+      if (impAmg) expect("linsolver", "mg1_prefun", mg);
+      if (impMf) expect("matrixformat", "aDef_matrixformat", "matrixfree");
+      if (impCg) expect("matrixformat", "aDef_matrixformat", "sparse");
+      String act = rb.get("i1_children_active");
+      if ((impMf || impCg) && act != null && !act.equals("(none)"))
+        p("WARN,precond_active,i1 still lists active child nodes after the preconditioner was removed: " + act);
+    }
+    if (expcg) {
+      expect("mass", "st_mlinsolver", mass);
+      String tm = rb.get("t1_mlinsolver");
+      if (tm != null && mass.equals("lumped") != tm.trim().equals("lumped"))
+        throw fail("mass", "the study step asks for a " + mass + " mass matrix, the solver node reads back mlinsolver = '" + tm + "'");
+      if (has("dtexp")) {
+        expect("dtexp", "tstepping", "manual");
+        expectNum("dtexp", "t1_rktimestep", dtexp);
+      }
+    }
+    if (dump) dumpAll(m);
+    p("META,dump_lines," + dumpLines);
+    p("META,readback_failures," + rbMissing.size());
+    p("META,readback_s," + num(secSince(tRb0)));
+
+    // study.run() goes through the study's "results while solving" handling, which is what
+    // fills probe tables; sol.runAll() solves the same sequence but leaves the probe table empty.
+    p("META,runmode," + runmode);
+    p("META,phase,solve_start");
+    stage = "solve";
+    boolean solved = true;
+    long t0 = System.nanoTime();
+    try {
+      if (runmode.equals("sol")) m.sol(sol).runAll();
+      else m.study("std1").run();
+    } catch (Throwable e) {
+      solved = false;
+      p("META,solve_failed,1");
+      p("WARN,solve," + msg(e));
+      p(trace(e));
+    }
+    double solveSec = (System.nanoTime() - t0) / 1e9;
+    p("META,solve_s," + num(solveSec));
+    if (!solved) {
+      // no signal table for a failed solve: a truncated or meaningless table could pass for a result
+      reported = true;
+      p("META,phase,failed");
+      return m;
+    }
+    stage = "eval";
+
+    // The same read-backs once more: the solve must not have replaced the solver sequence.
+    LinkedHashMap<String, String> before = rb;
+    rb = new LinkedHashMap<String, String>();
+    rbQuiet = true;
+    try { namedReadbacks(m); } catch (Throwable e) { }
+    rbQuiet = false;
+    StringBuilder changed = new StringBuilder();
+    for (Map.Entry<String, String> en : before.entrySet()) {
+      String now = rb.get(en.getKey());
+      if (now == null || !now.equals(en.getValue())) {
+        if (changed.length() > 0) changed.append("; ");
+        changed.append(en.getKey()).append(": ").append(en.getValue()).append(" -> ").append(now == null ? "(not readable)" : now);
+      }
+    }
+    p("META,config_stable," + (changed.length() == 0 ? "1" : "0"));
+    if (changed.length() > 0) p("META,config_changed," + clip(one(changed.toString()), CLIP));
+
+    if (diag) {
+      try { p("DIAG,sols," + String.join(",", m.sol().tags())); } catch (Throwable e) { p("DIAG,sols," + e); }
+      try { p("DIAG,dsets," + String.join(",", m.result().dataset().tags())); } catch (Throwable e) { p("DIAG,dsets," + e); }
+      String[] cands = dg ? new String[]{"vy", "vx", "elte.vy"} : new String[]{"v", "vt", "ut", "solid.u_tY"};
+      int q = 0;
+      for (String ex : cands) {
+        q++;
+        try {
+          double[][] r = evalPoint(m, "dg" + q, "rcv1", new String[]{ex});
+          double mx = 0;
+          for (double[] row : r) for (double v : row) mx = Math.max(mx, Math.abs(v));
+          p("DIAG,expr_ok," + ex + ",max=" + mx);
+        } catch (Throwable e) {
+          String em = String.valueOf(e.getMessage()).replace('\n', ' ').replace('\r', ' ');
+          p("DIAG,expr_fail," + ex + "," + em.substring(0, Math.min(160, em.length())));
+        }
+      }
+    }
+
+    // Receiver time histories -> stdout as SIG,t,R1vy,R1vx,R2vy,R2vx
+    double[][] a, b;
+    long tEval0 = System.nanoTime();
+    try {
+      a = cols(evalPoint(m, "pev1", "rcv1", new String[]{"t", vy, vx}), 3);
+      b = cols(evalPoint(m, "pev2", "rcv2", new String[]{vy, vx}), 2);
+      int n = a[0].length;
+      if (n == 0 || a[1].length != n || a[2].length != n || b[0].length != n || b[1].length != n)
+        throw new RuntimeException("the receiver tables do not match: " + a[0].length + ", " + a[1].length + ", " + a[2].length + ", " + b[0].length + ", " + b[1].length + " rows");
+    } catch (Throwable e) {
+      // nothing of the table has been printed yet, so a failed read-out leaves no partial signal
+      reported = true;
+      p("META,eval_failed,1");
+      p("WARN,eval," + msg(e));
+      p(trace(e));
+      p("META,phase,failed");
+      return m;
+    }
+    p("META,eval_s," + num(secSince(tEval0)));
+    long tPrint0 = System.nanoTime();
+    p("META,rows," + a[0].length);
+    p("HDR,t,R1vy,R1vx,R2vy,R2vx");
+    StringBuilder sb = new StringBuilder();
+    for (int i = 0; i < a[0].length; i++) {
+      sb.setLength(0);
+      sb.append("SIG");
+      sb.append(',').append(String.format(Locale.ROOT, "%.9e", a[0][i]));
+      sb.append(',').append(String.format(Locale.ROOT, "%.9e", a[1][i]));
+      sb.append(',').append(String.format(Locale.ROOT, "%.9e", a[2][i]));
+      sb.append(',').append(String.format(Locale.ROOT, "%.9e", b[0][i]));
+      sb.append(',').append(String.format(Locale.ROOT, "%.9e", b[1][i]));
+      p(sb.toString());
+    }
+    p("META,print_s," + num(secSince(tPrint0)));
+
+    stage = "save";
+    if (outdir.length() > 0) {
+      if (save) {
+        try { m.sol(sol).clearSolutionData(); } catch (Throwable e) { p("WARN,clear," + msg(e)); }
+        try { m.save(outdir + "\\model.mph"); p("META,saved,1"); } catch (Throwable e) { p("WARN,save," + msg(e)); }
+      }
+    }
+    p("META,total_s," + num(secSince(tRun0)));
+    p("META,phase,done");
+    return m;
+  }
+
+  static void box(Model m, String tag, int dim, double x0, double x1, double y0, double y1) {
+    m.component("comp1").selection().create(tag, "Box");
+    m.component("comp1").selection(tag).set("entitydim", dim);
+    m.component("comp1").selection(tag).set("xmin", x0);
+    m.component("comp1").selection(tag).set("xmax", x1);
+    m.component("comp1").selection(tag).set("ymin", y0);
+    m.component("comp1").selection(tag).set("ymax", y1);
+    m.component("comp1").selection(tag).set("condition", "inside");
+  }
+
+  static double[][] evalPoint(Model m, String tag, String sel, String[] exprs) {
+    m.result().numerical().create(tag, "EvalPoint");
+    m.result().numerical(tag).selection().named(sel);
+    m.result().numerical(tag).set("expr", exprs);
+    double[][] r = m.result().numerical(tag).getReal();
+    p("META,shape_" + tag + "," + r.length + "x" + (r.length > 0 ? r[0].length : 0));
+    return r;
+  }
+
+  /** Return the data as [expression][time]; Point Evaluation may hand it back either way round. */
+  static double[][] cols(double[][] r, int nExpr) {
+    if (r.length == nExpr) return r;
+    double[][] t = new double[nExpr][r.length];
+    for (int i = 0; i < r.length; i++) for (int j = 0; j < nExpr; j++) t[j][i] = r[i][j];
+    return t;
+  }
+
+  /**
+   * imp_mf and imp_cg run the Krylov solver without preconditioner. A new Iterative node carries a
+   * default incomplete-LU child "ilDef": it has to go, or be switched off, or the run stops here.
+   */
+  static void removePrecond(Model m, String sol) {
+    try {
+      m.sol(sol).feature("t1").feature("i1").feature().remove("ilDef");
+      p("META,precond,removed");
+    } catch (Throwable e) {
+      try {
+        m.sol(sol).feature("t1").feature("i1").feature("ilDef").active(false);
+        p("META,precond,deactivated");
+      } catch (Throwable e2) {
+        throw fail("precond", "the default preconditioner ilDef could be neither removed (" + msg(e) + ") nor deactivated (" + msg(e2) + ")");
+      }
+    }
+  }
+
+  // ------------------------------------------------------------------ mesh facts
+
+  /**
+   * Shortest and longest element edge, from the mesh vertices and the element connectivity.
+   * COMSOL numbers the corners of a quad or hex lexicographically, so two corners are joined by an
+   * edge exactly when their local indices differ in one bit. As a test of that convention the
+   * corner pairs that differ in every bit (the diagonals through the element centre) must be longer
+   * than every edge of the same element, which holds for the rectangular elements built here.
+   */
+  static void meshEdges(Model m, String type, int npe, int sdim) {
+    try {
+      int ne = m.component("comp1").mesh("mesh1").getNumElem(type);
+      if (ne <= 0) throw new RuntimeException("no " + type + " elements");
+      if (ne > MESH_READ_MAX) { p("META,mesh_edges_skipped," + ne); return; }
+      double[][] v = m.component("comp1").mesh("mesh1").getVertex();   // [coordinate][vertex] by the manual
+      int[][] el = m.component("comp1").mesh("mesh1").getElem(type);   // [corner][element] by the manual
+      boolean vT = v.length != sdim;      // handed back the other way round
+      boolean eT = el.length != npe;
+      if (vT && v[0].length != sdim) throw new RuntimeException("vertex array " + v.length + "x" + v[0].length);
+      if (eT && el[0].length != npe) throw new RuntimeException("element array " + el.length + "x" + el[0].length);
+      int nv = vT ? v.length : v[0].length;
+      int nE = eT ? el.length : el[0].length;
+      int lo = Integer.MAX_VALUE, hi = Integer.MIN_VALUE;
+      for (int[] row : el) for (int x : row) { if (x < lo) lo = x; if (x > hi) hi = x; }
+      int base = (lo >= 1 && hi == nv) ? 1 : 0;   // vertex numbers counted from 1 instead of 0
+      if (lo - base < 0 || hi - base >= nv) throw new RuntimeException("vertex numbers " + lo + ".." + hi + " for " + nv + " vertices");
+      double hmin = Double.POSITIVE_INFINITY, hmax = 0;
+      int odd = 0;
+      int[] c = new int[npe];
+      for (int e = 0; e < nE; e++) {
+        for (int i = 0; i < npe; i++) c[i] = (eT ? el[e][i] : el[i][e]) - base;
+        double emin = Double.POSITIVE_INFINITY, emax = 0, dmin = Double.POSITIVE_INFINITY;
+        for (int i = 0; i < npe; i++) {
+          for (int j = i + 1; j < npe; j++) {
+            int x = i ^ j;
+            boolean edge = (x & (x - 1)) == 0;   // one bit differs: an element edge
+            boolean diagonal = x == npe - 1;     // every bit differs: a diagonal through the centre
+            if (!edge && !diagonal) continue;
+            double s2 = 0;
+            for (int q = 0; q < sdim; q++) {
+              double dd = vT ? v[c[i]][q] - v[c[j]][q] : v[q][c[i]] - v[q][c[j]];
+              s2 += dd * dd;
+            }
+            double len = Math.sqrt(s2);
+            if (edge) { if (len < emin) emin = len; if (len > emax) emax = len; }
+            else if (len < dmin) dmin = len;
+          }
+        }
+        if (dmin <= emax) odd++;
+        if (emin < hmin) hmin = emin;
+        if (emax > hmax) hmax = emax;
+      }
+      p("META,h_min_edge," + num(hmin));
+      p("META,h_max_edge," + num(hmax));
+      p("META,mesh_edge_check," + (odd == 0 ? "ok" : "suspect:" + odd + "_of_" + nE + "_elements_fail_the_corner_order_test"));
+      if (nE != ne) p("META,mesh_edge_elems," + nE + "_of_" + ne);
+    } catch (Throwable e) {
+      p("META,readback_failed,mesh_edges");
+    }
+  }
+
+  // ------------------------------------------------------------------ read-backs
+
+  static void put(String name, String value) {
+    rb.put(name, value);
+    if (!rbQuiet) p("META," + name + "," + clip(one(value), CLIP));
+  }
+
+  static void miss(String name) {
+    if (rbQuiet) return;
+    rbMissing.add(name);
+    p("META,readback_failed," + name);
+  }
+
+  /** getString, else the joined getStringArray, else the joined getStringMatrix, else "?". */
+  static String valPF(PropFeature f, String q) {
+    try { String s = f.getString(q); if (s != null) return s; } catch (Throwable e) { }
+    try { String[] a = f.getStringArray(q); if (a != null) return "[" + String.join(", ", a) + "]"; } catch (Throwable e) { }
+    try {
+      String[][] a = f.getStringMatrix(q);
+      if (a != null) {
+        StringBuilder sb = new StringBuilder("[");
+        for (String[] r : a) sb.append('[').append(String.join(", ", r)).append(']');
+        return sb.append(']').toString();
+      }
+    } catch (Throwable e) { }
+    return "?";
+  }
+
+  static String valPE(ParameterEntity f, String q) {
+    try { String s = f.getString(q); if (s != null) return s; } catch (Throwable e) { }
+    try { String[] a = f.getStringArray(q); if (a != null) return "[" + String.join(", ", a) + "]"; } catch (Throwable e) { }
+    try {
+      String[][] a = f.getStringMatrix(q);
+      if (a != null) {
+        StringBuilder sb = new StringBuilder("[");
+        for (String[] r : a) sb.append('[').append(String.join(", ", r)).append(']');
+        return sb.append(']').toString();
+      }
+    } catch (Throwable e) { }
+    return "?";
+  }
+
+  static SolverFeature solNode(Model m, String path) {
+    String[] t = path.split("/");
+    SolverFeature f = m.sol("sol1").feature(t[0]);
+    for (int i = 1; i < t.length; i++) f = f.feature(t[i]);
+    return f;
+  }
+
+  static void rbSol(Model m, String name, String path, String prop) {
+    try {
+      String v = valPF(solNode(m, path), prop);
+      if (v.equals("?")) miss(name); else put(name, v);
+    } catch (Throwable e) { miss(name); }
+  }
+
+  static void rbStudy(Model m, String name, String prop) {
+    try {
+      String v = valPF(m.study("std1").feature("st"), prop);
+      if (v.equals("?")) miss(name); else put(name, v);
+    } catch (Throwable e) { miss(name); }
+  }
+
+  static void rbPhysProp(Model m, String name, String group, String prop) {
+    try {
+      String v = valPE(m.component("comp1").physics(ptag).prop(group), prop);
+      if (v.equals("?")) miss(name); else put(name, v);
+    } catch (Throwable e) { miss(name); }
+  }
+
+  /** Tags of the child nodes of a solver node, and which of them are active. */
+  static void rbChildren(Model m, String name, String path) {
+    try {
+      SolverFeature f = solNode(m, path);
+      StringBuilder all = new StringBuilder(), act = new StringBuilder();
+      for (String t : f.feature().tags()) {
+        if (all.length() > 0) all.append(';');
+        all.append(t);
+        boolean on = true;
+        try { on = f.feature(t).isActive(); } catch (Throwable e) { }
+        if (on) { if (act.length() > 0) act.append(';'); act.append(t); }
+      }
+      put(name, all.length() == 0 ? "(none)" : all.toString());
+      put(name + "_active", act.length() == 0 ? "(none)" : act.toString());
+    } catch (Throwable e) { miss(name); }
+  }
+
+  /** Value of key in COMSOL's flattened "key, value, key, value, ..." text of a map property; null if absent. */
+  static String entryOf(String flat, String key) {
+    String[] t = flat.split(",", -1);
+    for (int i = 0; i + 1 < t.length; i += 2) if (t[i].trim().equals(key)) return t[i + 1].trim();
+    return null;
+  }
+
+  /** Stop if a read-back contradicts the setting. A read-back that failed has no entry and stops nothing. */
+  static void expect(String what, String name, String want) {
+    String got = rb.get(name);
+    if (got != null && !got.trim().equals(want)) throw fail(what, name + " reads back '" + got + "' where '" + want + "' was set");
+  }
+
+  static void expectNum(String what, String name, double want) {
+    String got = rb.get(name);
+    if (got == null) return;
+    double v;
+    try { v = Double.parseDouble(got.trim()); }
+    catch (NumberFormatException e) { return; }   // an expression or a value with a unit: recorded, not compared
+    if (Math.abs(v - want) > 1e-9 * Math.abs(want)) throw fail(what, name + " reads back " + got + " where " + num(want) + " was set");
+  }
+
+  /** The settings that decide what the run is, read from the nodes that hold them. Reads only. */
+  static void namedReadbacks(Model m) {
+    if (implicit) {
+      rbSol(m, "t1_timemethod", "t1", "timemethod");
+      rbSol(m, "t1_tstepsgenalpha", "t1", "tstepsgenalpha");
+      rbSol(m, "t1_timestepgenalpha", "t1", "timestepgenalpha");
+      rbSol(m, "t1_rhoinf", "t1", "rhoinf");
+      rbSol(m, "t1_consistent", "t1", "consistent");
+    } else {
+      rbSol(m, "timemethodexp", "t1", "timemethodexp");
+      rbSol(m, "tstepping", "t1", "tstepping");
+      rbSol(m, "t1_mlinsolver", "t1", "mlinsolver");
+      if (has("dtexp")) rbSol(m, "t1_rktimestep", "t1", "rktimestep");
+    }
+    rbSol(m, "aDef_matrixformat", "t1/aDef", "matrixformat");
+    rbSol(m, "fc1_linsolver", "t1/fc1", "linsolver");
+    rbSol(m, "dDef_linsolver", "t1/dDef", "linsolver");
+    if (impAmg || impMf || impCg) {
+      rbSol(m, "i1_linsolver", "t1/i1", "linsolver");
+      rbChildren(m, "i1_children", "t1/i1");
+    }
+    if (impAmg) rbSol(m, "mg1_prefun", "t1/i1/mg1", "prefun");
+    rbStudy(m, "st_geometricNonlinearity", "geometricNonlinearity");
+    if (expcg) rbStudy(m, "st_mlinsolver", "mlinsolver");
+    try {
+      String flat = valPF(m.study("std1").feature("st"), "outputmap");
+      String v = flat.equals("?") ? null : entryOf(flat, ptag);
+      if (v == null) miss("st_outputmap"); else put("st_outputmap", v);
+    } catch (Throwable e) { miss("st_outputmap"); }
+    rbStudy(m, "st_outputselectionmap", "outputselectionmap");
+    try {
+      StringBuilder sb = new StringBuilder();
+      for (String f : m.sol("sol1").feature("v1").feature().tags()) {
+        if (sb.length() > 0) sb.append(';');
+        sb.append(f).append('=').append(valPF(m.sol("sol1").feature("v1").feature(f), "usestoresel"));
+      }
+      put("v1_usestoresel", sb.length() == 0 ? "(none)" : sb.toString());
+    } catch (Throwable e) { miss("v1_usestoresel"); }
+    if (dg) {
+      rbPhysProp(m, "order_velocity", "ShapeProperty", "order_velocity");
+      rbPhysProp(m, "order_strain", "ShapeProperty", "order_strain");
+      rbPhysProp(m, "elte_IncludeOutOfPlane", "Type2D", "IncludeOutOfPlane");
+    } else {
+      rbPhysProp(m, "order_displacement", "ShapeProperty", "order_displacement");
+      rbPhysProp(m, "solid_Type2D", "Type2D", "Type2D");
+    }
+    try { put("bndl1_nsel", String.valueOf(m.component("comp1").physics(ptag).feature("bndl1").selection().entities().length)); }
+    catch (Throwable e) { miss("bndl1_nsel"); }
+  }
+
+  // ------------------------------------------------------------------ configuration dump
+
+  static void cfgLine(String path, String prop, String value) {
+    dumpLines++;
+    p("CFG," + path + "," + prop + "," + clip(one(value), CLIP));
+  }
+
+  static void dumpPF(String path, PropFeature f) {
+    try { cfgLine(path, "@type", f.getType()); } catch (Throwable e) { }
+    try { cfgLine(path, "@active", f.isActive() ? "1" : "0"); } catch (Throwable e) { }
+    String[] props;
+    try { props = f.properties(); } catch (Throwable e) { miss("dump:" + path); return; }
+    for (String q : props) cfgLine(path, q, valPF(f, q));
+  }
+
+  static void dumpSol(String path, SolverFeature f, int depth) {
+    dumpPF(path, f);
+    if (depth >= DUMP_DEPTH) return;
+    String[] kids;
+    try { kids = f.feature().tags(); } catch (Throwable e) { return; }
+    for (String t : kids) {
+      try { dumpSol(path + "/" + t, f.feature(t), depth + 1); } catch (Throwable e) { miss("dump:" + path + "/" + t); }
+    }
+  }
+
+  static void dumpPhys(String path, PhysicsFeature f, int depth) {
+    try { cfgLine(path, "@type", f.getType()); } catch (Throwable e) { }
+    try { cfgLine(path, "@active", f.isActive() ? "1" : "0"); } catch (Throwable e) { }
+    try { cfgLine(path, "@nsel", String.valueOf(f.selection().entities().length)); } catch (Throwable e) { }
+    try { for (String q : f.properties()) cfgLine(path, q, valPE(f, q)); } catch (Throwable e) { miss("dump:" + path); }
+    if (depth >= DUMP_DEPTH) return;
+    String[] kids;
+    try { kids = f.feature().tags(); } catch (Throwable e) { return; }
+    for (String t : kids) {
+      try { dumpPhys(path + "/" + t, f.feature(t), depth + 1); } catch (Throwable e) { miss("dump:" + path + "/" + t); }
+    }
+  }
+
+  /**
+   * Every property of the study step, of every node of the solver sequence, of the physics interface's
+   * property groups and of every physics feature, as CFG,<node path>,<property>,<value>. This is where
+   * defaults that the template never sets are recorded: material inputs, the 2D approximation, geometric
+   * nonlinearity, reduced integration, damping, the dG flux and filter parameters, tolerances.
+   * Entries starting with @ are facts about the node itself (type, active, number of selected entities).
+   */
+  static void dumpAll(Model m) {
+    try { dumpPF("study/std1/st", m.study("std1").feature("st")); } catch (Throwable e) { miss("dump:study/std1/st"); }
+    try {
+      cfgLine("study/std1", "@genplots", String.valueOf(m.study("std1").isGenPlots()));
+      cfgLine("study/std1", "@genconv", String.valueOf(m.study("std1").isGenConv()));
+      cfgLine("study/std1", "@storesolution", String.valueOf(m.study("std1").isStoreSolution()));
+    } catch (Throwable e) { miss("dump:study/std1"); }
+    try {
+      for (String t : m.sol("sol1").feature().tags()) dumpSol("sol1/" + t, m.sol("sol1").feature(t), 0);
+    } catch (Throwable e) { miss("dump:sol1"); }
+
+    String[] groups = null;
+    try { groups = m.component("comp1").physics(ptag).prop().tags(); } catch (Throwable e) { }
+    boolean listed = groups != null && groups.length > 0;
+    if (!listed) { miss("dump:physics/" + ptag + "/prop"); groups = PROP_GROUPS; }
+    for (String gname : groups) {
+      String path = "physics/" + ptag + "/prop/" + gname;
+      try {
+        PhysicsProp pp = m.component("comp1").physics(ptag).prop(gname);
+        for (String q : pp.properties()) cfgLine(path, q, valPE(pp, q));
+      } catch (Throwable e) { if (listed) miss("dump:" + path); }   // a guessed group may simply not exist
+    }
+    try {
+      for (String t : m.component("comp1").physics(ptag).feature().tags())
+        dumpPhys("physics/" + ptag + "/feature/" + t, m.component("comp1").physics(ptag).feature(t), 0);
+    } catch (Throwable e) { miss("dump:physics/" + ptag + "/feature"); }
+
+    try {
+      MaterialModel mm = m.component("comp1").material("mat1").propertyGroup("def");
+      for (String q : new String[]{"youngsmodulus", "poissonsratio", "density"}) cfgLine("material/mat1/def", q, valPE(mm, q));
+    } catch (Throwable e) { miss("dump:material/mat1/def"); }
+    try {
+      for (String t : m.component("comp1").mesh("mesh1").feature().tags())
+        dumpPF("mesh/mesh1/" + t, m.component("comp1").mesh("mesh1").feature(t));
+    } catch (Throwable e) { miss("dump:mesh/mesh1"); }
+    try { cfgLine("component/comp1", "@sorder", m.component("comp1").sorder()); } catch (Throwable e) { miss("dump:component/comp1"); }
+  }
+}

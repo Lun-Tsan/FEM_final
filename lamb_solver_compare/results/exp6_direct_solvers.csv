@@ -1,0 +1,7 @@
+dim,plate,h_mm,dt_ns,solver,dof,solve_s,peak_ws_mb,gpu_added_mb,speedup_vs_mumps
+2,notched,0.125,31.25,"Implicit, direct (MUMPS)",103858.0,96.27,1180.8,,1.0
+2,notched,0.125,31.25,"Implicit, direct (PARDISO)",103858.0,108.98,1306.1,,0.88
+2,notched,0.125,31.25,"Implicit, direct (cuDSS, GPU)",103858.0,74.52,1482.7,421.0,1.29
+2,notched,0.25,62.5,"Implicit, direct (MUMPS)",27978.0,19.85,1002.7,,1.0
+2,notched,0.25,62.5,"Implicit, direct (PARDISO)",27978.0,17.84,1035.2,,1.11
+2,notched,0.25,62.5,"Implicit, direct (cuDSS, GPU)",27978.0,14.34,1289.9,263.0,1.38

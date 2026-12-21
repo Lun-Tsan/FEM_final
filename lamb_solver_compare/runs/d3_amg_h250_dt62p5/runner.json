@@ -1,0 +1,5 @@
+{
+    "case":  "d3_amg_h250_dt62p5",
+    "killed":  "deferred: estimated 2.5 h at about 2.2M DOF, at the 150 min cap; rerun alone with -MaxMinutes 240",
+    "note":  "placeholder written 2026-12-20 02:45 so the running overnight queue skips this case; delete this folder before the rerun"
+}

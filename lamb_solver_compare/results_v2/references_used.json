@@ -1,0 +1,26 @@
+{
+  "defaults": [
+    "p_dg4_h250",
+    "dg4_h250",
+    "d3_dg4_h1000"
+  ],
+  "from_command_line": [],
+  "notes": [],
+  "used": [
+    {
+      "reference": "p_dg4_h250",
+      "set": "2d_pristine",
+      "last_change": 4.12730163403784e-07
+    },
+    {
+      "reference": "dg4_h250",
+      "set": "2d_notched",
+      "last_change": 0.022523425770870242
+    },
+    {
+      "reference": "d3_dg4_h1000",
+      "set": "3d_pristine",
+      "last_change": 0.0006941109082435916
+    }
+  ]
+}

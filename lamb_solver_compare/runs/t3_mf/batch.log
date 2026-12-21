@@ -1,0 +1,211 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 00:43:42 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\t3_mf\Lamb_t3_mf.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 458/468 509/519
+           Current Progress:   0 % - Block 1
+Memory: 479/479 529/529
+           Current Progress:   2 % - Block 2
+Memory: 462/479 514/529
+           Current Progress:   4 % - Block 3
+Memory: 461/479 513/529
+           Current Progress:   6 % - Block 4
+Memory: 462/479 514/529
+           Current Progress:   8 % - Block 5
+Memory: 464/479 515/529
+-          Current Progress:  10 % - Block 6
+-          Current Progress:  12 % - Block 7
+Memory: 465/479 516/529
+-          Current Progress:  13 % - Block 8
+-          Current Progress:  15 % - Block 9
+-          Current Progress:  17 % - Block 10
+-          Current Progress:  19 % - Block 11
+--         Current Progress:  21 % - Block 12
+Memory: 465/479 515/529
+--         Current Progress:  23 % - Block 13
+Memory: 456/479 503/529
+--         Current Progress:  25 % - Block 14
+Memory: 457/479 505/529
+--         Current Progress:  27 % - Block 15
+--         Current Progress:  29 % - Block 16
+Memory: 458/479 506/529
+---        Current Progress:  31 % - Block 17
+Memory: 459/479 507/529
+---        Current Progress:  33 % - Block 18
+---        Current Progress:  35 % - Block 19
+---        Current Progress:  37 % - Block 20
+---        Current Progress:  38 % - Block 21
+Memory: 460/479 508/529
+----       Current Progress:  40 % - Block 22
+Memory: 460/479 509/529
+----       Current Progress:  42 % - Block 23
+Memory: 461/479 509/529
+----       Current Progress:  44 % - Block 24
+----       Current Progress:  46 % - Block 25
+----       Current Progress:  48 % - Block 26
+-----      Current Progress:  50 % - Block 27
+-----      Current Progress:  52 % - Block 28
+-----      Current Progress:  54 % - Block 29
+-----      Current Progress:  56 % - Block 30
+Memory: 462/479 509/529
+-----      Current Progress:  58 % - Block 31
+------     Current Progress:  60 % - Block 32
+------     Current Progress:  62 % - Block 33
+------     Current Progress:  63 % - Block 34
+Memory: 462/479 510/529
+------     Current Progress:  65 % - Block 35
+------     Current Progress:  67 % - Block 36
+------     Current Progress:  69 % - Block 37
+-------    Current Progress:  71 % - Block 38
+Memory: 463/479 510/529
+-------    Current Progress:  73 % - Block 39
+-------    Current Progress:  75 % - Block 40
+-------    Current Progress:  77 % - Block 41
+-------    Current Progress:  79 % - Block 42
+Memory: 463/479 511/529
+--------   Current Progress:  81 % - Form Union
+--------   Current Progress:  81 % - Performing Boolean operation
+Memory: 469/479 517/529
+---------- Current Progress: 100 % - Updating selections
+Memory: 469/479 518/529
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 478/479 524/529
+           Current Progress:   0 % - Mapped 1
+Memory: 829/851 876/896
+Number of vertex elements: 32
+Number of edge elements: 292
+-          Current Progress:  18 % - Finalizing mesh
+Memory: 832/851 884/896
+-          Current Progress:  18 % - Swept 1
+Number of vertex elements: 64
+Number of edge elements: 616
+Number of boundary elements: 1618
+Number of elements: 663
+Minimum element quality: 1
+-----      Current Progress:  59 % - Finalizing mesh
+Memory: 836/851 886/896
+-----      Current Progress:  59 % - Swept 2
+Memory: 837/851 886/896
+Number of vertex elements: 96
+Number of edge elements: 940
+Number of boundary elements: 2573
+Number of elements: 1326
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 839/851 887/896
+----       Current Progress:  47 % - Generating equations
+Memory: 907/911 955/961
+------     Current Progress:  60 % - Generating equations
+Memory: 899/911 946/961
+---        Current Progress:  39 % - Generating equations
+Memory: 905/911 957/961
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 20, 2026, 12:43:50 AM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 915/922 960/968
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 954/958 994/999
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 950/958 990/999
+Time: 1 s.
+Physical memory: 958 MB
+Virtual memory: 1007 MB
+Ended at Dec 20, 2026, 12:43:51 AM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 12:43:51 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 954/958 1004/1007
+Solution time: 0 s.
+Physical memory: 954 MB
+Virtual memory: 1005 MB
+Ended at Dec 20, 2026, 12:43:51 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 12:43:51 AM.
+Time-dependent solver (Generalized alpha)
+Number of degrees of freedom solved for: 23238 (plus 3 internal DOFs).
+Symmetry detection has been postponed.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.00076
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail LinIt   LinErr   LinRes
+   -           0           - out
+Symmetry detection has been postponed.
+           Current Progress:   4 % - Assembling residual
+Memory: 1034/1036 1067/1070
+   -    6.25e-08           - out
+   -    1.25e-07           - out
+   -   1.875e-07           - out
+   -     2.5e-07           - out
+   -   3.125e-07           - out
+   -    3.75e-07           - out
+   -   4.375e-07           - out
+   1       5e-07       5e-07 out    2    2    2     2     -      0   239  0.00097        -
+--         Current Progress:  20 % - Assembling residual
+Memory: 1052/1052 1118/1125
+--         Current Progress:  20 % - 
+--         Current Progress:  20 % - Assembling residual
+   -   5.625e-07           - out
+   -    6.25e-07           - out
+   -   6.875e-07           - out
+   -     7.5e-07           - out
+   -   8.125e-07           - out
+   -    8.75e-07           - out
+   -   9.375e-07           - out
+   2       1e-06       5e-07 out    4    2    4     2     -      0   480  0.00098        -
+---        Current Progress:  36 % - Assembling residual
+Memory: 1052/1053 1118/1125
+   -  1.0625e-06           - out
+   -   1.125e-06           - out
+   -  1.1875e-06           - out
+   -    1.25e-06           - out
+   -  1.3125e-06           - out
+   -   1.375e-06           - out
+   -  1.4375e-06           - out
+   3     1.5e-06       5e-07 out    6    2    6     2     -      0   722  0.00099        -
+-----      Current Progress:  52 % - Assembling residual
+Memory: 952/1053 1035/1125
+   -  1.5625e-06           - out
+   -   1.625e-06           - out
+   -  1.6875e-06           - out
+   -    1.75e-06           - out
+   -  1.8125e-06           - out
+   -   1.875e-06           - out
+   -  1.9375e-06           - out
+   4       2e-06       5e-07 out    8    2    8     2     -      0   992  0.00092        -
+------     Current Progress:  68 % - Assembling residual
+Memory: 953/1053 1035/1125
+   -  2.0625e-06           - out
+   -   2.125e-06           - out
+   -  2.1875e-06           - out
+   -    2.25e-06           - out
+   -  2.3125e-06           - out
+   -   2.375e-06           - out
+   -  2.4375e-06           - out
+   5     2.5e-06       5e-07 out   10    2   10     2     -      0  1287  0.00099        -
+--------   Current Progress:  84 % - Assembling residual
+Memory: 954/1053 1019/1125
+   -  2.5625e-06           - out
+   -   2.625e-06           - out
+   -  2.6875e-06           - out
+   -    2.75e-06           - out
+   -  2.8125e-06           - out
+   -   2.875e-06           - out
+   -  2.9375e-06           - out
+   6       3e-06       5e-07 out   12    2   12     2     -      0  1596  0.00099        -
+---------- Current Progress: 100 % - 
+Memory: 953/1053 1022/1125
+Solution time: 6 s.
+Physical memory: 1.05 GB
+Virtual memory: 1.13 GB
+Ended at Dec 20, 2026, 12:43:58 AM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 17 s.
+Total time: 17 s.

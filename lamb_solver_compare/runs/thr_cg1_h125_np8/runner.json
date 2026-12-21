@@ -1,0 +1,16 @@
+﻿{
+    "case":  "thr_cg1_h125_np8",
+    "cfg":  "method=exp_cg;h=125e-6;tend=100e-6",
+    "np":  "8",
+    "start":  "2026-12-20T01:50:16",
+    "wall_s":  21.36,
+    "exit":  0,
+    "peak_ws_mb":  821.7,
+    "peak_paged_mb":  845.5,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  61.6,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

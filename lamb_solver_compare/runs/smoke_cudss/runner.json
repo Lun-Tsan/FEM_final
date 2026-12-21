@@ -1,0 +1,15 @@
+﻿{
+    "case":  "smoke_cudss",
+    "cfg":  "method=imp_direct;h=1e-3;dt=0.25e-6;tend=30e-6;direct=cudss",
+    "np":  "",
+    "start":  "2026-12-19T23:27:34",
+    "wall_s":  13.49,
+    "exit":  0,
+    "peak_ws_mb":  1270,
+    "peak_paged_mb":  1604.6,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  62.4,
+    "template":  "LambPlate2D",
+    "gpu_base_mb":  1809,
+    "gpu_peak_mb":  1994
+}

@@ -1,0 +1,16 @@
+﻿{
+    "case":  "d3_cudss_h500_dt125",
+    "cfg":  "method=imp_direct;direct=cudss;h=500e-6;dt=125e-9;tend=50e-6;notch=0",
+    "np":  "",
+    "start":  "2026-12-20T06:22:43",
+    "wall_s":  194.1,
+    "exit":  0,
+    "peak_ws_mb":  4640.3,
+    "peak_paged_mb":  9264.3,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  64.3,
+    "template":  "LambPlate3D",
+    "killed":  "",
+    "gpu_base_mb":  1942,
+    "gpu_peak_mb":  7987
+}

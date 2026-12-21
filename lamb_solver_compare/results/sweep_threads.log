@@ -1,0 +1,37 @@
+﻿2026-12-20T01:30:48  start, 35 cases
+2026-12-20T01:31:34  thr_direct_h250_dt62p5_np28: exit 0, wall 42.85 s, peak working set 1157.8 MB, peak private 1633.6 MB
+2026-12-20T01:33:02  thr_amg_h250_dt62p5_np28: exit 0, wall 85.79 s, peak working set 1160.4 MB, peak private 1296.3 MB
+2026-12-20T01:35:07  thr_mf_h250_dt62p5_np28: exit 0, wall 122.68 s, peak working set 1174.4 MB, peak private 1249.1 MB
+2026-12-20T01:35:40  thr_cg1_h125_np28: exit 0, wall 30.28 s, peak working set 1043.4 MB, peak private 1115 MB
+2026-12-20T01:37:31  thr_dg4_h1000_np28: exit 0, wall 108.02 s, peak working set 869.1 MB, peak private 955.9 MB
+2026-12-20T01:38:11  thr_direct_h250_dt62p5_np20: exit 0, wall 37.28 s, peak working set 1084.8 MB, peak private 1385.7 MB
+2026-12-20T01:39:10  thr_amg_h250_dt62p5_np20: exit 0, wall 56.38 s, peak working set 1080.3 MB, peak private 1147.1 MB
+2026-12-20T01:40:49  thr_mf_h250_dt62p5_np20: exit 0, wall 96.35 s, peak working set 1065.4 MB, peak private 1140.8 MB
+2026-12-20T01:41:14  thr_cg1_h125_np20: exit 0, wall 22.38 s, peak working set 928.3 MB, peak private 1002 MB
+2026-12-20T01:42:27  thr_dg4_h1000_np20: exit 0, wall 70.84 s, peak working set 853.5 MB, peak private 960.9 MB
+2026-12-20T01:42:58  thr_direct_h250_dt62p5_np14: exit 0, wall 28.82 s, peak working set 972.7 MB, peak private 1213.4 MB
+2026-12-20T01:43:48  thr_amg_h250_dt62p5_np14: exit 0, wall 47.77 s, peak working set 1015.8 MB, peak private 1066.4 MB
+2026-12-20T01:45:26  thr_mf_h250_dt62p5_np14: exit 0, wall 95.36 s, peak working set 967.6 MB, peak private 998.8 MB
+2026-12-20T01:45:52  thr_cg1_h125_np14: exit 0, wall 22.94 s, peak working set 882.1 MB, peak private 917.8 MB
+2026-12-20T01:47:03  thr_dg4_h1000_np14: exit 0, wall 68.5 s, peak working set 795.7 MB, peak private 856.5 MB
+2026-12-20T01:47:34  thr_direct_h250_dt62p5_np8: exit 0, wall 28.08 s, peak working set 973.7 MB, peak private 1093.3 MB
+2026-12-20T01:48:24  thr_amg_h250_dt62p5_np8: exit 0, wall 47.31 s, peak working set 955.1 MB, peak private 980.4 MB
+2026-12-20T01:50:14  thr_mf_h250_dt62p5_np8: exit 0, wall 106.97 s, peak working set 958.3 MB, peak private 987.1 MB
+2026-12-20T01:50:38  thr_cg1_h125_np8: exit 0, wall 21.36 s, peak working set 821.7 MB, peak private 845.5 MB
+2026-12-20T01:51:53  thr_dg4_h1000_np8: exit 0, wall 72.64 s, peak working set 680.9 MB, peak private 714.3 MB
+2026-12-20T01:52:22  thr_direct_h250_dt62p5_np4: exit 0, wall 26.13 s, peak working set 910 MB, peak private 991.2 MB
+2026-12-20T01:53:08  thr_amg_h250_dt62p5_np4: exit 0, wall 43.55 s, peak working set 986.9 MB, peak private 1188 MB
+2026-12-20T01:54:50  thr_mf_h250_dt62p5_np4: exit 0, wall 99.26 s, peak working set 1108.4 MB, peak private 1131.9 MB
+2026-12-20T01:55:11  thr_cg1_h125_np4: exit 0, wall 18.3 s, peak working set 837.9 MB, peak private 857 MB
+2026-12-20T01:56:31  thr_dg4_h1000_np4: exit 0, wall 77.04 s, peak working set 700 MB, peak private 773.2 MB
+2026-12-20T01:57:00  thr_direct_h250_dt62p5_np2: exit 0, wall 26.35 s, peak working set 1036.8 MB, peak private 1090.6 MB
+2026-12-20T01:57:54  thr_amg_h250_dt62p5_np2: exit 0, wall 52.33 s, peak working set 988 MB, peak private 1002.5 MB
+2026-12-20T02:00:41  thr_mf_h250_dt62p5_np2: exit 0, wall 163.88 s, peak working set 904.7 MB, peak private 910.1 MB
+2026-12-20T02:01:06  thr_cg1_h125_np2: exit 0, wall 22.59 s, peak working set 827.5 MB, peak private 835.8 MB
+2026-12-20T02:02:48  thr_dg4_h1000_np2: exit 0, wall 99.72 s, peak working set 682 MB, peak private 697.3 MB
+2026-12-20T02:03:22  thr_direct_h250_dt62p5_np1: exit 0, wall 31.25 s, peak working set 980.7 MB, peak private 1033.6 MB
+2026-12-20T02:04:39  thr_amg_h250_dt62p5_np1: exit 0, wall 73.5 s, peak working set 1134.9 MB, peak private 1196.8 MB
+2026-12-20T02:09:30  thr_mf_h250_dt62p5_np1: exit 0, wall 288.71 s, peak working set 1121.1 MB, peak private 1128.2 MB
+2026-12-20T02:10:02  thr_cg1_h125_np1: exit 0, wall 28.96 s, peak working set 894 MB, peak private 906.9 MB
+2026-12-20T02:12:29  thr_dg4_h1000_np1: exit 0, wall 145.07 s, peak working set 753.7 MB, peak private 774.2 MB
+2026-12-20T02:12:29  end

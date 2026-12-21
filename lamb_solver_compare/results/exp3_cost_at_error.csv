@@ -1,0 +1,4 @@
+method,solve_s_at_10pct,mem_mb_at_10pct,solve_s_at_5pct,mem_mb_at_5pct,solve_s_at_1pct,mem_mb_at_1pct
+"Implicit, direct (MUMPS)",2.92,963,4.93,935,56.2,1096
+"Implicit, CG + AMG",4.86,965,,,,
+"Implicit, matrix-free CG",15.6,913,,,,

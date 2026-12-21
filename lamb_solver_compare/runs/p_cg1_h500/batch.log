@@ -1,0 +1,356 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 00:56:32 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\p_cg1_h500\Lamb_p_cg1_h500.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 525/530 579/587
+           Current Progress:   0 % - Rectangle 1
+           Current Progress:   5 % - Rectangle 2
+Memory: 526/530 579/587
+           Current Progress:   9 % - Rectangle 3
+-          Current Progress:  14 % - Rectangle 4
+-          Current Progress:  18 % - Rectangle 5
+--         Current Progress:  23 % - Rectangle 6
+--         Current Progress:  27 % - Rectangle 7
+---        Current Progress:  32 % - Rectangle 8
+---        Current Progress:  36 % - Rectangle 9
+----       Current Progress:  41 % - Rectangle 10
+----       Current Progress:  45 % - Rectangle 11
+-----      Current Progress:  50 % - Rectangle 12
+-----      Current Progress:  55 % - Form Union
+---------  Current Progress:  93 % - Resolving domains and void regions
+Memory: 529/530 583/587
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 533/533 586/587
+           Current Progress:   0 % - Mapped 1
+Memory: 701/719 759/777
+Number of vertex elements: 21
+Number of boundary elements: 1514
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 702/719 758/777
+----       Current Progress:  47 % - Generating equations
+Memory: 726/735 778/788
+------     Current Progress:  60 % - Generating equations
+Memory: 719/735 769/788
+-----      Current Progress:  54 % - Generating equations
+Memory: 736/741 785/795
+<---- Compile Equations: Explicit Dynamics in Study 1/Solution 1 (sol1) --------
+Started at Dec 20, 2026, 12:56:39 AM.
+Geometry shape function: Linear Lagrange
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 749/754 798/804
+           Current Progress:   2 % - Compile Equations: Explicit Dynamics
+Memory: 794/794 843/844
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 723/804 771/853
+Time: 1 s.
+Physical memory: 804 MB
+Virtual memory: 853 MB
+Ended at Dec 20, 2026, 12:56:40 AM.
+----- Compile Equations: Explicit Dynamics in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 12:56:40 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 739/804 785/853
+Solution time: 0 s.
+Physical memory: 740 MB
+Virtual memory: 787 MB
+Ended at Dec 20, 2026, 12:56:40 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 12:56:40 AM.
+Time-dependent solver (Verlet)
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Analysis of Variables:
+FEM Variables with second-order time derivatives:
+comp1.u
+comp1.v
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Number of degrees of freedom solved for: 3006 (plus 3 internal DOFs).
+Step        Time    Stepsize      Res
+   -           0           - out
+   -    6.25e-08           - out
+   1  6.8025e-08  6.8025e-08        2
+   -    8.75e-07           - out
+  13  8.8432e-07  6.8025e-08       14
+   -    1.75e-06           - out
+  26  1.7686e-06  6.8025e-08       27
+   -   2.625e-06           - out
+  39   2.653e-06  6.8025e-08       40
+   -  3.4375e-06           - out
+  51  3.4693e-06  6.8025e-08       52
+   -   4.375e-06           - out
+  65  4.4216e-06  6.8025e-08       66
+   -   5.375e-06           - out
+   -  5.4375e-06           - out
+  80   5.442e-06  6.8025e-08       81
+   -   6.125e-06           - out
+   -  6.1875e-06           - out
+  91  6.1903e-06  6.8025e-08       92
+   -       7e-06           - out
+ 103  7.0066e-06  6.8025e-08      104
+   -  7.6875e-06           - out
+   -    7.75e-06           - out
+ 114  7.7548e-06  6.8025e-08      115
+   -   8.625e-06           - out
+ 127  8.6392e-06  6.8025e-08      128
+   -     9.5e-06           - out
+ 140  9.5235e-06  6.8025e-08      141
+   -   1.025e-05           - out
+ 151  1.0272e-05  6.8025e-08      152
+   -  1.1062e-05           - out
+ 163  1.1088e-05  6.8025e-08      164
+   -   1.175e-05           - out
+ 173  1.1768e-05  6.8025e-08      174
+   -    1.25e-05           - out
+ 184  1.2517e-05  6.8025e-08      185
+   -  1.3187e-05           - out
+ 194  1.3197e-05  6.8025e-08      195
+   -   1.375e-05           - out
+ 203  1.3809e-05  6.8025e-08      204
+   -   1.475e-05           - out
+ 217  1.4761e-05  6.8025e-08      218
+   -  1.5812e-05           - out
+ 233   1.585e-05  6.8025e-08      234
+   -   1.675e-05           - out
+ 247  1.6802e-05  6.8025e-08      248
+   -  1.7687e-05           - out
+   -   1.775e-05           - out
+ 261  1.7754e-05  6.8025e-08      262
+   -  1.8688e-05           - out
+ 275  1.8707e-05  6.8025e-08      276
+   -  1.9562e-05           - out
+ 288  1.9591e-05  6.8025e-08      289
+   -  2.0437e-05           - out
+ 301  2.0475e-05  6.8025e-08      302
+   -   2.125e-05           - out
+ 313  2.1292e-05  6.8025e-08      314
+   -  2.2188e-05           - out
+ 327  2.2244e-05  6.8025e-08      328
+   -   2.325e-05           - out
+ 342  2.3264e-05  6.8025e-08      343
+   -   2.425e-05           - out
+ 357  2.4285e-05  6.8025e-08      358
+   -     2.5e-05           - out
+ 368  2.5033e-05  6.8025e-08      369
+   -  2.5687e-05           - out
+ 378  2.5713e-05  6.8025e-08      379
+   -  2.6437e-05           - out
+ 389  2.6462e-05  6.8025e-08      390
+   -  2.7125e-05           - out
+ 399  2.7142e-05  6.8025e-08      400
+   -  2.7687e-05           - out
+   -   2.775e-05           - out
+ 408  2.7754e-05  6.8025e-08      409
+   -  2.8375e-05           - out
+ 418  2.8434e-05  6.8025e-08      419
+   -     2.9e-05           - out
+ 427  2.9047e-05  6.8025e-08      428
+   -  2.9687e-05           - out
+ 437  2.9727e-05  6.8025e-08      438
+   -  3.0375e-05           - out
+ 447  3.0407e-05  6.8025e-08      448
+   -  3.1187e-05           - out
+ 459  3.1223e-05  6.8025e-08      460
+   -  3.2125e-05           - out
+ 473  3.2176e-05  6.8025e-08      474
+   -     3.3e-05           - out
+ 486   3.306e-05  6.8025e-08      487
+---        Current Progress:  36 % - 
+Memory: 789/804 840/853
+   -   3.325e-05           - out
+ 489  3.3264e-05  6.8025e-08      490
+   -  3.3812e-05           - out
+   -  3.3875e-05           - out
+ 498  3.3876e-05  6.8025e-08      499
+   -  3.4812e-05           - out
+ 512  3.4829e-05  6.8025e-08      513
+   -  3.5375e-05           - out
+   -  3.5438e-05           - out
+ 521  3.5441e-05  6.8025e-08      522
+   -  3.6125e-05           - out
+   -  3.6187e-05           - out
+ 532  3.6189e-05  6.8025e-08      533
+   -  3.6813e-05           - out
+ 542  3.6869e-05  6.8025e-08      543
+   -    3.75e-05           - out
+ 552   3.755e-05  6.8025e-08      553
+   -  3.8187e-05           - out
+ 562   3.823e-05  6.8025e-08      563
+   -   3.875e-05           - out
+ 570  3.8774e-05  6.8025e-08      571
+   -  3.9625e-05           - out
+ 583  3.9658e-05  6.8025e-08      584
+   -  4.0625e-05           - out
+ 598  4.0679e-05  6.8025e-08      599
+   -  4.1687e-05           - out
+ 613  4.1699e-05  6.8025e-08      614
+   -  4.2625e-05           - out
+ 627  4.2652e-05  6.8025e-08      628
+   -  4.3625e-05           - out
+ 642  4.3672e-05  6.8025e-08      643
+   -  4.4562e-05           - out
+ 656  4.4624e-05  6.8025e-08      657
+   -  4.5625e-05           - out
+ 671  4.5645e-05  6.8025e-08      672
+   -  4.6625e-05           - out
+ 686  4.6665e-05  6.8025e-08      687
+   -  4.7625e-05           - out
+ 701  4.7685e-05  6.8025e-08      702
+   -  4.8687e-05           - out
+ 716  4.8706e-05  6.8025e-08      717
+   -  4.9687e-05           - out
+ 731  4.9726e-05  6.8025e-08      732
+   -  5.0562e-05           - out
+ 744   5.061e-05  6.8025e-08      745
+   -   5.125e-05           - out
+ 754  5.1291e-05  6.8025e-08      755
+   -  5.1937e-05           - out
+ 764  5.1971e-05  6.8025e-08      765
+   -  5.2625e-05           - out
+ 774  5.2651e-05  6.8025e-08      775
+   -  5.3312e-05           - out
+ 784  5.3331e-05  6.8025e-08      785
+   -  5.4062e-05           - out
+ 795   5.408e-05  6.8025e-08      796
+   -   5.475e-05           - out
+ 805   5.476e-05  6.8025e-08      806
+   -  5.5375e-05           - out
+   -  5.5437e-05           - out
+ 815   5.544e-05  6.8025e-08      816
+   -  5.6125e-05           - out
+   -  5.6187e-05           - out
+ 826  5.6188e-05  6.8025e-08      827
+   -  5.6875e-05           - out
+ 837  5.6937e-05  6.8025e-08      838
+   -  5.7875e-05           - out
+ 851  5.7889e-05  6.8025e-08      852
+   -  5.8875e-05           - out
+ 866  5.8909e-05  6.8025e-08      867
+   -  5.9875e-05           - out
+ 881   5.993e-05  6.8025e-08      882
+   -     6.1e-05           - out
+ 897  6.1018e-05  6.8025e-08      898
+   -     6.2e-05           - out
+ 912  6.2039e-05  6.8025e-08      913
+   -  6.2937e-05           - out
+ 926  6.2991e-05  6.8025e-08      927
+   -  6.3938e-05           - out
+ 940  6.3943e-05  6.8025e-08      941
+   -  6.4812e-05           - out
+ 953  6.4828e-05  6.8025e-08      954
+   -   6.575e-05           - out
+ 967   6.578e-05  6.8025e-08      968
+   -  6.6688e-05           - out
+ 981  6.6732e-05  6.8025e-08      982
+   -  6.7813e-05           - out
+ 997  6.7821e-05  6.8025e-08      998
+   -   6.875e-05           - out
+1011  6.8773e-05  6.8025e-08     1012
+   -   6.975e-05           - out
+1026  6.9793e-05  6.8025e-08     1027
+   -   7.075e-05           - out
+   -  7.0812e-05           - out
+1041  7.0814e-05  6.8025e-08     1042
+   -  7.1562e-05           - out
+   -  7.1625e-05           - out
+1053   7.163e-05  6.8025e-08     1054
+   -   7.225e-05           - out
+1063   7.231e-05  6.8025e-08     1064
+   -  7.2937e-05           - out
+1073  7.2991e-05  6.8025e-08     1074
+   -  7.3625e-05           - out
+1083  7.3671e-05  6.8025e-08     1084
+   -  7.4375e-05           - out
+1094  7.4419e-05  6.8025e-08     1095
+   -  7.5063e-05           - out
+1104  7.5099e-05  6.8025e-08     1105
+-------    Current Progress:  76 % - Assembling residual
+Memory: 760/804 808/853
+   -  7.5687e-05           - out
+1113  7.5712e-05  6.8025e-08     1114
+   -  7.6312e-05           - out
+1122  7.6324e-05  6.8025e-08     1123
+   -  7.6937e-05           - out
+   -     7.7e-05           - out
+1132  7.7004e-05  6.8025e-08     1133
+   -  7.7625e-05           - out
+1142  7.7684e-05  6.8025e-08     1143
+   -  7.8312e-05           - out
+1152  7.8365e-05  6.8025e-08     1153
+   -  7.9062e-05           - out
+1163  7.9113e-05  6.8025e-08     1164
+   -   7.975e-05           - out
+1173  7.9793e-05  6.8025e-08     1174
+   -  8.0437e-05           - out
+1183  8.0473e-05  6.8025e-08     1184
+   -  8.1125e-05           - out
+1193  8.1154e-05  6.8025e-08     1194
+   -     8.2e-05           - out
+1206  8.2038e-05  6.8025e-08     1207
+   -  8.2875e-05           - out
+1219  8.2922e-05  6.8025e-08     1220
+   -  8.3875e-05           - out
+   -  8.3938e-05           - out
+1234  8.3943e-05  6.8025e-08     1235
+   -  8.4875e-05           - out
+1248  8.4895e-05  6.8025e-08     1249
+   -  8.5875e-05           - out
+1263  8.5915e-05  6.8025e-08     1264
+   -  8.6875e-05           - out
+1278  8.6936e-05  6.8025e-08     1279
+   -  8.7937e-05           - out
+1293  8.7956e-05  6.8025e-08     1294
+   -  8.8938e-05           - out
+1308  8.8976e-05  6.8025e-08     1309
+   -  8.9937e-05           - out
+1323  8.9997e-05  6.8025e-08     1324
+   -  9.0625e-05           - out
+1333  9.0677e-05  6.8025e-08     1334
+   -  9.1375e-05           - out
+1344  9.1425e-05  6.8025e-08     1345
+   -     9.2e-05           - out
+1353  9.2038e-05  6.8025e-08     1354
+   -  9.2938e-05           - out
+1367   9.299e-05  6.8025e-08     1368
+   -  9.3875e-05           - out
+   -  9.3937e-05           - out
+1381  9.3942e-05  6.8025e-08     1382
+   -  9.4812e-05           - out
+1394  9.4827e-05  6.8025e-08     1395
+   -   9.575e-05           - out
+1408  9.5779e-05  6.8025e-08     1409
+   -  9.6687e-05           - out
+1422  9.6731e-05  6.8025e-08     1423
+   -  9.7625e-05           - out
+1436  9.7684e-05  6.8025e-08     1437
+   -  9.8375e-05           - out
+1447  9.8432e-05  6.8025e-08     1448
+   -   9.925e-05           - out
+   -  9.9312e-05           - out
+1460  9.9316e-05  6.8025e-08     1461
+   -      0.0001           - out
+1471  0.00010006  6.8025e-08     1472
+---------- Current Progress: 100 % - 
+Memory: 762/804 809/853
+Solution time: 1 s.
+Physical memory: 789 MB
+Virtual memory: 840 MB
+Ended at Dec 20, 2026, 12:56:41 AM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 10 s.
+Total time: 10 s.

@@ -1,0 +1,5 @@
+# build artefacts and temporary analysis folders
+*.class
+*.class.status
+__pycache__/
+_analyze_tmp/

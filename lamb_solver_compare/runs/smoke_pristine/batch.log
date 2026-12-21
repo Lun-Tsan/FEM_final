@@ -1,0 +1,219 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sat Dec 19 23:27:21 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\smoke_pristine\Lamb_smoke_pristine.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 516/522 568/575
+           Current Progress:   0 % - Rectangle 1
+Memory: 465/522 519/575
+           Current Progress:   5 % - Rectangle 2
+Memory: 466/522 520/575
+           Current Progress:   9 % - Rectangle 3
+-          Current Progress:  14 % - Rectangle 4
+-          Current Progress:  18 % - Rectangle 5
+--         Current Progress:  23 % - Rectangle 6
+--         Current Progress:  27 % - Rectangle 7
+---        Current Progress:  32 % - Rectangle 8
+---        Current Progress:  36 % - Rectangle 9
+----       Current Progress:  41 % - Rectangle 10
+----       Current Progress:  45 % - Rectangle 11
+-----      Current Progress:  50 % - Rectangle 12
+-----      Current Progress:  55 % - Form Union
+---------  Current Progress:  93 % - Resolving domains and void regions
+Memory: 468/522 524/575
+---------- Current Progress: 100 % - Updating selections
+Memory: 469/522 524/575
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 479/522 533/575
+           Current Progress:   0 % - Mapped 1
+Memory: 831/851 886/905
+Number of vertex elements: 21
+Number of boundary elements: 767
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 822/851 873/905
+----       Current Progress:  47 % - Generating equations
+Memory: 868/870 919/921
+------     Current Progress:  60 % - Generating equations
+Memory: 853/878 902/927
+---        Current Progress:  39 % - Generating equations
+Memory: 857/879 906/928
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 19, 2026, 11:27:29 PM.
+Geometry shape function: Quadratic serendipity
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 866/879 914/928
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 882/883 926/931
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 900/900 945/945
+Time: 1 s.
+Physical memory: 909 MB
+Virtual memory: 954 MB
+Ended at Dec 19, 2026, 11:27:30 PM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 19, 2026, 11:27:30 PM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 897/909 940/954
+Solution time: 0 s.
+Physical memory: 898 MB
+Virtual memory: 943 MB
+Ended at Dec 19, 2026, 11:27:30 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 19, 2026, 11:27:30 PM.
+Time-dependent solver (Generalized alpha)
+Number of degrees of freedom solved for: 4026 (plus 3 internal DOFs).
+Symmetric matrices found.
+Scales for dependent variables:
+Displacement Field (comp1.u): 0.0025
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail   LinErr   LinRes
+   -           0           - out
+   -    6.25e-08           - out
+   -    1.25e-07           - out
+   -   1.875e-07           - out
+   1     2.5e-07     2.5e-07 out    1    2    1     2     -      0  1.7e-15  1.4e-15
+   -   8.125e-07           - out
+   -    8.75e-07           - out
+   -   9.375e-07           - out
+   4       1e-06     2.5e-07 out    4    2    4     2     -      0  3.1e-15  2.9e-15
+   -  2.0625e-06           - out
+   -   2.125e-06           - out
+   -  2.1875e-06           - out
+   9    2.25e-06     2.5e-07 out    9    2    9     2     -      0  2.5e-15  2.2e-15
+   -  3.3125e-06           - out
+   -   3.375e-06           - out
+   -  3.4375e-06           - out
+   -     3.5e-06           - out
+  14     3.5e-06     2.5e-07       15    2   15     2     -      0  1.6e-15  4.3e-16
+   -  4.3125e-06           - out
+   -   4.375e-06           - out
+   -  4.4375e-06           - out
+   -     4.5e-06           - out
+  18     4.5e-06     2.5e-07       19    2   19     2     -      0  3.1e-15  2.6e-15
+   -  5.3125e-06           - out
+   -   5.375e-06           - out
+   -  5.4375e-06           - out
+   -     5.5e-06           - out
+  22     5.5e-06     2.5e-07       23    2   23     2     -      0  2.5e-15    2e-15
+   -  6.3125e-06           - out
+   -   6.375e-06           - out
+   -  6.4375e-06           - out
+   -     6.5e-06           - out
+  26     6.5e-06     2.5e-07       27    2   27     2     -      0  2.2e-15  2.2e-15
+   -  7.3125e-06           - out
+   -   7.375e-06           - out
+   -  7.4375e-06           - out
+   -     7.5e-06           - out
+  30     7.5e-06     2.5e-07       31    2   31     2     -      0  4.7e-15  2.5e-15
+   -  8.3125e-06           - out
+   -   8.375e-06           - out
+   -  8.4375e-06           - out
+  34     8.5e-06     2.5e-07 out   35    2   35     2     -      0  1.5e-15  1.6e-15
+   -  9.0625e-06           - out
+   -   9.125e-06           - out
+   -  9.1875e-06           - out
+  37    9.25e-06     2.5e-07 out   38    2   38     2     -      0  1.9e-15  2.1e-15
+   -  9.8125e-06           - out
+   -   9.875e-06           - out
+   -  9.9375e-06           - out
+  40       1e-05     2.5e-07 out   41    2   41     2     -      0  2.2e-15  2.3e-15
+   -  1.0562e-05           - out
+   -  1.0625e-05           - out
+   -  1.0687e-05           - out
+  43   1.075e-05     2.5e-07 out   44    2   44     2     -      0  2.7e-15  2.3e-15
+   -  1.1812e-05           - out
+   -  1.1875e-05           - out
+   -  1.1937e-05           - out
+  48     1.2e-05     2.5e-07 out   49    2   49     2     -      0  3.1e-15  2.8e-15
+   -  1.2812e-05           - out
+   -  1.2875e-05           - out
+   -  1.2937e-05           - out
+  52     1.3e-05     2.5e-07 out   53    2   53     2     -      0  2.9e-15  2.3e-15
+   -  1.3812e-05           - out
+   -  1.3875e-05           - out
+   -  1.3937e-05           - out
+  56     1.4e-05     2.5e-07 out   57    2   57     2     -      0  2.3e-15  2.1e-15
+   -  1.4812e-05           - out
+   -  1.4875e-05           - out
+   -  1.4937e-05           - out
+  60     1.5e-05     2.5e-07 out   61    2   61     2     -      0  2.6e-15  2.3e-15
+   -  1.5812e-05           - out
+   -  1.5875e-05           - out
+   -  1.5937e-05           - out
+  64     1.6e-05     2.5e-07 out   65    2   65     2     -      0  2.4e-15  2.5e-15
+   -  1.6812e-05           - out
+   -  1.6875e-05           - out
+   -  1.6937e-05           - out
+  68     1.7e-05     2.5e-07 out   69    2   69     2     -      0    2e-15  2.2e-15
+   -  1.7812e-05           - out
+   -  1.7875e-05           - out
+   -  1.7937e-05           - out
+  72     1.8e-05     2.5e-07 out   73    2   73     2     -      0  1.8e-15  2.3e-15
+   -  1.8563e-05           - out
+   -  1.8625e-05           - out
+   -  1.8688e-05           - out
+  75   1.875e-05     2.5e-07 out   76    2   76     2     -      0  2.2e-15  2.3e-15
+   -  1.9562e-05           - out
+   -  1.9625e-05           - out
+   -  1.9687e-05           - out
+  79   1.975e-05     2.5e-07 out   80    2   80     2     -      0  2.4e-15  2.4e-15
+   -  2.0562e-05           - out
+   -  2.0625e-05           - out
+   -  2.0687e-05           - out
+  83   2.075e-05     2.5e-07 out   84    2   84     2     -      0  2.5e-15  2.3e-15
+   -  2.1562e-05           - out
+   -  2.1625e-05           - out
+   -  2.1687e-05           - out
+  87   2.175e-05     2.5e-07 out   88    2   88     2     -      0  2.6e-15  2.3e-15
+   -  2.2562e-05           - out
+   -  2.2625e-05           - out
+   -  2.2687e-05           - out
+  91   2.275e-05     2.5e-07 out   92    2   92     2     -      0  2.1e-15  2.2e-15
+   -  2.3563e-05           - out
+   -  2.3625e-05           - out
+   -  2.3687e-05           - out
+  95   2.375e-05     2.5e-07 out   96    2   96     2     -      0  2.3e-15  2.3e-15
+   -  2.4562e-05           - out
+   -  2.4625e-05           - out
+   -  2.4688e-05           - out
+  99   2.475e-05     2.5e-07 out  100    2  100     2     -      0  2.2e-15  2.4e-15
+   -  2.5562e-05           - out
+   -  2.5625e-05           - out
+   -  2.5687e-05           - out
+ 103   2.575e-05     2.5e-07 out  104    2  104     2     -      0  2.1e-15  2.4e-15
+   -  2.6562e-05           - out
+   -  2.6625e-05           - out
+   -  2.6687e-05           - out
+ 107   2.675e-05     2.5e-07 out  108    2  108     2     -      0  2.4e-15  2.3e-15
+   -  2.7562e-05           - out
+   -  2.7625e-05           - out
+   -  2.7687e-05           - out
+ 111   2.775e-05     2.5e-07 out  112    2  112     2     -      0  2.6e-15  2.4e-15
+   -  2.8562e-05           - out
+   -  2.8625e-05           - out
+   -  2.8687e-05           - out
+ 115   2.875e-05     2.5e-07 out  116    2  116     2     -      0  2.3e-15  2.4e-15
+   -  2.9312e-05           - out
+   -  2.9375e-05           - out
+   -  2.9437e-05           - out
+ 118    2.95e-05     2.5e-07 out  119    2  119     2     -      0  2.4e-15  2.4e-15
+   -  2.9812e-05           - out
+   -  2.9875e-05           - out
+   -  2.9937e-05           - out
+ 120       3e-05     2.5e-07 out  121    2  121     2     -      0  2.6e-15  2.4e-15
+---------- Current Progress: 100 % - 
+Memory: 928/932 980/989
+Solution time: 1 s.
+Physical memory: 932 MB
+Virtual memory: 1019 MB
+Ended at Dec 19, 2026, 11:27:31 PM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 10 s.
+Total time: 10 s.

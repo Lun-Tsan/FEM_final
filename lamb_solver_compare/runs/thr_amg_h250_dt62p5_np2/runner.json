@@ -1,0 +1,16 @@
+﻿{
+    "case":  "thr_amg_h250_dt62p5_np2",
+    "cfg":  "method=imp_amg;h=250e-6;dt=62.5e-9;tend=100e-6",
+    "np":  "2",
+    "start":  "2026-12-20T01:57:02",
+    "wall_s":  52.33,
+    "exit":  0,
+    "peak_ws_mb":  988,
+    "peak_paged_mb":  1002.5,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  61.8,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

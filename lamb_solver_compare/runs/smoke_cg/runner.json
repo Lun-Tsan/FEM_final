@@ -1,0 +1,12 @@
+﻿{
+    "case":  "smoke_cg",
+    "cfg":  "method=exp_cg;h=0.5e-3;tend=30e-6;diag=1",
+    "np":  "",
+    "start":  "2026-12-17T18:20:24",
+    "wall_s":  11.1,
+    "exit":  0,
+    "peak_ws_mb":  857.4,
+    "peak_paged_mb":  962.6,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  61.5
+}

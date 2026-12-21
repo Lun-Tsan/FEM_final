@@ -1,0 +1,404 @@
+*******************************************
+***COMSOL 6.4.0.429 progress output file***
+*******************************************
+Sun Dec 20 00:39:08 CST 2026
+COMSOL Multiphysics 6.4 (Build: 429) starting in batch mode
+Running: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\runs\t3_dg\Lamb_t3_dg.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 526/532 581/586
+           Current Progress:   0 % - Block 1
+Memory: 542/543 595/596
+           Current Progress:   2 % - Block 2
+Memory: 550/552 601/602
+           Current Progress:   4 % - Block 3
+Memory: 552/552 602/602
+           Current Progress:   6 % - Block 4
+Memory: 538/552 589/602
+           Current Progress:   8 % - Block 5
+Memory: 533/552 587/602
+-          Current Progress:  10 % - Block 6
+Memory: 534/552 589/602
+-          Current Progress:  12 % - Block 7
+-          Current Progress:  13 % - Block 8
+Memory: 538/552 593/602
+-          Current Progress:  15 % - Block 9
+Memory: 539/552 593/602
+-          Current Progress:  17 % - Block 10
+Memory: 537/552 592/602
+-          Current Progress:  19 % - Block 11
+Memory: 535/552 589/602
+--         Current Progress:  21 % - Block 12
+--         Current Progress:  23 % - Block 13
+Memory: 530/552 583/602
+--         Current Progress:  25 % - Block 14
+Memory: 525/552 576/602
+--         Current Progress:  27 % - Block 15
+Memory: 526/552 577/602
+--         Current Progress:  29 % - Block 16
+Memory: 527/552 577/602
+---        Current Progress:  31 % - Block 17
+Memory: 527/552 578/602
+---        Current Progress:  33 % - Block 18
+Memory: 528/552 579/602
+---        Current Progress:  35 % - Block 19
+---        Current Progress:  37 % - Block 20
+---        Current Progress:  38 % - Block 21
+----       Current Progress:  40 % - Block 22
+----       Current Progress:  42 % - Block 23
+Memory: 529/552 579/602
+----       Current Progress:  44 % - Block 24
+----       Current Progress:  46 % - Block 25
+----       Current Progress:  48 % - Block 26
+Memory: 529/552 580/602
+-----      Current Progress:  50 % - Block 27
+Memory: 530/552 580/602
+-----      Current Progress:  52 % - Block 28
+-----      Current Progress:  54 % - Block 29
+-----      Current Progress:  56 % - Block 30
+-----      Current Progress:  58 % - Block 31
+------     Current Progress:  60 % - Block 32
+------     Current Progress:  62 % - Block 33
+------     Current Progress:  63 % - Block 34
+------     Current Progress:  65 % - Block 35
+------     Current Progress:  67 % - Block 36
+------     Current Progress:  69 % - Block 37
+-------    Current Progress:  71 % - Block 38
+-------    Current Progress:  73 % - Block 39
+Memory: 530/552 581/602
+-------    Current Progress:  75 % - Block 40
+-------    Current Progress:  77 % - Block 41
+-------    Current Progress:  79 % - Block 42
+--------   Current Progress:  81 % - Form Union
+Memory: 531/552 581/602
+--------   Current Progress:  81 % - Performing Boolean operation
+Memory: 537/552 588/602
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 542/552 590/602
+           Current Progress:   0 % - Mapped 1
+Memory: 637/641 681/686
+Number of vertex elements: 32
+Number of edge elements: 156
+-          Current Progress:  18 % - Finalizing mesh
+Memory: 640/641 685/686
+-          Current Progress:  18 % - Swept 1
+Number of vertex elements: 64
+Number of edge elements: 344
+Number of boundary elements: 534
+Number of elements: 189
+Minimum element quality: 1
+-----      Current Progress:  59 % - Finalizing mesh
+Memory: 643/643 686/686
+-----      Current Progress:  59 % - Swept 2
+Number of vertex elements: 96
+Number of edge elements: 532
+Number of boundary elements: 879
+Number of elements: 378
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 625/643 667/686
+------     Current Progress:  60 % - Generating equations
+Memory: 657/660 699/702
+           Current Progress:   0 % - 
+Memory: 678/698 723/743
+<---- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) -----------
+Started at Dec 20, 2026, 12:39:14 AM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 183 Stepping 1, GenuineIntel.
+Using 1 socket with 14 cores in total on <pc>.
+Available memory: 65.29 GB.
+           Current Progress:   0 % - Compile Equations: Time Dependent
+Memory: 685/698 728/743
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 739/749 803/812
+           Current Progress:   2 % - Creating visualization mesh
+Memory: 733/750 797/815
+Time: 1 s.
+Physical memory: 750 MB
+Virtual memory: 815 MB
+Ended at Dec 20, 2026, 12:39:15 AM.
+----- Compile Equations: Time Dependent in Study 1/Solution 1 (sol1) ---------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Dec 20, 2026, 12:39:15 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 769/778 827/836
+Solution time: 0 s.
+Physical memory: 778 MB
+Virtual memory: 836 MB
+Ended at Dec 20, 2026, 12:39:15 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) ---------------------
+Started at Dec 20, 2026, 12:39:15 AM.
+Time-dependent solver (Runge–Kutta)
+Analysis of Variables:
+DG Variables:
+comp1.e1
+comp1.e2
+comp1.e3
+comp1.e4
+comp1.e5
+comp1.e6
+comp1.vx
+comp1.vy
+comp1.vz
+Number of degrees of freedom solved for: 425250.
+Step        Time    Stepsize      Res
+   -           0           - out
+           Current Progress:   4 % - Assembling residual
+Memory: 874/874 935/936
+   1  5.2938e-09  5.2938e-09        4
+           Current Progress:   5 % - Assembling residual
+Memory: 1013/1020 1205/1209
+   2  1.0588e-08  5.2938e-09        8
+   3  1.5881e-08  5.2938e-09       12
+   4  2.1175e-08  5.2938e-09       16
+   5  2.6469e-08  5.2938e-09       20
+   6  3.1763e-08  5.2938e-09       24
+   7  3.7057e-08  5.2938e-09       28
+   8   4.235e-08  5.2938e-09       32
+           Current Progress:   8 % - Assembling residual
+Memory: 1003/1020 1194/1209
+   9  4.7644e-08  5.2938e-09       36
+  10  5.2938e-08  5.2938e-09       40
+  11  5.8232e-08  5.2938e-09       44
+   -    6.25e-08           - out
+  12  6.3526e-08  5.2938e-09       48
+  13  6.8819e-08  5.2938e-09       52
+  14  7.4113e-08  5.2938e-09       56
+-          Current Progress:  11 % - Assembling residual
+Memory: 1009/1020 1201/1209
+  15  7.9407e-08  5.2938e-09       60
+  16  8.4701e-08  5.2938e-09       64
+  17  8.9995e-08  5.2938e-09       68
+  18  9.5288e-08  5.2938e-09       72
+  19  1.0058e-07  5.2938e-09       76
+  20  1.0588e-07  5.2938e-09       80
+-          Current Progress:  14 % - Assembling residual
+Memory: 1008/1020 1198/1209
+  21  1.1117e-07  5.2938e-09       84
+  22  1.1646e-07  5.2938e-09       88
+  23  1.2176e-07  5.2938e-09       92
+   -    1.25e-07           - out
+  24  1.2705e-07  5.2938e-09       96
+  25  1.3234e-07  5.2938e-09      100
+  26  1.3764e-07  5.2938e-09      104
+  27  1.4293e-07  5.2938e-09      108
+-          Current Progress:  18 % - 
+Memory: 1008/1020 1199/1209
+  28  1.4823e-07  5.2938e-09      112
+  29  1.5352e-07  5.2938e-09      116
+  30  1.5881e-07  5.2938e-09      120
+  31  1.6411e-07  5.2938e-09      124
+  32   1.694e-07  5.2938e-09      128
+  33   1.747e-07  5.2938e-09      132
+--         Current Progress:  21 % - Assembling residual
+Memory: 1010/1020 1199/1209
+  34  1.7999e-07  5.2938e-09      136
+  35  1.8528e-07  5.2938e-09      140
+   -   1.875e-07           - out
+  36  1.9058e-07  5.2938e-09      144
+  37  1.9587e-07  5.2938e-09      148
+  38  2.0116e-07  5.2938e-09      152
+--         Current Progress:  23 % - Assembling residual
+Memory: 1010/1020 1198/1209
+  39  2.0646e-07  5.2938e-09      156
+  40  2.1175e-07  5.2938e-09      160
+  41  2.1705e-07  5.2938e-09      164
+  42  2.2234e-07  5.2938e-09      168
+  43  2.2763e-07  5.2938e-09      172
+  44  2.3293e-07  5.2938e-09      176
+--         Current Progress:  27 % - Assembling residual
+  45  2.3822e-07  5.2938e-09      180
+  46  2.4351e-07  5.2938e-09      184
+  47  2.4881e-07  5.2938e-09      188
+   -     2.5e-07           - out
+  48   2.541e-07  5.2938e-09      192
+  49   2.594e-07  5.2938e-09      196
+  50  2.6469e-07  5.2938e-09      200
+  51  2.6998e-07  5.2938e-09      204
+---        Current Progress:  30 % - Assembling residual
+Memory: 1013/1020 1201/1209
+  52  2.7528e-07  5.2938e-09      208
+  53  2.8057e-07  5.2938e-09      212
+  54  2.8587e-07  5.2938e-09      216
+  55  2.9116e-07  5.2938e-09      220
+  56  2.9645e-07  5.2938e-09      224
+  57  3.0175e-07  5.2938e-09      228
+---        Current Progress:  33 % - Assembling residual
+  58  3.0704e-07  5.2938e-09      232
+  59  3.1233e-07  5.2938e-09      236
+   -   3.125e-07           - out
+  60  3.1763e-07  5.2938e-09      240
+  61  3.2292e-07  5.2938e-09      244
+  62  3.2822e-07  5.2938e-09      248
+  63  3.3351e-07  5.2938e-09      252
+---        Current Progress:  36 % - Assembling residual
+  64   3.388e-07  5.2938e-09      256
+  65   3.441e-07  5.2938e-09      260
+  66  3.4939e-07  5.2938e-09      264
+  67  3.5468e-07  5.2938e-09      268
+  68  3.5998e-07  5.2938e-09      272
+  69  3.6527e-07  5.2938e-09      276
+---        Current Progress:  39 % - Assembling residual
+  70  3.7057e-07  5.2938e-09      280
+   -    3.75e-07           - out
+  71  3.7586e-07  5.2938e-09      284
+  72  3.8115e-07  5.2938e-09      288
+  73  3.8645e-07  5.2938e-09      292
+  74  3.9174e-07  5.2938e-09      296
+  75  3.9703e-07  5.2938e-09      300
+----       Current Progress:  42 % - Assembling residual
+  76  4.0233e-07  5.2938e-09      304
+  77  4.0762e-07  5.2938e-09      308
+  78  4.1292e-07  5.2938e-09      312
+  79  4.1821e-07  5.2938e-09      316
+  80   4.235e-07  5.2938e-09      320
+  81   4.288e-07  5.2938e-09      324
+  82  4.3409e-07  5.2938e-09      328
+----       Current Progress:  46 % - Assembling residual
+   -   4.375e-07           - out
+  83  4.3939e-07  5.2938e-09      332
+  84  4.4468e-07  5.2938e-09      336
+  85  4.4997e-07  5.2938e-09      340
+  86  4.5527e-07  5.2938e-09      344
+  87  4.6056e-07  5.2938e-09      348
+  88  4.6585e-07  5.2938e-09      352
+----       Current Progress:  49 % - Assembling residual
+  89  4.7115e-07  5.2938e-09      356
+  90  4.7644e-07  5.2938e-09      360
+  91  4.8174e-07  5.2938e-09      364
+  92  4.8703e-07  5.2938e-09      368
+  93  4.9232e-07  5.2938e-09      372
+  94  4.9762e-07  5.2938e-09      376
+-----      Current Progress:  52 % - Assembling residual
+   -       5e-07           - out
+  95  5.0291e-07  5.2938e-09      380
+  96   5.082e-07  5.2938e-09      384
+  97   5.135e-07  5.2938e-09      388
+  98  5.1879e-07  5.2938e-09      392
+  99  5.2409e-07  5.2938e-09      396
+ 100  5.2938e-07  5.2938e-09      400
+-----      Current Progress:  55 % - Assembling residual
+Memory: 1012/1020 1201/1209
+ 101  5.3467e-07  5.2938e-09      404
+ 102  5.3997e-07  5.2938e-09      408
+ 103  5.4526e-07  5.2938e-09      412
+ 104  5.5056e-07  5.2938e-09      416
+ 105  5.5585e-07  5.2938e-09      420
+ 106  5.6114e-07  5.2938e-09      424
+   -   5.625e-07           - out
+ 107  5.6644e-07  5.2938e-09      428
+-----      Current Progress:  58 % - Assembling residual
+ 108  5.7173e-07  5.2938e-09      432
+ 109  5.7702e-07  5.2938e-09      436
+ 110  5.8232e-07  5.2938e-09      440
+ 111  5.8761e-07  5.2938e-09      444
+ 112  5.9291e-07  5.2938e-09      448
+ 113   5.982e-07  5.2938e-09      452
+------     Current Progress:  62 % - Assembling residual
+ 114  6.0349e-07  5.2938e-09      456
+ 115  6.0879e-07  5.2938e-09      460
+ 116  6.1408e-07  5.2938e-09      464
+ 117  6.1937e-07  5.2938e-09      468
+ 118  6.2467e-07  5.2938e-09      472
+   -    6.25e-07           - out
+ 119  6.2996e-07  5.2938e-09      476
+------     Current Progress:  65 % - Assembling residual
+Memory: 985/1020 1177/1214
+ 120  6.3526e-07  5.2938e-09      480
+ 121  6.4055e-07  5.2938e-09      484
+ 122  6.4584e-07  5.2938e-09      488
+ 123  6.5114e-07  5.2938e-09      492
+ 124  6.5643e-07  5.2938e-09      496
+ 125  6.6172e-07  5.2938e-09      500
+------     Current Progress:  68 % - Assembling residual
+ 126  6.6702e-07  5.2938e-09      504
+ 127  6.7231e-07  5.2938e-09      508
+ 128  6.7761e-07  5.2938e-09      512
+ 129   6.829e-07  5.2938e-09      516
+   -   6.875e-07           - out
+ 130  6.8819e-07  5.2938e-09      520
+ 131  6.9349e-07  5.2938e-09      524
+ 132  6.9878e-07  5.2938e-09      528
+-------    Current Progress:  71 % - Assembling residual
+ 133  7.0408e-07  5.2938e-09      532
+ 134  7.0937e-07  5.2938e-09      536
+ 135  7.1466e-07  5.2938e-09      540
+ 136  7.1996e-07  5.2938e-09      544
+ 137  7.2525e-07  5.2938e-09      548
+ 138  7.3054e-07  5.2938e-09      552
+-------    Current Progress:  74 % - Assembling residual
+ 139  7.3584e-07  5.2938e-09      556
+ 140  7.4113e-07  5.2938e-09      560
+ 141  7.4643e-07  5.2938e-09      564
+   -     7.5e-07           - out
+ 142  7.5172e-07  5.2938e-09      568
+ 143  7.5701e-07  5.2938e-09      572
+ 144  7.6231e-07  5.2938e-09      576
+-------    Current Progress:  77 % - Assembling residual
+Memory: 985/1020 1178/1214
+ 145   7.676e-07  5.2938e-09      580
+ 146  7.7289e-07  5.2938e-09      584
+ 147  7.7819e-07  5.2938e-09      588
+ 148  7.8348e-07  5.2938e-09      592
+ 149  7.8878e-07  5.2938e-09      596
+ 150  7.9407e-07  5.2938e-09      600
+--------   Current Progress:  80 % - Assembling residual
+ 151  7.9936e-07  5.2938e-09      604
+ 152  8.0466e-07  5.2938e-09      608
+ 153  8.0995e-07  5.2938e-09      612
+   -   8.125e-07           - out
+ 154  8.1525e-07  5.2938e-09      616
+ 155  8.2054e-07  5.2938e-09      620
+ 156  8.2583e-07  5.2938e-09      624
+--------   Current Progress:  83 % - Assembling residual
+ 157  8.3113e-07  5.2938e-09      628
+ 158  8.3642e-07  5.2938e-09      632
+ 159  8.4171e-07  5.2938e-09      636
+ 160  8.4701e-07  5.2938e-09      640
+ 161   8.523e-07  5.2938e-09      644
+ 162   8.576e-07  5.2938e-09      648
+--------   Current Progress:  86 % - 
+ 163  8.6289e-07  5.2938e-09      652
+ 164  8.6818e-07  5.2938e-09      656
+ 165  8.7348e-07  5.2938e-09      660
+   -    8.75e-07           - out
+ 166  8.7877e-07  5.2938e-09      664
+ 167  8.8406e-07  5.2938e-09      668
+ 168  8.8936e-07  5.2938e-09      672
+--------   Current Progress:  89 % - Assembling residual
+ 169  8.9465e-07  5.2938e-09      676
+ 170  8.9995e-07  5.2938e-09      680
+ 171  9.0524e-07  5.2938e-09      684
+ 172  9.1053e-07  5.2938e-09      688
+ 173  9.1583e-07  5.2938e-09      692
+ 174  9.2112e-07  5.2938e-09      696
+---------  Current Progress:  92 % - Assembling residual
+ 175  9.2641e-07  5.2938e-09      700
+ 176  9.3171e-07  5.2938e-09      704
+ 177    9.37e-07  5.2938e-09      708
+   -   9.375e-07           - out
+ 178   9.423e-07  5.2938e-09      712
+ 179  9.4759e-07  5.2938e-09      716
+ 180  9.5288e-07  5.2938e-09      720
+ 181  9.5818e-07  5.2938e-09      724
+---------  Current Progress:  96 % - Assembling residual
+ 182  9.6347e-07  5.2938e-09      728
+ 183  9.6877e-07  5.2938e-09      732
+ 184  9.7406e-07  5.2938e-09      736
+ 185  9.7935e-07  5.2938e-09      740
+ 186  9.8465e-07  5.2938e-09      744
+ 187  9.8994e-07  5.2938e-09      748
+---------  Current Progress:  99 % - Assembling residual
+ 188  9.9523e-07  5.2938e-09      752
+   -       1e-06           - out
+ 189  1.0005e-06  5.2938e-09      756
+---------- Current Progress: 100 % - 
+Memory: 952/1020 1156/1214
+Solution time: 9 s.
+Physical memory: 1.02 GB
+Virtual memory: 1.21 GB
+Ended at Dec 20, 2026, 12:39:24 AM.
+----- Time-Dependent Solver 1 in Study 1/Solution 1 (sol1) -------------------->
+Class run time: 16 s.
+Total time: 16 s.

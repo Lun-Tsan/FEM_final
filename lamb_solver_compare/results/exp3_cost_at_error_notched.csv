@@ -1,0 +1,6 @@
+method,solve_s_at_10pct,mem_mb_at_10pct,solve_s_at_5pct,mem_mb_at_5pct,solve_s_at_1pct,mem_mb_at_1pct
+"Implicit, direct (MUMPS)",6.91,959,,,,
+"Implicit, CG + AMG",12,952,,,,
+"Implicit, matrix-free CG",34.3,924,,,,
+"Explicit, linear + lumped mass",38,1048,296,1226,,
+"Explicit, quartic dG + RK4",33.9,732,70.9,737,,

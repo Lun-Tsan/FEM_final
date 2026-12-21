@@ -1,0 +1,16 @@
+﻿{
+    "case":  "d3_cudss_h250_dt62p5",
+    "cfg":  "method=imp_direct;direct=cudss;h=250e-6;dt=62.5e-9;tend=50e-6;notch=0",
+    "np":  "",
+    "start":  "2026-12-20T06:25:59",
+    "wall_s":  32.64,
+    "exit":  1,
+    "peak_ws_mb":  14129.1,
+    "peak_paged_mb":  30387.3,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  63.7,
+    "template":  "LambPlate3D",
+    "killed":  "memory cap 24 GB",
+    "gpu_base_mb":  1942,
+    "gpu_peak_mb":  9583
+}

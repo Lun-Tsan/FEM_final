@@ -1,0 +1,6 @@
+h_mm,dt_ns,against,diff_pct,time_error_est_pct
+0.25,500.0,dt 31.25 ns on the same mesh,126.7,127.2
+0.25,250.0,dt 31.25 ns on the same mesh,42.57,43.24
+0.25,125.0,dt 31.25 ns on the same mesh,10.42,11.11
+0.25,62.5,dt 31.25 ns on the same mesh,2.089,2.785
+0.25,31.25,estimated from the dt 62.5 ns pair,,0.6963

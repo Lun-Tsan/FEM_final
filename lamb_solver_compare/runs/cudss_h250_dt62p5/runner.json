@@ -1,0 +1,16 @@
+﻿{
+    "case":  "cudss_h250_dt62p5",
+    "cfg":  "method=imp_direct;direct=cudss;h=250e-6;dt=62.5e-9;tend=100e-6",
+    "np":  "",
+    "start":  "2026-12-20T00:27:52",
+    "wall_s":  26.23,
+    "exit":  0,
+    "peak_ws_mb":  1289.9,
+    "peak_paged_mb":  1702.4,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  69.7,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  1953,
+    "gpu_peak_mb":  2216
+}

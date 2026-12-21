@@ -1,0 +1,15 @@
+﻿{
+    "case":  "amg_h2000_dt500",
+    "cfg":  "method=imp_amg;h=2000e-6;dt=500e-9;tend=100e-6",
+    "np":  "",
+    "start":  "2026-12-19T23:28:14",
+    "wall_s":  14.09,
+    "exit":  0,
+    "peak_ws_mb":  920.2,
+    "peak_paged_mb":  964.4,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  63.7,
+    "template":  "LambPlate2D",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

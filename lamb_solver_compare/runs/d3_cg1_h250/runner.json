@@ -1,0 +1,16 @@
+﻿{
+    "case":  "d3_cg1_h250",
+    "cfg":  "method=exp_cg;h=250e-6;tend=50e-6;notch=0",
+    "np":  "",
+    "start":  "2026-12-20T04:18:24",
+    "wall_s":  98.18,
+    "exit":  0,
+    "peak_ws_mb":  1686.2,
+    "peak_paged_mb":  1765.5,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  64.3,
+    "template":  "LambPlate3D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

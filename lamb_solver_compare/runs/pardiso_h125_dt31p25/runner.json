@@ -1,0 +1,16 @@
+﻿{
+    "case":  "pardiso_h125_dt31p25",
+    "cfg":  "method=imp_direct;direct=pardiso;h=125e-6;dt=31.25e-9;tend=100e-6",
+    "np":  "",
+    "start":  "2026-12-20T00:28:21",
+    "wall_s":  120.37,
+    "exit":  0,
+    "peak_ws_mb":  1306.1,
+    "peak_paged_mb":  1445.1,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  68.7,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

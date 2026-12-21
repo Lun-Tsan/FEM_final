@@ -1,0 +1,16 @@
+﻿{
+    "case":  "thr_direct_h250_dt62p5_np20",
+    "cfg":  "method=imp_direct;h=250e-6;dt=62.5e-9;tend=100e-6",
+    "np":  "20",
+    "start":  "2026-12-20T01:37:33",
+    "wall_s":  37.28,
+    "exit":  0,
+    "peak_ws_mb":  1084.8,
+    "peak_paged_mb":  1385.7,
+    "child_names":  "comsolmethodexec.exe",
+    "child_peak_mb":  62.5,
+    "template":  "LambPlate2D",
+    "killed":  "",
+    "gpu_base_mb":  -1,
+    "gpu_peak_mb":  -1
+}

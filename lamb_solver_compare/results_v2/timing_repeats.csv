@@ -1,0 +1,6 @@
+method,set,h_mm,dt_ns,threads,runs,cases_in_time_order,starts,solve_s_in_time_order,solve_spread_pct,peak_ws_min_mib,peak_ws_max_mib
+direct,2d_notched,0.25,62.5,14,2,direct_h250_dt62p5 thr_direct_h250_dt62p5_np14,2026-12-19T23:31:19 2026-12-20T01:42:29,19.85 17.83,10.7,972.7,1002.7
+amg,2d_notched,0.25,62.5,14,2,amg_h250_dt62p5 thr_amg_h250_dt62p5_np14,2026-12-19T23:31:54 2026-12-20T01:43:00,40.16 36.55,9.4,1002.6,1015.8
+mf,2d_notched,0.25,62.5,14,2,mf_h250_dt62p5 thr_mf_h250_dt62p5_np14,2026-12-19T23:32:50 2026-12-20T01:43:51,89.47 83.32,7.1,938.1,967.6
+cg1,2d_notched,0.125,,14,2,cg1_h125 thr_cg1_h125_np14,2026-12-19T23:53:30 2026-12-20T01:45:29,11.58 11.34,2.1,867.6,882.1
+dg4,2d_notched,1.0,,14,2,dg4_h1000 thr_dg4_h1000_np14,2026-12-20T00:04:11 2026-12-20T01:45:55,58.98 58.88,0.2,720.2,795.7

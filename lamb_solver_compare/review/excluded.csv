@@ -1,0 +1,3 @@
+case,reason
+d3_amg_h250_dt62p5,"deferred: estimated 2.5 h at about 2.2M DOF, at the 150 min cap; rerun alone with -MaxMinutes 240"
+d3_mf_h500_dt125,missing runner.json
