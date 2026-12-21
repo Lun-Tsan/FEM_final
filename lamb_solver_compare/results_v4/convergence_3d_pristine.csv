@@ -1,0 +1,5 @@
+study,method,from,to,diff_from_pct,diff_to_pct,slope
+ladder: mesh and time step,implicit (MUMPS shown),d3_direct_h1000_dt250,d3_direct_h500_dt125,17.17,4.65,1.885
+ladder: mesh and time step,cg1,d3_cg1_h500,d3_cg1_h250,140.1,65.41,1.099
+ladder: mesh and time step,cg1,d3_cg1_h250,d3_cg1_h125,65.41,19.5,1.746
+ladder: mesh only (same time step),dg4,d3_dg4_h4000,d3_dg4_h2000,1.307,0.06941,4.235

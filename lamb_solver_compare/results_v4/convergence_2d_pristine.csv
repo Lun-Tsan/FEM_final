@@ -1,0 +1,27 @@
+study,method,from,to,diff_from_pct,diff_to_pct,slope
+ladder: mesh and time step,implicit (MUMPS shown),p_direct_h2000_dt500,p_direct_h1000_dt250,42.06,23.09,0.865
+ladder: mesh and time step,implicit (MUMPS shown),p_direct_h1000_dt250,p_direct_h500_dt125,23.09,5.797,1.994
+ladder: mesh and time step,implicit (MUMPS shown),p_direct_h500_dt125,p_direct_h250_dt62p5,5.797,2.432,1.253
+ladder: mesh and time step,implicit (MUMPS shown),p_direct_h250_dt62p5,p_direct_h125_dt31p25,2.432,0.6741,1.851
+ladder: mesh and time step,cg1,p_cg1_h500,p_cg1_h250,153,123.5,0.309
+ladder: mesh and time step,cg1,p_cg1_h250,p_cg1_h125,123.5,36.39,1.763
+ladder: mesh and time step,cg1,p_cg1_h125,p_cg1_h62p5,36.39,9.198,1.984
+ladder: mesh and time step,cg1,p_cg1_h62p5,p_cg1_h31p25,9.198,2.302,1.999
+ladder: mesh and time step,cg1c,p_cg1c_h250,p_cg1c_h125,91.95,24.34,1.918
+ladder: mesh and time step,cg1c,p_cg1c_h125,p_cg1c_h62p5,24.34,6.093,1.998
+ladder: mesh only (same time step),dg4,p_dg4_h4000,p_dg4_h2000,4.073,0.07045,5.853
+ladder: mesh only (same time step),dg4,p_dg4_h2000,p_dg4_h1000,0.07045,0.001307,5.753
+ladder: mesh only (same time step),dg4,p_dg4_h1000,p_dg4_h500,0.001307,4.127e-05,4.985
+time step on one mesh (h = 0.125 mm),implicit,dt 62.5 ns,dt 31.25 ns,2.762,0.6741,2.035
+time step on one mesh (h = 0.25 mm),implicit,dt 500 ns,dt 250 ns,126.8,42.88,1.564
+time step on one mesh (h = 0.25 mm),implicit,dt 250 ns,dt 125 ns,42.88,10.76,1.995
+time step on one mesh (h = 0.25 mm),implicit,dt 125 ns,dt 62.5 ns,10.76,2.432,2.145
+time step on one mesh (h = 0.25 mm),implicit,dt 62.5 ns,dt 31.25 ns,2.432,0.3517,2.79
+time step on one mesh (h = 0.25 mm),implicit,dt 31.25 ns,dt 15.625 ns,0.3517,0.1963,0.841
+time step on one mesh (h = 0.5 mm),implicit,dt 125 ns,dt 62.5 ns,5.797,2.953,0.973
+mesh pair at one time step (dt = 31.25 ns),implicit,h 0.25 mm,h 0.125 mm,0.3517,0.6741,-0.939
+mesh pair at one time step (dt = 62.5 ns),implicit,h 0.5 mm,h 0.25 mm,2.953,2.432,0.28
+mesh pair at one time step (dt = 62.5 ns),implicit,h 0.25 mm,h 0.125 mm,2.432,2.762,-0.183
+mesh pair at one time step (dt = 125 ns),implicit,h 0.5 mm,h 0.25 mm,5.797,10.76,-0.892
+mesh pair at one time step (dt = 250 ns),implicit,h 1 mm,h 0.25 mm,23.09,42.88,-0.447
+mesh pair at one time step (dt = 500 ns),implicit,h 2 mm,h 0.25 mm,42.06,126.8,-0.531

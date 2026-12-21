@@ -1,0 +1,21 @@
+{
+    "case":  "p_direct_h500_dt62p5_r4",
+    "cfg":  "method=imp_direct;h=500e-6;dt=62.5e-9;tend=100e-6;notch=0",
+    "template":  "LambPlate2D",
+    "template_sha256":  "C1984F711FDDE49F53A4F562426E08533D555761DF18F6304EA87609543956D4",
+    "source_sha256":  "4C0F599CDFD67ACC50935536BC83B50B09E90ED254FA125A67473B77CA1E9691",
+    "np":  "14",
+    "session":  "2026-12-22",
+    "round":  3,
+    "pre_cpu_pct":  9,
+    "other_comsol_before":  0,
+    "start":  "2026-12-22T06:44:27",
+    "compile_s":  2.0800136,
+    "wall_s":  18.456108699999998,
+    "exit":  0,
+    "peak_ws_mb":  1023.5,
+    "sampled_private_mib":  1101.4,
+    "killed":  "",
+    "status":  "completed",
+    "rows":  1601
+}

@@ -1,0 +1,10 @@
+h_mm,dt_ns,dof,a,b,differs_in,diff_a_pct,diff_b_pct,solve_a_s,solve_b_s,solve_ratio_b_over_a,runs_a,runs_b,peak_ws_a_mib,peak_ws_b_mib,krylov_it_per_step_a,krylov_it_per_step_b
+1.0,250.0,76143,d3_direct_h1000_dt250,d3_amg_h1000_dt250,"linear solver: sparse direct against CG with AMG, same assembled matrix",17.17,17.17,34.37,72.89,2.12,1,1,1747.3,1447.0,,6.005
+1.0,250.0,76143,d3_amg_h1000_dt250,d3_cg_h1000_dt250,"preconditioner: AMG against none, same assembled matrix and Krylov method",17.17,17.17,72.89,43.71,0.6,1,1,1447.0,1375.4,6.005,74.155
+1.0,250.0,76143,d3_cg_h1000_dt250,d3_mf_h1000_dt250,"operator storage: assembled sparse matrix against matrix-free, same Krylov method, no preconditioner",17.17,17.17,43.71,492.7,11.27,1,1,1375.4,1187.4,74.155,166.55
+1.0,250.0,76143,d3_amg_h1000_dt250,d3_mf_h1000_dt250,CONFOUNDED: preconditioner and operator storage both differ,17.17,17.17,72.89,492.7,6.76,1,1,1447.0,1187.4,6.005,166.55
+1.0,250.0,76143,d3_direct_h1000_dt250,d3_mf_h1000_dt250,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",17.17,17.17,34.37,492.7,14.34,1,1,1747.3,1187.4,,166.55
+0.5,125.0,384621,d3_direct_h500_dt125,d3_amg_h500_dt125,"linear solver: sparse direct against CG with AMG, same assembled matrix",4.65,4.65,249,811.1,3.26,1,1,5832.8,3044.4,,5.995
+0.5,125.0,384621,d3_direct_h500_dt125,d3_cudss_h500_dt125,"direct-solver implementation: library and device together, MUMPS on the CPU against cuDSS on the GPU",4.65,4.65,249,181.7,0.73,1,1,5832.8,4640.3,,
+0.5,125.0,384621,d3_amg_h500_dt125,d3_mf_h500_dt125,CONFOUNDED: preconditioner and operator storage both differ,4.65,4.65,811.1,5347,6.59,1,1,3044.4,1844.1,5.995,138.812
+0.5,125.0,384621,d3_direct_h500_dt125,d3_mf_h500_dt125,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",4.65,4.65,249,5347,21.47,1,1,5832.8,1844.1,,138.812

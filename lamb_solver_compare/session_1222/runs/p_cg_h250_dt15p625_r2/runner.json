@@ -1,0 +1,21 @@
+{
+    "case":  "p_cg_h250_dt15p625_r2",
+    "cfg":  "method=imp_cg;h=250e-6;dt=15.625e-9;tend=100e-6;notch=0",
+    "template":  "LambPlate2D",
+    "template_sha256":  "C1984F711FDDE49F53A4F562426E08533D555761DF18F6304EA87609543956D4",
+    "source_sha256":  "C9E0023B906A3661BB0E9709511E3B3A3177C3169C9223A53D4B6A25E6F9BC06",
+    "np":  "14",
+    "session":  "2026-12-22",
+    "round":  2,
+    "pre_cpu_pct":  17.3,
+    "other_comsol_before":  0,
+    "start":  "2026-12-22T06:37:55",
+    "compile_s":  2.0467353999999998,
+    "wall_s":  53.5257291,
+    "exit":  0,
+    "peak_ws_mb":  959.7,
+    "sampled_private_mib":  1044.7,
+    "killed":  "",
+    "status":  "completed",
+    "rows":  1601
+}

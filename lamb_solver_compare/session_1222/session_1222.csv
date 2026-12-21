@@ -1,0 +1,8 @@
+method,h_mm,dt_ns,runs,cases,solve_s_median,solve_s_min,solve_s_max,spread_pct,wall_s_median,peak_ws_mib_median,error_pct,error_max_rel_dev_between_runs,mesh_part_pct,time_part_pct,sum_pct,linear_iterations_per_step,linear_solves_per_step,max_cpu_pct_before_runs,earlier_runs,session_median_over_earlier
+cg,0.25,31.25,3,p_cg_h250_dt31p25_r2 p_cg_h250_dt31p25_r3 p_cg_h250_dt31p25_r4,22.32,21.51,22.49,4.4,34.41,1014.7,0.3519,0.00e+00,0.3626,0.6966,1.059,17.97,1,16.3,p_cg_h250_dt31p25:2026-12-21:22.34,0.999
+cg,0.25,15.62,3,p_cg_h250_dt15p625 p_cg_h250_dt15p625_r2 p_cg_h250_dt15p625_r3,42.72,42.62,42.88,0.6,53.53,959.7,0.1963,0.00e+00,0.3626,0.1742,0.5368,16.76,1,17.3,,
+cg,0.5,62.5,3,p_cg_h500_dt62p5 p_cg_h500_dt62p5_r2 p_cg_h500_dt62p5_r3,5.213,5.194,5.288,1.8,16.13,966.1,2.953,0.00e+00,5.609,2.786,8.395,18.56,1.001,16.7,,
+dg4,2,,3,p_dg4_h2000_r2 p_dg4_h2000_r3 p_dg4_h2000_r4,34.82,34.81,34.95,0.4,43.2,747.3,0.07045,0.00e+00,,,,,,10.0,p_dg4_h2000:2026-12-20:37.82,0.921
+direct,0.25,31.25,3,p_direct_h250_dt31p25_r2 p_direct_h250_dt31p25_r3 p_direct_h250_dt31p25_r4,33.98,33.49,34.83,3.9,45.06,1040.3,0.3517,0.00e+00,0.3626,0.6965,1.059,,1,16.3,p_direct_h250_dt31p25:2026-12-20:37.65,0.903
+direct,0.25,15.62,3,p_direct_h250_dt15p625_r2 p_direct_h250_dt15p625_r3 p_direct_h250_dt15p625_r4,63.24,63.23,63.93,1.1,74.22,989.8,0.1963,0.00e+00,0.3626,0.1741,0.5367,,1,11.3,p_direct_h250_dt15p625:2026-12-21:64.63,0.979
+direct,0.5,62.5,3,p_direct_h500_dt62p5_r2 p_direct_h500_dt62p5_r3 p_direct_h500_dt62p5_r4,5.309,5.079,5.323,4.6,16.28,942.2,2.953,0.00e+00,5.609,2.786,8.394,,1.001,18.3,p_direct_h500_dt62p5:2026-12-21:5.655,0.939
