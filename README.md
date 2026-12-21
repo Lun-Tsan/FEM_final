@@ -5,6 +5,8 @@
 ## 從哪裡開始看
 
 - `result_tmp.md`：白話版的目前結果、問題與下一步，先看這份。
+- `lamb_solver_compare/final_project/EXPERIMENT_SUMMARY.md`：Codex 在 12/21 補跑 11 筆實驗後寫的總整理，含最新的達標時間與討論。
+- `lamb_solver_compare/final_project/visuals/`：Codex 做的 2D 與 3D 波傳動畫，可直接放進投影片，用法寫在同資料夾的 `README.md`。
 - `lamb_solver_compare/REVIEW_RESPONSE.md`：對外部審查的逐項回覆、目前結論、下一步實驗與預估時間。
 - `lamb_solver_compare/results_v2/ANALYSIS.md`：分析全文，英文。
 - `lamb_solver_compare/results_v2/`：所有表格與圖；`METRICS.md` 說明每個欄位。
@@ -22,8 +24,10 @@
 | `legacy_v1/` | 外部審查時的舊版分析程式 |
 | `review/` | 外部審查報告與它的檢查腳本 |
 | `phase2_drafts/` | 下一階段的程式草稿，尚未審查，不可直接使用 |
+| `final_project/` | Codex 新增的 11 筆實驗：`run.ps1` 排程、`runs/` 原始紀錄、`evaluate.py` 與 `figures.py` 分析、`tables/` 與 `figures/` 輸出 |
+| `final_project/visuals/` | 波傳動畫 MP4、靜態圖、波場資料與重製程式 |
 
-案例名稱：沒有前綴是 2D 有缺口板，`p_` 是 2D 無缺口板，`d3_` 是 3D 半模型，`thr_` 是平行擴展測試。例如 `p_direct_h250_dt31p25` 是無缺口板、MUMPS 直接解、元素大小 250 µm、時間步 31.25 ns。
+案例名稱：沒有前綴是 2D 有缺口板，`p_` 是 2D 無缺口板，`d3_` 是 3D 半模型，`thr_` 是平行擴展測試。例如 `p_direct_h250_dt31p25` 是無缺口板、MUMPS 直接解、元素大小 250 µm、時間步 31.25 ns。Codex 新增的 `p_cg_h250_dt31p25` 這類名稱，`cg` 指有存矩陣、沒有預條件器的隱式共軛梯度法；舊的 `cg1` 是顯式一次元素，兩者不同。
 
 ## 重現分析
 
@@ -37,7 +41,10 @@ python dispersion.py
 
 輸出寫到 `results_v2/`。重新執行模擬需要 COMSOL 6.4，並依安裝位置修改 `run_case.ps1` 裡的路徑。
 
+Codex 的新實驗分析在 `lamb_solver_compare/final_project/` 裡執行 `python -I evaluate.py` 與 `python -I figures.py`，說明見該資料夾的 `README.md`。
+
 ## 說明
 
 - 上傳的日誌與 Java 原始檔裡，本機帳號名稱換成 `<user>`，電腦名稱換成 `<pc>`。分析結果不受影響，已用這份副本重新收集比對過。
 - 編譯產生的 `.class` 檔沒有上傳，可用 COMSOL 的 comsolcompile 重新產生。
+- `final_project/visuals/` 的三個 COMSOL 模型檔 `.mph` 各約 175 到 245 MB，超過 GitHub 單檔 100 MB 的上限，所以沒有上傳，該資料夾 README 裡指向 `.mph` 的連結會打不開。動畫、靜態圖、波場資料 `velocity.npz` 和 COMSOL 原始輸出 `out.txt` 都有上傳，用 `render.py` 就能重做動畫。

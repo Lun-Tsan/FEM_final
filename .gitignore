@@ -3,3 +3,5 @@
 *.class.status
 __pycache__/
 _analyze_tmp/
+# COMSOL model files: each one is over GitHub's 100 MB file limit
+*.mph

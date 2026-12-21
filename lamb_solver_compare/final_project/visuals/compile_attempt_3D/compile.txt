@@ -1,0 +1,7 @@
+Failed to compile java file.
+File: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\final_project\visuals\Plate3D\LambPlate3D.java
+Compilation error on line 297:
+Unhandled exception type IOException
+m.save(outdir+"\\Plate3D.mph");
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ERROR: Compilation failed. For details, see the log file C:\Users\<user>\.comsol\v64\logs\compile7.log

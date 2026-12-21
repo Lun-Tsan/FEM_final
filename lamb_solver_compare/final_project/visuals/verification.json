@@ -1,0 +1,26 @@
+{
+  "Notched": {
+    "source_case": "direct_h250_dt62p5",
+    "output_us": 0.25,
+    "frames": 401,
+    "relative_L2_all_channels_vs_original": 4.6606747446449697e-14,
+    "relative_L2_vertical_grid_vs_receivers": 2.1553793453099314e-08,
+    "max_abs_mm_s": 135.55581665039062
+  },
+  "Pristine": {
+    "source_case": "p_direct_h250_dt62p5",
+    "output_us": 0.25,
+    "frames": 401,
+    "relative_L2_all_channels_vs_original": 4.4976125536309437e-13,
+    "relative_L2_vertical_grid_vs_receivers": 2.4884113265523487e-08,
+    "max_abs_mm_s": 135.55581665039062
+  },
+  "Plate3D": {
+    "source_case": "d3_direct_h1000_dt250",
+    "output_us": 0.25,
+    "frames": 201,
+    "relative_L2_all_channels_vs_original": 0.0,
+    "relative_L2_vertical_grid_vs_receivers": 2.4730289855713493e-08,
+    "max_abs_mm_s": 170.0640869140625
+  }
+}

@@ -1,0 +1,3 @@
+coarse,middle,fine,observed_order,extrapolated_global_pct
+p_direct_h250_dt125,p_direct_h250_dt62p5,p_direct_h250_dt31p25,1.996869848335198,0.3625992631804816
+p_direct_h250_dt62p5,p_direct_h250_dt31p25,p_direct_h250_dt15p625,1.999347783887236,0.3625570694040422

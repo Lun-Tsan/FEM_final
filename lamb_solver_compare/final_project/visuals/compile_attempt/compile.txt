@@ -1,0 +1,11 @@
+Failed to compile java file.
+File: C:\Users\<user>\OneDrive\Desktop\tmp\lamb_solver_compare\final_project\visuals\Notched\LambNotched.java
+Compilation error on line 310:
+Duplicate local variable k
+int k=j*nx+i;
+????^
+Compilation error on line 321:
+Duplicate local variable k
+for(int k=0;k<vals.length;k++){
+????????^
+ERROR: Compilation failed. For details, see the log file C:\Users\<user>\.comsol\v64\logs\compile4.log

@@ -4,6 +4,8 @@
 
 這份結果的分析與文字整理由 Claude 完成，使用 Claude Code，模型為 Claude Opus 5.5。分析程式 `collect.py` 與 `analyze.py` 也是 Claude 寫的。
 
+> **12/21 晚上補充**：Codex 之後又補跑了 11 筆實驗，也做了波傳動畫，整理在 `lamb_solver_compare/final_project/EXPERIMENT_SUMMARY.md`。新實驗刷新了下面 2D 表格的兩列：5% 以內最快的變成 MUMPS，約 6 秒；1% 以內最快的變成有存矩陣、沒有預條件器的共軛梯度法，約 22 秒。下面的待辦清單中，第 2 項已完成，第 3、4 項做了一部分，第 5、6、7 項還沒做。這些新數字出自 Codex 的整理，Claude 還沒有獨立重算。
+
 ## 一句話總結
 
 在 2D 無缺口板上：

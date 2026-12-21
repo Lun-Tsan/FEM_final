@@ -1,0 +1,17 @@
+{
+  "case": "p_mf_h250_dt31p25",
+  "cfg": "method=imp_mf;h=250e-6;dt=31.25e-9;tend=100e-6;notch=0",
+  "template": "LambPlate2D",
+  "template_sha256": "C1984F711FDDE49F53A4F562426E08533D555761DF18F6304EA87609543956D4",
+  "source_sha256": "047588CD2B5FBE0C6DB1877BD579E99E972E75A198EF2FCD3F572F1056E3165A",
+  "np": "14",
+  "start": "2026-12-21T16:24:10",
+  "compile_s": 2.0873356,
+  "wall_s": 121.9198594,
+  "exit": 0,
+  "peak_ws_mb": 1057.1,
+  "sampled_private_mib": 1103.1,
+  "killed": "",
+  "status": "completed",
+  "rows": 1601
+}
