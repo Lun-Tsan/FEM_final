@@ -1,0 +1,13 @@
+h_mm,dt_ns,diff_pct,spread_between_linear_solvers_pct,solvers
+2.0,500.0,42.06,0.00018,"amg,mf,mumps"
+1.0,250.0,23.09,0.00019,"amg,mf,mumps"
+0.5,125.0,5.797,5.1e-05,"amg,cg,mf,mumps"
+0.5,62.5,2.953,0.0001,"amg,mf,mumps"
+0.25,500.0,126.8,0,mumps
+0.25,250.0,42.88,0,mumps
+0.25,125.0,10.76,0,mumps
+0.25,62.5,2.432,6.3e-05,"amg,cg,mf,mumps"
+0.25,31.25,0.3517,0.00021,"amg,cg,mf,mumps"
+0.25,15.625,0.1963,0,mumps
+0.125,62.5,2.762,0,mumps
+0.125,31.25,0.6741,3.1e-06,"amg,mumps"

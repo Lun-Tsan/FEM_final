@@ -1,0 +1,9 @@
+set,h_mm,dt_ns,solver,case,runs,dof,solve_s_median,time_ratio_mumps_over_solver,peak_ws_mib,incr_phys_mib,gpu_devicewide_added_mib_est,cudss_confirmed_in_log
+2d_notched,0.125,31.25,"Implicit, MUMPS",direct_h125_dt31p25,1,103858,96.27,1.00,1180.8,277.0,,
+2d_notched,0.125,31.25,"Implicit, PARDISO",pardiso_h125_dt31p25,1,103858,109,0.88,1306.1,363.0,,
+2d_notched,0.125,31.25,"Implicit, cuDSS (GPU)",cudss_h125_dt31p25,1,103858,74.52,1.29,1482.7,597.0,421.0,yes
+2d_notched,0.25,62.5,"Implicit, MUMPS",direct_h250_dt62p5,2,27978,18.84,1.00,987.7,88.5,,
+2d_notched,0.25,62.5,"Implicit, PARDISO",pardiso_h250_dt62p5,1,27978,17.84,1.06,1035.2,103.0,,
+2d_notched,0.25,62.5,"Implicit, cuDSS (GPU)",cudss_h250_dt62p5,1,27978,14.34,1.31,1289.9,387.0,263.0,yes
+3d_pristine,0.5,125.0,"Implicit, MUMPS",d3_direct_h500_dt125,1,384621,249,1.00,5832.8,4750.0,,
+3d_pristine,0.5,125.0,"Implicit, cuDSS (GPU)",d3_cudss_h500_dt125,1,384621,181.7,1.37,4640.3,3597.0,6045.0,yes

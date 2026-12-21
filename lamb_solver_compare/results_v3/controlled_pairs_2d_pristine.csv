@@ -1,0 +1,29 @@
+h_mm,dt_ns,dof,a,b,differs_in,diff_a_pct,diff_b_pct,solve_a_s,solve_b_s,solve_ratio_b_over_a,runs_a,runs_b,peak_ws_a_mib,peak_ws_b_mib,krylov_it_per_step_a,krylov_it_per_step_b
+2.0,500.0,2042,p_direct_h2000_dt500,p_amg_h2000_dt500,"linear solver: sparse direct against CG with AMG, same assembled matrix",42.06,42.06,1.677,2.37,1.41,1,1,922.8,924.6,,6.0
+2.0,500.0,2042,p_amg_h2000_dt500,p_mf_h2000_dt500,CONFOUNDED: preconditioner and operator storage both differ,42.06,42.06,2.37,11.82,4.99,1,1,924.6,901.9,6.0,154.495
+2.0,500.0,2042,p_direct_h2000_dt500,p_mf_h2000_dt500,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",42.06,42.06,1.677,11.82,7.04,1,1,922.8,901.9,,154.495
+1.0,250.0,4026,p_direct_h1000_dt250,p_amg_h1000_dt250,"linear solver: sparse direct against CG with AMG, same assembled matrix",23.09,23.09,2.014,3.262,1.62,1,1,1024.6,1008.9,,3.38
+1.0,250.0,4026,p_amg_h1000_dt250,p_mf_h1000_dt250,CONFOUNDED: preconditioner and operator storage both differ,23.09,23.09,3.262,11.5,3.53,1,1,1008.9,911.5,3.38,60.555
+1.0,250.0,4026,p_direct_h1000_dt250,p_mf_h1000_dt250,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",23.09,23.09,2.014,11.5,5.71,1,1,1024.6,911.5,,60.555
+0.5,125.0,8010,p_direct_h500_dt125,p_amg_h500_dt125,"linear solver: sparse direct against CG with AMG, same assembled matrix",5.797,5.797,3.723,6.307,1.69,1,1,925.0,937.8,,3.135
+0.5,125.0,8010,p_amg_h500_dt125,p_cg_h500_dt125,"preconditioner: AMG against none, same assembled matrix and Krylov method",5.797,5.797,6.307,3.837,0.61,1,1,937.8,958.3,3.135,24.71
+0.5,125.0,8010,p_cg_h500_dt125,p_mf_h500_dt125,"operator storage: assembled sparse matrix against matrix-free, same Krylov method, no preconditioner",5.797,5.797,3.837,19.1,4.98,1,1,958.3,914.3,24.71,37.246
+0.5,125.0,8010,p_amg_h500_dt125,p_mf_h500_dt125,CONFOUNDED: preconditioner and operator storage both differ,5.797,5.797,6.307,19.1,3.03,1,1,937.8,914.3,3.135,37.246
+0.5,125.0,8010,p_direct_h500_dt125,p_mf_h500_dt125,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",5.797,5.797,3.723,19.1,5.13,1,1,925.0,914.3,,37.246
+0.5,62.5,8010,p_direct_h500_dt62p5,p_amg_h500_dt62p5,"linear solver: sparse direct against CG with AMG, same assembled matrix",2.953,2.953,5.655,9.68,1.71,1,1,920.5,1011.0,,3.009
+0.5,62.5,8010,p_amg_h500_dt62p5,p_mf_h500_dt62p5,CONFOUNDED: preconditioner and operator storage both differ,2.953,2.953,9.68,26.78,2.77,1,1,1011.0,920.0,3.009,28.035
+0.5,62.5,8010,p_direct_h500_dt62p5,p_mf_h500_dt62p5,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",2.953,2.953,5.655,26.78,4.74,1,1,920.5,920.0,,28.035
+0.25,62.5,28018,p_direct_h250_dt62p5,p_amg_h250_dt62p5,"linear solver: sparse direct against CG with AMG, same assembled matrix",2.432,2.432,19.44,37.36,1.92,1,1,986.7,1083.4,,3.034
+0.25,62.5,28018,p_amg_h250_dt62p5,p_cg_h250_dt62p5,"preconditioner: AMG against none, same assembled matrix and Krylov method",2.432,2.432,37.36,12.93,0.35,1,1,1083.4,952.9,3.034,24.445
+0.25,62.5,28018,p_cg_h250_dt62p5,p_mf_h250_dt62p5,"operator storage: assembled sparse matrix against matrix-free, same Krylov method, no preconditioner",2.432,2.432,12.93,78.82,6.1,1,1,952.9,953.0,24.445,37.211
+0.25,62.5,28018,p_amg_h250_dt62p5,p_mf_h250_dt62p5,CONFOUNDED: preconditioner and operator storage both differ,2.432,2.432,37.36,78.82,2.11,1,1,1083.4,953.0,3.034,37.211
+0.25,62.5,28018,p_direct_h250_dt62p5,p_mf_h250_dt62p5,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",2.432,2.432,19.44,78.82,4.05,1,1,986.7,953.0,,37.211
+0.25,31.25,28018,p_direct_h250_dt31p25,p_amg_h250_dt31p25,"linear solver: sparse direct against CG with AMG, same assembled matrix",0.3517,0.3517,37.65,79.35,2.11,1,1,1033.5,999.8,,3.0
+0.25,31.25,28018,p_amg_h250_dt31p25,p_cg_h250_dt31p25,"preconditioner: AMG against none, same assembled matrix and Krylov method",0.3517,0.3519,79.35,22.34,0.28,1,1,999.8,1126.9,3.0,17.974
+0.25,31.25,28018,p_cg_h250_dt31p25,p_mf_h250_dt31p25,"operator storage: assembled sparse matrix against matrix-free, same Krylov method, no preconditioner",0.3519,0.3517,22.34,110.1,4.93,1,1,1126.9,1057.1,17.974,27.549
+0.25,31.25,28018,p_amg_h250_dt31p25,p_mf_h250_dt31p25,CONFOUNDED: preconditioner and operator storage both differ,0.3517,0.3517,79.35,110.1,1.39,1,1,999.8,1057.1,3.0,27.549
+0.25,31.25,28018,p_direct_h250_dt31p25,p_mf_h250_dt31p25,"CONFOUNDED: linear solver, preconditioner and operator storage all differ",0.3517,0.3517,37.65,110.1,2.92,1,1,1033.5,1057.1,,27.549
+0.125,31.25,104034,p_direct_h125_dt31p25,p_amg_h125_dt31p25,"linear solver: sparse direct against CG with AMG, same assembled matrix",0.6741,0.6741,89.91,265.6,2.95,1,1,1149.0,1297.5,,3.001
+0.25,,10010,p_cg1_h250,p_cg1c_h250,CONFOUNDED: mass matrix and stable time step (34.01 against 19.64 ns),123.5,91.95,3.639,8.43,2.32,1,1,842.0,826.3,,
+0.125,,36018,p_cg1_h125,p_cg1c_h125,CONFOUNDED: mass matrix and stable time step (17.01 against 9.818 ns),36.39,24.34,11.15,50.93,4.57,1,1,840.5,833.1,,
+0.0625,,136034,p_cg1_h62p5,p_cg1c_h62p5,CONFOUNDED: mass matrix and stable time step (8.503 against 4.909 ns),9.198,6.093,55.68,221.4,3.98,1,1,934.4,980.0,,

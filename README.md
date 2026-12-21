@@ -6,10 +6,11 @@
 
 - `result_tmp.md`：白話版的目前結果、問題與下一步，先看這份。
 - `lamb_solver_compare/final_project/EXPERIMENT_SUMMARY.md`：Codex 在 12/21 補跑 11 筆實驗後寫的總整理，含最新的達標時間與討論。
+- `lamb_solver_compare/results_v3/CROSSCHECK.md`：Claude 用自己的分析程式重算 Codex 的數字，逐項對照，另外檢查誤差抵銷與新舊兩天的計時落差。
 - `lamb_solver_compare/final_project/visuals/`：Codex 做的 2D 與 3D 波傳動畫，可直接放進投影片，用法寫在同資料夾的 `README.md`。
 - `lamb_solver_compare/REVIEW_RESPONSE.md`：對外部審查的逐項回覆、目前結論、下一步實驗與預估時間。
-- `lamb_solver_compare/results_v2/ANALYSIS.md`：分析全文，英文。
-- `lamb_solver_compare/results_v2/`：所有表格與圖；`METRICS.md` 說明每個欄位。
+- `lamb_solver_compare/results_v3/ANALYSIS.md`：分析全文，英文，含 Codex 的 11 筆。
+- `lamb_solver_compare/results_v3/`：所有表格與圖；`METRICS.md` 說明每個欄位。
 
 ## 資料夾
 
@@ -19,7 +20,9 @@
 | `run_case.ps1`、`sweep_*.ps1`、`overnight.ps1` | 執行單一案例與批次掃描 |
 | `runs/` | 每個案例的原始紀錄：stdout.txt、batch.log、runner.json、產生的 Java 原始檔 |
 | `collect.py`、`analyze.py`、`dispersion.py` | 收集、驗證與分析 |
-| `results_v2/` | 目前的分析輸出 |
+| `crosscheck_codex.py` | 用 results_v3 重算 Codex 表格裡的數字並逐項對照 |
+| `results_v3/` | 目前的分析輸出，含 Codex 的 11 筆 |
+| `results_v2/` | 前一版分析輸出，不含 Codex 的 11 筆；波速驗證 `fig_exp0_dispersion.png` 只在這裡 |
 | `results/` | 舊版輸出，已被 results_v2 取代，只為對照外部審查保留 |
 | `legacy_v1/` | 外部審查時的舊版分析程式 |
 | `review/` | 外部審查報告與它的檢查腳本 |
@@ -34,12 +37,13 @@
 需要 Python 3、numpy、matplotlib。在 `lamb_solver_compare/` 裡執行：
 
 ```
-python collect.py
-python analyze.py
-python dispersion.py
+python -I collect.py --out results_v3 --runs final_project/runs
+python -I analyze.py --out results_v3
+python -I crosscheck_codex.py
+python -I dispersion.py
 ```
 
-輸出寫到 `results_v2/`。重新執行模擬需要 COMSOL 6.4，並依安裝位置修改 `run_case.ps1` 裡的路徑。
+前三行寫到 `results_v3/`，`dispersion.py` 寫到 `results_v2/`。不加 `--out` 與 `--runs` 時，`collect.py` 和 `analyze.py` 照舊只讀 `runs/`、寫到 `results_v2/`。重新執行模擬需要 COMSOL 6.4，並依安裝位置修改 `run_case.ps1` 裡的路徑。
 
 Codex 的新實驗分析在 `lamb_solver_compare/final_project/` 裡執行 `python -I evaluate.py` 與 `python -I figures.py`，說明見該資料夾的 `README.md`。
 

@@ -1,0 +1,459 @@
+section,item,codex,recomputed,rel_diff,status
+runs,d3_amg_h1000_dt250: study s,72.8874276,72.887428,5.49e-09,match
+runs,d3_amg_h1000_dt250: peak MiB,1447,1447,0.00e+00,match
+runs,d3_amg_h1000_dt250: DOF,76143,76143,0.00e+00,match
+runs,d3_amg_h1000_dt250: steps,200,200,0.00e+00,match
+runs,d3_amg_h1000_dt250: linear iterations,1201,1201,0.00e+00,match
+runs,d3_amg_h1000_dt250: linear solves,201,201,0.00e+00,match
+runs,d3_amg_h1000_dt250: difference % (four channels pooled),17.17428018651126,17.17428,1.09e-08,match
+runs,d3_amg_h1000_dt250: worst channel %,32.86902670572387,32.869,8.12e-07,match
+runs,d3_amg_h500_dt125: study s,811.1329311,811.132931,1.23e-10,match
+runs,d3_amg_h500_dt125: peak MiB,3044.4,3044.4,0.00e+00,match
+runs,d3_amg_h500_dt125: DOF,384621,384621,0.00e+00,match
+runs,d3_amg_h500_dt125: steps,400,400,0.00e+00,match
+runs,d3_amg_h500_dt125: linear iterations,2398,2398,0.00e+00,match
+runs,d3_amg_h500_dt125: linear solves,401,401,0.00e+00,match
+runs,d3_amg_h500_dt125: difference % (four channels pooled),4.649852439200537,4.649852,9.45e-08,match
+runs,d3_amg_h500_dt125: worst channel %,8.34480611033987,8.3448,7.32e-07,match
+runs,d3_cg1_h125: study s,1147.457529,1147.457529,0.00e+00,match
+runs,d3_cg1_h125: peak MiB,5596.2,5596.2,0.00e+00,match
+runs,d3_cg1_h125: DOF,4056030,4056030,0.00e+00,match
+runs,d3_cg1_h125: steps,4176,4176,0.00e+00,match
+runs,d3_cg1_h125: difference % (four channels pooled),19.501359200841332,19.501360000000002,4.10e-08,match
+runs,d3_cg1_h125: worst channel %,26.08060606276546,26.081,1.51e-05,match
+runs,d3_cg1_h250: study s,85.8869026,85.886903,4.66e-09,match
+runs,d3_cg1_h250: peak MiB,1686.2,1686.2,0.00e+00,match
+runs,d3_cg1_h250: DOF,612018,612018,0.00e+00,match
+runs,d3_cg1_h250: steps,2506,2506,0.00e+00,match
+runs,d3_cg1_h250: difference % (four channels pooled),65.40500997012377,65.40500999999999,4.57e-10,match
+runs,d3_cg1_h250: worst channel %,85.33881313483015,85.339,2.19e-06,match
+runs,d3_cg1_h500: study s,15.7798257,15.779826,1.90e-08,match
+runs,d3_cg1_h500: peak MiB,1120.1,1120.1,0.00e+00,match
+runs,d3_cg1_h500: DOF,103212,103212,0.00e+00,match
+runs,d3_cg1_h500: steps,1671,1671,0.00e+00,match
+runs,d3_cg1_h500: difference % (four channels pooled),140.14393711927394,140.1439,2.65e-07,match
+runs,d3_cg1_h500: worst channel %,155.91243935331954,155.91,1.56e-05,match
+runs,d3_cg_h1000_dt250: study s,43.7139237,43.713924,6.86e-09,match
+runs,d3_cg_h1000_dt250: peak MiB,1375.4,1375.4,0.00e+00,match
+runs,d3_cg_h1000_dt250: DOF,76143,76143,0.00e+00,match
+runs,d3_cg_h1000_dt250: steps,200,200,0.00e+00,match
+runs,d3_cg_h1000_dt250: linear iterations,14831,14831,0.00e+00,match
+runs,d3_cg_h1000_dt250: linear solves,201,201,0.00e+00,match
+runs,d3_cg_h1000_dt250: difference % (four channels pooled),17.174253993333092,17.17425,2.33e-07,match
+runs,d3_cg_h1000_dt250: worst channel %,32.868034831349014,32.868,1.06e-06,match
+runs,d3_cudss_h500_dt125: study s,181.6856059,181.685606,5.50e-10,match
+runs,d3_cudss_h500_dt125: peak MiB,4640.3,4640.3,0.00e+00,match
+runs,d3_cudss_h500_dt125: DOF,384621,384621,0.00e+00,match
+runs,d3_cudss_h500_dt125: steps,400,400,0.00e+00,match
+runs,d3_cudss_h500_dt125: difference % (four channels pooled),4.649849155849157,4.649849000000001,3.35e-08,match
+runs,d3_cudss_h500_dt125: worst channel %,8.344818575693473,8.3448,2.23e-06,match
+runs,d3_dg4_h1000: study s,4853.690686,4853.690686,0.00e+00,match
+runs,d3_dg4_h1000: peak MiB,4108.7,4108.7,0.00e+00,match
+runs,d3_dg4_h1000: DOF,5022000,5022000,0.00e+00,match
+runs,d3_dg4_h1000: steps,9446,9446,0.00e+00,match
+runs,d3_dg4_h2000: study s,1206.599389,1206.599389,0.00e+00,match
+runs,d3_dg4_h2000: peak MiB,1721.4,1721.4,0.00e+00,match
+runs,d3_dg4_h2000: DOF,1491750,1491750,0.00e+00,match
+runs,d3_dg4_h2000: steps,9446,9446,0.00e+00,match
+runs,d3_dg4_h2000: difference % (four channels pooled),0.06941109082435917,0.06941109000000001,1.19e-08,match
+runs,d3_dg4_h2000: worst channel %,0.17722159452819264,0.17722000000000002,9.00e-06,match
+runs,d3_dg4_h4000: study s,406.0774726,406.077473,9.85e-10,match
+runs,d3_dg4_h4000: peak MiB,1077.4,1077.4,0.00e+00,match
+runs,d3_dg4_h4000: DOF,425250,425250,0.00e+00,match
+runs,d3_dg4_h4000: steps,9446,9446,0.00e+00,match
+runs,d3_dg4_h4000: difference % (four channels pooled),1.307072547497013,1.307073,3.46e-07,match
+runs,d3_dg4_h4000: worst channel %,1.9385235763108417,1.9385,1.22e-05,match
+runs,d3_direct_h1000_dt250: study s,34.3657915,34.365792,1.45e-08,match
+runs,d3_direct_h1000_dt250: peak MiB,1747.3,1747.3,0.00e+00,match
+runs,d3_direct_h1000_dt250: DOF,76143,76143,0.00e+00,match
+runs,d3_direct_h1000_dt250: steps,200,200,0.00e+00,match
+runs,d3_direct_h1000_dt250: difference % (four channels pooled),17.174247073557517,17.17425,1.70e-07,match
+runs,d3_direct_h1000_dt250: worst channel %,32.86918335789825,32.869,5.58e-06,match
+runs,d3_direct_h500_dt125: study s,248.9841545,248.984154,2.01e-09,match
+runs,d3_direct_h500_dt125: peak MiB,5832.8,5832.8,0.00e+00,match
+runs,d3_direct_h500_dt125: DOF,384621,384621,0.00e+00,match
+runs,d3_direct_h500_dt125: steps,400,400,0.00e+00,match
+runs,d3_direct_h500_dt125: difference % (four channels pooled),4.649849155849161,4.649849000000001,3.35e-08,match
+runs,d3_direct_h500_dt125: worst channel %,8.344818575693473,8.3448,2.23e-06,match
+runs,d3_mf_h1000_dt250: study s,492.7205194,492.720519,8.12e-10,match
+runs,d3_mf_h1000_dt250: peak MiB,1187.4,1187.4,0.00e+00,match
+runs,d3_mf_h1000_dt250: DOF,76143,76143,0.00e+00,match
+runs,d3_mf_h1000_dt250: steps,200,200,0.00e+00,match
+runs,d3_mf_h1000_dt250: linear iterations,33310,33310,0.00e+00,match
+runs,d3_mf_h1000_dt250: linear solves,400,400,0.00e+00,match
+runs,d3_mf_h1000_dt250: difference % (four channels pooled),17.1743344665428,17.174329999999998,2.60e-07,match
+runs,d3_mf_h1000_dt250: worst channel %,32.86902252424416,32.869,6.85e-07,match
+runs,d3_mf_h500_dt125: study s,5346.509158,5346.509158,0.00e+00,match
+runs,d3_mf_h500_dt125: peak MiB,1844.1,1844.1,0.00e+00,match
+runs,d3_mf_h500_dt125: DOF,384621,384621,0.00e+00,match
+runs,d3_mf_h500_dt125: steps,400,400,0.00e+00,match
+runs,d3_mf_h500_dt125: linear iterations,55525,55525,0.00e+00,match
+runs,d3_mf_h500_dt125: linear solves,787,787,0.00e+00,match
+runs,d3_mf_h500_dt125: difference % (four channels pooled),4.649886341005083,4.649886,7.33e-08,match
+runs,d3_mf_h500_dt125: worst channel %,8.344563036011314,8.3446,4.43e-06,match
+runs,p_amg_h1000_dt250: study s,3.2619828,3.261983,6.13e-08,match
+runs,p_amg_h1000_dt250: peak MiB,1008.9,1008.9,0.00e+00,match
+runs,p_amg_h1000_dt250: DOF,4026,4026,0.00e+00,match
+runs,p_amg_h1000_dt250: steps,400,400,0.00e+00,match
+runs,p_amg_h1000_dt250: linear iterations,1352,1352,0.00e+00,match
+runs,p_amg_h1000_dt250: linear solves,401,401,0.00e+00,match
+runs,p_amg_h1000_dt250: difference % (four channels pooled),23.08955710210892,23.089560000000002,1.26e-07,match
+runs,p_amg_h1000_dt250: worst channel %,34.33919338012276,34.339,5.63e-06,match
+runs,p_amg_h125_dt31p25: study s,265.5803291,265.580329,3.77e-10,match
+runs,p_amg_h125_dt31p25: peak MiB,1297.5,1297.5,0.00e+00,match
+runs,p_amg_h125_dt31p25: DOF,104034,104034,0.00e+00,match
+runs,p_amg_h125_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_amg_h125_dt31p25: linear iterations,9602,9602,0.00e+00,match
+runs,p_amg_h125_dt31p25: linear solves,3201,3201,0.00e+00,match
+runs,p_amg_h125_dt31p25: difference % (four channels pooled),0.6741484797777916,0.6741485,3.00e-08,match
+runs,p_amg_h125_dt31p25: worst channel %,0.9019971100141999,0.902,3.20e-06,match
+runs,p_amg_h2000_dt500: study s,2.3701252,2.370125,8.44e-08,match
+runs,p_amg_h2000_dt500: peak MiB,924.6,924.6,0.00e+00,match
+runs,p_amg_h2000_dt500: DOF,2042,2042,0.00e+00,match
+runs,p_amg_h2000_dt500: steps,200,200,0.00e+00,match
+runs,p_amg_h2000_dt500: linear iterations,1200,1200,0.00e+00,match
+runs,p_amg_h2000_dt500: linear solves,201,201,0.00e+00,match
+runs,p_amg_h2000_dt500: difference % (four channels pooled),42.05887712437413,42.05888,6.84e-08,match
+runs,p_amg_h2000_dt500: worst channel %,57.89834510049198,57.898,5.96e-06,match
+runs,p_amg_h250_dt31p25: study s,79.3460442,79.346044,2.52e-09,match
+runs,p_amg_h250_dt31p25: peak MiB,999.8,999.8,0.00e+00,match
+runs,p_amg_h250_dt31p25: DOF,28018,28018,0.00e+00,match
+runs,p_amg_h250_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_amg_h250_dt31p25: linear iterations,9601,9601,0.00e+00,match
+runs,p_amg_h250_dt31p25: linear solves,3201,3201,0.00e+00,match
+runs,p_amg_h250_dt31p25: difference % (four channels pooled),0.3516536385452957,0.35165359999999996,1.10e-07,match
+runs,p_amg_h250_dt31p25: worst channel %,0.4867343284070351,0.48673,8.89e-06,match
+runs,p_amg_h250_dt62p5: study s,37.3556318,37.355632,5.35e-09,match
+runs,p_amg_h250_dt62p5: peak MiB,1083.4,1083.4,0.00e+00,match
+runs,p_amg_h250_dt62p5: DOF,28018,28018,0.00e+00,match
+runs,p_amg_h250_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_amg_h250_dt62p5: linear iterations,4857,4857,0.00e+00,match
+runs,p_amg_h250_dt62p5: linear solves,1602,1602,0.00e+00,match
+runs,p_amg_h250_dt62p5: difference % (four channels pooled),2.4324782955528175,2.432478,1.22e-07,match
+runs,p_amg_h250_dt62p5: worst channel %,3.2436168916600874,3.2436,5.21e-06,match
+runs,p_amg_h500_dt125: study s,6.307376,6.307376,0.00e+00,match
+runs,p_amg_h500_dt125: peak MiB,937.8,937.8,0.00e+00,match
+runs,p_amg_h500_dt125: DOF,8010,8010,0.00e+00,match
+runs,p_amg_h500_dt125: steps,800,800,0.00e+00,match
+runs,p_amg_h500_dt125: linear iterations,2508,2508,0.00e+00,match
+runs,p_amg_h500_dt125: linear solves,801,801,0.00e+00,match
+runs,p_amg_h500_dt125: difference % (four channels pooled),5.797148397950436,5.797148,6.86e-08,match
+runs,p_amg_h500_dt125: worst channel %,8.077640511779244,8.0776,5.02e-06,match
+runs,p_amg_h500_dt62p5: study s,9.6795629,9.679563,1.03e-08,match
+runs,p_amg_h500_dt62p5: peak MiB,1011.0,1011.0,0.00e+00,match
+runs,p_amg_h500_dt62p5: DOF,8010,8010,0.00e+00,match
+runs,p_amg_h500_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_amg_h500_dt62p5: linear iterations,4817,4817,0.00e+00,match
+runs,p_amg_h500_dt62p5: linear solves,1602,1602,0.00e+00,match
+runs,p_amg_h500_dt62p5: difference % (four channels pooled),2.952855322888536,2.952855,1.09e-07,match
+runs,p_amg_h500_dt62p5: worst channel %,4.684660034266735,4.6847,8.53e-06,match
+runs,p_cg1_h125: study s,11.1492138,11.149214,1.79e-08,match
+runs,p_cg1_h125: peak MiB,840.5,840.5,0.00e+00,match
+runs,p_cg1_h125: DOF,36018,36018,0.00e+00,match
+runs,p_cg1_h125: steps,5881,5881,0.00e+00,match
+runs,p_cg1_h125: difference % (four channels pooled),36.39216681829468,36.39217,8.74e-08,match
+runs,p_cg1_h125: worst channel %,50.39719213573329,50.397000000000006,3.81e-06,match
+runs,p_cg1_h250: study s,3.6392296,3.63923,1.10e-07,match
+runs,p_cg1_h250: peak MiB,842,842,0.00e+00,match
+runs,p_cg1_h250: DOF,10010,10010,0.00e+00,match
+runs,p_cg1_h250: steps,2941,2941,0.00e+00,match
+runs,p_cg1_h250: difference % (four channels pooled),123.48028819183585,123.48030000000001,9.56e-08,match
+runs,p_cg1_h250: worst channel %,168.4039946549972,168.4,2.37e-05,match
+runs,p_cg1_h31p25: study s,420.9966313,420.996631,7.13e-10,match
+runs,p_cg1_h31p25: peak MiB,1135.7,1135.7,0.00e+00,match
+runs,p_cg1_h31p25: DOF,528066,528066,0.00e+00,match
+runs,p_cg1_h31p25: steps,23521,23521,0.00e+00,match
+runs,p_cg1_h31p25: difference % (four channels pooled),2.301882729641332,2.301883,1.17e-07,match
+runs,p_cg1_h31p25: worst channel %,3.1859548448174775,3.186,1.42e-05,match
+runs,p_cg1_h500: study s,2.0910139,2.091014,4.78e-08,match
+runs,p_cg1_h500: peak MiB,815.8,815.8,0.00e+00,match
+runs,p_cg1_h500: DOF,3006,3006,0.00e+00,match
+runs,p_cg1_h500: steps,1471,1471,0.00e+00,match
+runs,p_cg1_h500: difference % (four channels pooled),153.02308911814058,153.0231,7.11e-08,match
+runs,p_cg1_h500: worst channel %,159.64007454257234,159.64000000000001,4.67e-07,match
+runs,p_cg1_h62p5: study s,55.6764457,55.676446,5.39e-09,match
+runs,p_cg1_h62p5: peak MiB,934.4,934.4,0.00e+00,match
+runs,p_cg1_h62p5: DOF,136034,136034,0.00e+00,match
+runs,p_cg1_h62p5: steps,11761,11761,0.00e+00,match
+runs,p_cg1_h62p5: difference % (four channels pooled),9.198168837146854,9.198169,1.77e-08,match
+runs,p_cg1_h62p5: worst channel %,12.734225721115772,12.734000000000002,1.77e-05,match
+runs,p_cg1c_h125: study s,50.9276416,50.927642,7.85e-09,match
+runs,p_cg1c_h125: peak MiB,833.1,833.1,0.00e+00,match
+runs,p_cg1c_h125: DOF,36018,36018,0.00e+00,match
+runs,p_cg1c_h125: steps,10186,10186,0.00e+00,match
+runs,p_cg1c_h125: difference % (four channels pooled),24.3387525685539,24.33875,1.06e-07,match
+runs,p_cg1c_h125: worst channel %,33.68958817624455,33.69,1.22e-05,match
+runs,p_cg1c_h250: study s,8.4302902,8.43029,2.37e-08,match
+runs,p_cg1c_h250: peak MiB,826.3,826.3,0.00e+00,match
+runs,p_cg1c_h250: DOF,10010,10010,0.00e+00,match
+runs,p_cg1c_h250: steps,5093,5093,0.00e+00,match
+runs,p_cg1c_h250: difference % (four channels pooled),91.94800073034963,91.948,7.94e-09,match
+runs,p_cg1c_h250: worst channel %,127.02191998642529,127.02,1.51e-05,match
+runs,p_cg1c_h62p5: study s,221.3690716,221.369072,1.81e-09,match
+runs,p_cg1c_h62p5: peak MiB,980,980,0.00e+00,match
+runs,p_cg1c_h62p5: DOF,136034,136034,0.00e+00,match
+runs,p_cg1c_h62p5: steps,20371,20371,0.00e+00,match
+runs,p_cg1c_h62p5: difference % (four channels pooled),6.092656382447303,6.092656,6.28e-08,match
+runs,p_cg1c_h62p5: worst channel %,8.42519469289459,8.4252,6.30e-07,match
+runs,p_cg_h250_dt31p25: study s,22.3418879,22.341888,4.48e-09,match
+runs,p_cg_h250_dt31p25: peak MiB,1126.9,1126.9,0.00e+00,match
+runs,p_cg_h250_dt31p25: DOF,28018,28018,0.00e+00,match
+runs,p_cg_h250_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_cg_h250_dt31p25: linear iterations,57516,57516,0.00e+00,match
+runs,p_cg_h250_dt31p25: linear solves,3201,3201,0.00e+00,match
+runs,p_cg_h250_dt31p25: difference % (four channels pooled),0.35186642390154405,0.35186639999999997,6.79e-08,match
+runs,p_cg_h250_dt31p25: worst channel %,0.4873776904738908,0.48738000000000004,4.74e-06,match
+runs,p_cg_h250_dt62p5: study s,12.9266443,12.926644,2.32e-08,match
+runs,p_cg_h250_dt62p5: peak MiB,952.9,952.9,0.00e+00,match
+runs,p_cg_h250_dt62p5: DOF,28018,28018,0.00e+00,match
+runs,p_cg_h250_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_cg_h250_dt62p5: linear iterations,39136,39136,0.00e+00,match
+runs,p_cg_h250_dt62p5: linear solves,1602,1602,0.00e+00,match
+runs,p_cg_h250_dt62p5: difference % (four channels pooled),2.4324400128282857,2.43244,5.27e-09,match
+runs,p_cg_h250_dt62p5: worst channel %,3.2436382168208744,3.2436,1.18e-05,match
+runs,p_cg_h500_dt125: study s,3.8367242,3.836724,5.21e-08,match
+runs,p_cg_h500_dt125: peak MiB,958.3,958.3,0.00e+00,match
+runs,p_cg_h500_dt125: DOF,8010,8010,0.00e+00,match
+runs,p_cg_h500_dt125: steps,800,800,0.00e+00,match
+runs,p_cg_h500_dt125: linear iterations,19768,19768,0.00e+00,match
+runs,p_cg_h500_dt125: linear solves,801,801,0.00e+00,match
+runs,p_cg_h500_dt125: difference % (four channels pooled),5.797185479213734,5.797185,8.27e-08,match
+runs,p_cg_h500_dt125: worst channel %,8.079286979421191,8.0793,1.61e-06,match
+runs,p_dg4_h1000: study s,57.8165743,57.816574,5.19e-09,match
+runs,p_dg4_h1000: peak MiB,735,735,0.00e+00,match
+runs,p_dg4_h1000: DOF,62750,62750,0.00e+00,match
+runs,p_dg4_h1000: steps,16229,16229,0.00e+00,match
+runs,p_dg4_h1000: difference % (four channels pooled),0.0013067881561800992,0.001306788,1.20e-07,match
+runs,p_dg4_h1000: worst channel %,0.003165745021485673,0.0031657,1.42e-05,match
+runs,p_dg4_h2000: study s,37.819047,37.819047,0.00e+00,match
+runs,p_dg4_h2000: peak MiB,742.7,742.7,0.00e+00,match
+runs,p_dg4_h2000: DOF,31750,31750,0.00e+00,match
+runs,p_dg4_h2000: steps,16229,16229,0.00e+00,match
+runs,p_dg4_h2000: difference % (four channels pooled),0.07045376263520024,0.07045375999999999,3.74e-08,match
+runs,p_dg4_h2000: worst channel %,0.14742362803739276,0.14742,2.46e-05,match
+runs,p_dg4_h250: study s,1006.94157,1006.94157,0.00e+00,match
+runs,p_dg4_h250: peak MiB,915.1,915.1,0.00e+00,match
+runs,p_dg4_h250: DOF,500000,500000,0.00e+00,match
+runs,p_dg4_h250: steps,32457,32457,0.00e+00,match
+runs,p_dg4_h4000: study s,29.7802348,29.780235,6.72e-09,match
+runs,p_dg4_h4000: peak MiB,684.1,684.1,0.00e+00,match
+runs,p_dg4_h4000: DOF,16500,16500,0.00e+00,match
+runs,p_dg4_h4000: steps,16229,16229,0.00e+00,match
+runs,p_dg4_h4000: difference % (four channels pooled),4.073424403716639,4.073424,9.91e-08,match
+runs,p_dg4_h4000: worst channel %,5.6161410994111245,5.6161,7.32e-06,match
+runs,p_dg4_h500: study s,113.985533,113.985533,0.00e+00,match
+runs,p_dg4_h500: peak MiB,783.1,783.1,0.00e+00,match
+runs,p_dg4_h500: DOF,125000,125000,0.00e+00,match
+runs,p_dg4_h500: steps,16229,16229,0.00e+00,match
+runs,p_dg4_h500: difference % (four channels pooled),4.127301634037841e-05,4.127302e-05,8.87e-08,match
+runs,p_dg4_h500: worst channel %,9.412487837421063e-05,9.4125e-05,1.29e-06,match
+runs,p_direct_h1000_dt250: study s,2.014047,2.014047,0.00e+00,match
+runs,p_direct_h1000_dt250: peak MiB,1024.6,1024.6,0.00e+00,match
+runs,p_direct_h1000_dt250: DOF,4026,4026,0.00e+00,match
+runs,p_direct_h1000_dt250: steps,400,400,0.00e+00,match
+runs,p_direct_h1000_dt250: difference % (four channels pooled),23.089444261849305,23.08944,1.85e-07,match
+runs,p_direct_h1000_dt250: worst channel %,34.33819161898385,34.338,5.58e-06,match
+runs,p_direct_h125_dt31p25: study s,89.9146061,89.914606,1.11e-09,match
+runs,p_direct_h125_dt31p25: peak MiB,1149,1149,0.00e+00,match
+runs,p_direct_h125_dt31p25: DOF,104034,104034,0.00e+00,match
+runs,p_direct_h125_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_direct_h125_dt31p25: difference % (four channels pooled),0.6741453974334596,0.6741454,3.81e-09,match
+runs,p_direct_h125_dt31p25: worst channel %,0.9019609406912467,0.9019599999999999,1.04e-06,match
+runs,p_direct_h125_dt62p5: study s,43.4808914,43.480891,9.20e-09,match
+runs,p_direct_h125_dt62p5: peak MiB,1139.6,1139.6,0.00e+00,match
+runs,p_direct_h125_dt62p5: DOF,104034,104034,0.00e+00,match
+runs,p_direct_h125_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_direct_h125_dt62p5: difference % (four channels pooled),2.7623468676399785,2.762347,4.79e-08,match
+runs,p_direct_h125_dt62p5: worst channel %,3.698486405503089,3.6984999999999997,3.68e-06,match
+runs,p_direct_h2000_dt500: study s,1.6771891,1.677189,5.96e-08,match
+runs,p_direct_h2000_dt500: peak MiB,922.8,922.8,0.00e+00,match
+runs,p_direct_h2000_dt500: DOF,2042,2042,0.00e+00,match
+runs,p_direct_h2000_dt500: steps,200,200,0.00e+00,match
+runs,p_direct_h2000_dt500: difference % (four channels pooled),42.05881885149305,42.058820000000004,2.73e-08,match
+runs,p_direct_h2000_dt500: worst channel %,57.89836578040365,57.898,6.32e-06,match
+runs,p_direct_h250_dt125: study s,10.1484238,10.148424,1.97e-08,match
+runs,p_direct_h250_dt125: peak MiB,988.4,988.4,0.00e+00,match
+runs,p_direct_h250_dt125: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt125: steps,800,800,0.00e+00,match
+runs,p_direct_h250_dt125: difference % (four channels pooled),10.758367967375134,10.758370000000001,1.89e-07,match
+runs,p_direct_h250_dt125: worst channel %,14.392034632216113,14.392,2.41e-06,match
+runs,p_direct_h250_dt15p625: study s,64.6338822,64.633882,3.09e-09,match
+runs,p_direct_h250_dt15p625: peak MiB,977.5,977.5,0.00e+00,match
+runs,p_direct_h250_dt15p625: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt15p625: steps,6400,6400,0.00e+00,match
+runs,p_direct_h250_dt15p625: difference % (four channels pooled),0.19632006858400514,0.1963201,1.60e-07,match
+runs,p_direct_h250_dt15p625: worst channel %,0.3109257445593892,0.31093000000000004,1.37e-05,match
+runs,p_direct_h250_dt250: study s,5.9268164,5.926816,6.75e-08,match
+runs,p_direct_h250_dt250: peak MiB,980.2,980.2,0.00e+00,match
+runs,p_direct_h250_dt250: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt250: steps,400,400,0.00e+00,match
+runs,p_direct_h250_dt250: difference % (four channels pooled),42.883413371869715,42.88341,7.86e-08,match
+runs,p_direct_h250_dt250: worst channel %,57.413664086719265,57.414,5.85e-06,match
+runs,p_direct_h250_dt31p25: study s,37.6490997,37.6491,7.97e-09,match
+runs,p_direct_h250_dt31p25: peak MiB,1033.5,1033.5,0.00e+00,match
+runs,p_direct_h250_dt31p25: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_direct_h250_dt31p25: difference % (four channels pooled),0.3516965233212011,0.35169649999999997,6.63e-08,match
+runs,p_direct_h250_dt31p25: worst channel %,0.4868949718778277,0.48689,1.02e-05,match
+runs,p_direct_h250_dt500: study s,4.0957608,4.095761,4.88e-08,match
+runs,p_direct_h250_dt500: peak MiB,986.1,986.1,0.00e+00,match
+runs,p_direct_h250_dt500: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt500: steps,200,200,0.00e+00,match
+runs,p_direct_h250_dt500: difference % (four channels pooled),126.81678067628295,126.8168,1.52e-07,match
+runs,p_direct_h250_dt500: worst channel %,164.51738015339438,164.52,1.59e-05,match
+runs,p_direct_h250_dt62p5: study s,19.4416074,19.441607,2.06e-08,match
+runs,p_direct_h250_dt62p5: peak MiB,986.7,986.7,0.00e+00,match
+runs,p_direct_h250_dt62p5: DOF,28018,28018,0.00e+00,match
+runs,p_direct_h250_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_direct_h250_dt62p5: difference % (four channels pooled),2.432475776212375,2.4324760000000003,9.20e-08,match
+runs,p_direct_h250_dt62p5: worst channel %,3.2435860673646113,3.2436,4.30e-06,match
+runs,p_direct_h500_dt125: study s,3.7231571,3.723157,2.69e-08,match
+runs,p_direct_h500_dt125: peak MiB,925,925,0.00e+00,match
+runs,p_direct_h500_dt125: DOF,8010,8010,0.00e+00,match
+runs,p_direct_h500_dt125: steps,800,800,0.00e+00,match
+runs,p_direct_h500_dt125: difference % (four channels pooled),5.797139947370681,5.79714,9.08e-09,match
+runs,p_direct_h500_dt125: worst channel %,8.077867494415749,8.0779,4.02e-06,match
+runs,p_direct_h500_dt62p5: study s,5.6547136,5.654714,7.07e-08,match
+runs,p_direct_h500_dt62p5: peak MiB,920.5,920.5,0.00e+00,match
+runs,p_direct_h500_dt62p5: DOF,8010,8010,0.00e+00,match
+runs,p_direct_h500_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_direct_h500_dt62p5: difference % (four channels pooled),2.952871160308044,2.952871,5.43e-08,match
+runs,p_direct_h500_dt62p5: worst channel %,4.6850089804674235,4.6850000000000005,1.92e-06,match
+runs,p_mf_h1000_dt250: study s,11.501852,11.501852,0.00e+00,match
+runs,p_mf_h1000_dt250: peak MiB,911.5,911.5,0.00e+00,match
+runs,p_mf_h1000_dt250: DOF,4026,4026,0.00e+00,match
+runs,p_mf_h1000_dt250: steps,400,400,0.00e+00,match
+runs,p_mf_h1000_dt250: linear iterations,24222,24222,0.00e+00,match
+runs,p_mf_h1000_dt250: linear solves,401,401,0.00e+00,match
+runs,p_mf_h1000_dt250: difference % (four channels pooled),23.089368528692145,23.089370000000002,6.37e-08,match
+runs,p_mf_h1000_dt250: worst channel %,34.337356479371415,34.337,1.04e-05,match
+runs,p_mf_h2000_dt500: study s,11.8156698,11.81567,1.69e-08,match
+runs,p_mf_h2000_dt500: peak MiB,901.9,901.9,0.00e+00,match
+runs,p_mf_h2000_dt500: DOF,2042,2042,0.00e+00,match
+runs,p_mf_h2000_dt500: steps,200,200,0.00e+00,match
+runs,p_mf_h2000_dt500: linear iterations,30899,30899,0.00e+00,match
+runs,p_mf_h2000_dt500: linear solves,400,400,0.00e+00,match
+runs,p_mf_h2000_dt500: difference % (four channels pooled),42.058702778802854,42.0587,6.61e-08,match
+runs,p_mf_h2000_dt500: worst channel %,57.89825016477764,57.898,4.32e-06,match
+runs,p_mf_h250_dt31p25: study s,110.0970104,110.09701,3.63e-09,match
+runs,p_mf_h250_dt31p25: peak MiB,1057.1,1057.1,0.00e+00,match
+runs,p_mf_h250_dt31p25: DOF,28018,28018,0.00e+00,match
+runs,p_mf_h250_dt31p25: steps,3200,3200,0.00e+00,match
+runs,p_mf_h250_dt31p25: linear iterations,88156,88156,0.00e+00,match
+runs,p_mf_h250_dt31p25: linear solves,3201,3201,0.00e+00,match
+runs,p_mf_h250_dt31p25: difference % (four channels pooled),0.35170971780765276,0.35170969999999996,5.06e-08,match
+runs,p_mf_h250_dt31p25: worst channel %,0.48680461638094064,0.4868,9.48e-06,match
+runs,p_mf_h250_dt62p5: study s,78.8151731,78.815173,1.27e-09,match
+runs,p_mf_h250_dt62p5: peak MiB,953,953,0.00e+00,match
+runs,p_mf_h250_dt62p5: DOF,28018,28018,0.00e+00,match
+runs,p_mf_h250_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_mf_h250_dt62p5: linear iterations,59575,59575,0.00e+00,match
+runs,p_mf_h250_dt62p5: linear solves,1602,1602,0.00e+00,match
+runs,p_mf_h250_dt62p5: difference % (four channels pooled),2.432414541674676,2.4324149999999998,1.88e-07,match
+runs,p_mf_h250_dt62p5: worst channel %,3.2437250939589566,3.2437,7.74e-06,match
+runs,p_mf_h500_dt125: study s,19.0962239,19.096224,5.24e-09,match
+runs,p_mf_h500_dt125: peak MiB,914.3,914.3,0.00e+00,match
+runs,p_mf_h500_dt125: DOF,8010,8010,0.00e+00,match
+runs,p_mf_h500_dt125: steps,800,800,0.00e+00,match
+runs,p_mf_h500_dt125: linear iterations,29797,29797,0.00e+00,match
+runs,p_mf_h500_dt125: linear solves,801,801,0.00e+00,match
+runs,p_mf_h500_dt125: difference % (four channels pooled),5.79719056905455,5.797191,7.43e-08,match
+runs,p_mf_h500_dt125: worst channel %,8.07813622447847,8.078100000000001,4.48e-06,match
+runs,p_mf_h500_dt62p5: study s,26.7825139,26.782514,3.73e-09,match
+runs,p_mf_h500_dt62p5: peak MiB,920.0,920.0,0.00e+00,match
+runs,p_mf_h500_dt62p5: DOF,8010,8010,0.00e+00,match
+runs,p_mf_h500_dt62p5: steps,1601,1601,0.00e+00,match
+runs,p_mf_h500_dt62p5: linear iterations,44884,44884,0.00e+00,match
+runs,p_mf_h500_dt62p5: linear solves,1602,1602,0.00e+00,match
+runs,p_mf_h500_dt62p5: difference % (four channels pooled),2.9527688245182393,2.952769,5.94e-08,match
+runs,p_mf_h500_dt62p5: worst channel %,4.685147302460011,4.685099999999999,1.01e-05,match
+runs,valid pristine runs here that Codex's table lacks,none,none,,match
+fastest,"amg, 10 %: case",p_amg_h500_dt125,p_amg_h500_dt125,,match
+fastest,"amg, 10 %: study s",6.307376,6.307,5.96e-05,match
+fastest,"amg, 5 %: case",p_amg_h500_dt62p5,p_amg_h500_dt62p5,,match
+fastest,"amg, 5 %: study s",9.6795629,9.68,4.52e-05,match
+fastest,"amg, 1 %: case",p_amg_h250_dt31p25,p_amg_h250_dt31p25,,match
+fastest,"amg, 1 %: study s",79.3460442,79.35,4.99e-05,match
+fastest,"cg, 10 %: case",p_cg_h500_dt125,p_cg_h500_dt125,,match
+fastest,"cg, 10 %: study s",3.8367242,3.837,7.19e-05,match
+fastest,"cg, 5 %: case",p_cg_h250_dt62p5,p_cg_h250_dt62p5,,match
+fastest,"cg, 5 %: study s",12.9266443,12.93,2.60e-04,match
+fastest,"cg, 1 %: case",p_cg_h250_dt31p25,p_cg_h250_dt31p25,,match
+fastest,"cg, 1 %: study s",22.3418879,22.34,8.45e-05,match
+fastest,"cg1, 10 %: case",p_cg1_h62p5,p_cg1_h62p5,,match
+fastest,"cg1, 10 %: study s",55.6764457,55.68,6.38e-05,match
+fastest,"cg1, 5 %: case",p_cg1_h31p25,p_cg1_h31p25,,match
+fastest,"cg1, 5 %: study s",420.9966313,421,8.00e-06,match
+fastest,"cg1, 1 %",not reached,not reached,,match
+fastest,"cg1c, 10 %: case",p_cg1c_h62p5,p_cg1c_h62p5,,match
+fastest,"cg1c, 10 %: study s",221.3690716,221.4,1.40e-04,match
+fastest,"cg1c, 5 %",not reached,not reached,,match
+fastest,"cg1c, 1 %",not reached,not reached,,match
+fastest,"dg4, 10 %: case",p_dg4_h4000,p_dg4_h4000,,match
+fastest,"dg4, 10 %: study s",29.7802348,29.78,7.88e-06,match
+fastest,"dg4, 5 %: case",p_dg4_h4000,p_dg4_h4000,,match
+fastest,"dg4, 5 %: study s",29.7802348,29.78,7.88e-06,match
+fastest,"dg4, 1 %: case",p_dg4_h2000,p_dg4_h2000,,match
+fastest,"dg4, 1 %: study s",37.819047,37.82,2.52e-05,match
+fastest,"direct, 10 %: case",p_direct_h500_dt125,p_direct_h500_dt125,,match
+fastest,"direct, 10 %: study s",3.7231571,3.723,4.22e-05,match
+fastest,"direct, 5 %: case",p_direct_h500_dt62p5,p_direct_h500_dt62p5,,match
+fastest,"direct, 5 %: study s",5.6547136,5.655,5.06e-05,match
+fastest,"direct, 1 %: case",p_direct_h250_dt31p25,p_direct_h250_dt31p25,,match
+fastest,"direct, 1 %: study s",37.6490997,37.65,2.39e-05,match
+fastest,"mf, 10 %: case",p_mf_h500_dt125,p_mf_h500_dt125,,match
+fastest,"mf, 10 %: study s",19.0962239,19.1,1.98e-04,match
+fastest,"mf, 5 %: case",p_mf_h500_dt62p5,p_mf_h500_dt62p5,,match
+fastest,"mf, 5 %: study s",26.7825139,26.78,9.39e-05,match
+fastest,"mf, 1 %: case",p_mf_h250_dt31p25,p_mf_h250_dt31p25,,match
+fastest,"mf, 1 %: study s",110.0970104,110.1,2.72e-05,match
+cg pairs,p_mf_h500_dt125 / p_cg_h500_dt125: time ratio,4.977220906313776,4.97722119182928,5.74e-08,match
+cg pairs,p_mf_h500_dt125 / p_cg_h500_dt125: iterations per step ratio,1.507335087009308,1.5073249696479158,6.71e-06,match
+cg pairs,p_mf_h500_dt125 / p_cg_h500_dt125: waveform difference,1.4314649160457443e-05,1.4314626326325932e-05,1.60e-06,match
+cg pairs,p_mf_h250_dt62p5 / p_cg_h250_dt62p5: time ratio,6.097110067459657,6.097110201224695,2.19e-08,match
+cg pairs,p_mf_h250_dt62p5 / p_cg_h250_dt62p5: iterations per step ratio,1.5222557236304168,1.5222335856003273,1.45e-05,match
+cg pairs,p_mf_h250_dt62p5 / p_cg_h250_dt62p5: waveform difference,8.439662018918544e-06,8.439633841517106e-06,3.34e-06,match
+cg pairs,p_mf_h250_dt31p25 / p_cg_h250_dt31p25: time ratio,4.9278293263659245,4.927829286405876,8.11e-09,match
+cg pairs,p_mf_h250_dt31p25 / p_cg_h250_dt31p25: iterations per step ratio,1.5327213297169484,1.532713920106821,4.83e-06,match
+cg pairs,p_mf_h250_dt31p25 / p_cg_h250_dt31p25: waveform difference,9.879474584817549e-06,9.879462365244592e-06,1.24e-06,match
+cg pairs,d3_mf_h1000_dt250 / d3_cg_h1000_dt250: time ratio,11.271477774025579,11.271477687521259,7.67e-09,match
+cg pairs,d3_mf_h1000_dt250 / d3_cg_h1000_dt250: iterations per step ratio,2.2459712763805544,2.2459712763805544,0.00e+00,match
+cg pairs,d3_mf_h1000_dt250 / d3_cg_h1000_dt250: waveform difference,1.6668888978887435e-05,1.6668862117574182e-05,1.61e-06,match
+time order,"p_direct_h250_dt125, p_direct_h250_dt62p5, p_direct_h250_dt31p25: observed order",1.996869848335198,1.996869848335198,0.00e+00,match
+time order,"p_direct_h250_dt125, p_direct_h250_dt62p5, p_direct_h250_dt31p25: extrapolated difference %",0.3625992631804816,0.3625992631804816,0.00e+00,match
+time order,"p_direct_h250_dt62p5, p_direct_h250_dt31p25, p_direct_h250_dt15p625: observed order",1.999347783887236,1.999347783887236,0.00e+00,match
+time order,"p_direct_h250_dt62p5, p_direct_h250_dt31p25, p_direct_h250_dt15p625: extrapolated difference %",0.3625570694040422,0.3625570694040422,0.00e+00,match
+time order,"h 0.125 mm, dt 62.5 and 31.25 ns extrapolated: difference %",0.0276,0.027597579887076947,8.77e-05,match
+session drift,"p_direct_h250_dt15p625, 6400 steps: measured against the older session's line",,"64.63 s measured, 74.31 s predicted (11.4 ms per step + 1.04 s, 3 runs)",-13.0 %,note
+session drift,"p_direct_h500_dt62p5 against p_direct_h500_dt125: time per step, start-up included",,3.532 against 4.654 ms,-24.1 %,note
+session drift,"p_direct_h125_dt62p5 against p_direct_h125_dt31p25: time per step, start-up included",,27.16 against 28.1 ms,-3.3 %,note
+cancellation,"direct, 10 %: fastest p_direct_h500_dt125",,yes: at the same dt the finer mesh of p_direct_h250_dt125 misses the target (10.76 %),,note
+cancellation,"direct, 10 %: fastest without cancellation",,"p_direct_h500_dt62p5, 5.655 s",,note
+cancellation,"direct, 10 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 11.14 %)",,"p_direct_h500_dt62p5, sum 8.394 %, 5.655 s",,note
+cancellation,"direct, 5 %: fastest p_direct_h500_dt62p5",,"yes: without its time error this mesh would differ by at least 5.345 % (at dt 125 ns its time error, about 11.14 %, exceeds its difference, 5.797 %, by that much)",,note
+cancellation,"direct, 5 %: fastest without cancellation",,"p_direct_h250_dt62p5, 19.44 s",,note
+cancellation,"direct, 5 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 2.786 %)",,"p_direct_h250_dt62p5, sum 3.148 %, 19.44 s",,note
+cancellation,"direct, 1 %: fastest p_direct_h250_dt31p25",,no,,ok
+cancellation,"direct, 1 %: fastest if the errors added (fastest: mesh part 0.3626 %, time part 0.6965 %)",,"p_direct_h250_dt15p625, sum 0.5367 %, 64.63 s",,note
+cancellation,"amg, 10 %: fastest p_amg_h500_dt125",,yes: at the same dt the finer mesh of p_direct_h250_dt125 misses the target (10.76 %),,note
+cancellation,"amg, 10 %: fastest without cancellation",,"p_amg_h500_dt62p5, 9.68 s",,note
+cancellation,"amg, 10 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 11.14 %)",,"p_amg_h500_dt62p5, sum 8.394 %, 9.68 s",,note
+cancellation,"amg, 5 %: fastest p_amg_h500_dt62p5",,"yes: without its time error this mesh would differ by at least 5.345 % (at dt 125 ns its time error, about 11.14 %, exceeds its difference, 5.797 %, by that much)",,note
+cancellation,"amg, 5 %: fastest without cancellation",,"p_amg_h250_dt62p5, 37.36 s",,note
+cancellation,"amg, 5 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 2.785 %)",,"p_amg_h250_dt62p5, sum 3.148 %, 37.36 s",,note
+cancellation,"amg, 1 %: fastest p_amg_h250_dt31p25",,no,,ok
+cancellation,"amg, 1 %: fastest if the errors added (fastest: mesh part 0.3626 %, time part 0.6965 %)",,"p_amg_h125_dt31p25, sum 0.7237 %, 265.6 s",,note
+cancellation,"cg, 10 %: fastest p_cg_h500_dt125",,yes: at the same dt the finer mesh of p_direct_h250_dt125 misses the target (10.76 %),,note
+cancellation,"cg, 10 %: fastest without cancellation",,"p_cg_h250_dt62p5, 12.93 s",,note
+cancellation,"cg, 10 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 11.14 %)",,"p_cg_h250_dt62p5, sum 3.148 %, 12.93 s",,note
+cancellation,"cg, 5 %: fastest p_cg_h250_dt62p5",,no,,ok
+cancellation,"cg, 1 %: fastest p_cg_h250_dt31p25",,no,,ok
+cancellation,"cg, 1 %: fastest if the errors added (fastest: mesh part 0.3626 %, time part 0.6966 %)",,none of the configurations that meet it,,note
+cancellation,"mf, 10 %: fastest p_mf_h500_dt125",,yes: at the same dt the finer mesh of p_direct_h250_dt125 misses the target (10.76 %),,note
+cancellation,"mf, 10 %: fastest without cancellation",,"p_mf_h500_dt62p5, 26.78 s",,note
+cancellation,"mf, 10 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 11.14 %)",,"p_mf_h500_dt62p5, sum 8.395 %, 26.78 s",,note
+cancellation,"mf, 5 %: fastest p_mf_h500_dt62p5",,"yes: without its time error this mesh would differ by at least 5.345 % (at dt 125 ns its time error, about 11.14 %, exceeds its difference, 5.797 %, by that much)",,note
+cancellation,"mf, 5 %: fastest without cancellation",,"p_mf_h250_dt62p5, 78.82 s",,note
+cancellation,"mf, 5 %: fastest if the errors added (fastest: mesh part 5.609 %, time part 2.786 %)",,"p_mf_h250_dt62p5, sum 3.148 %, 78.82 s",,note
+cancellation,"mf, 1 %: fastest p_mf_h250_dt31p25",,no,,ok
+cancellation,"mf, 1 %: fastest if the errors added (fastest: mesh part 0.3626 %, time part 0.6965 %)",,none of the configurations that meet it,,note

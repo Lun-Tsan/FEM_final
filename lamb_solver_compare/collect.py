@@ -1,10 +1,11 @@
 """Collect the Lamb-plate runs: validate every run, tabulate it, compare it with a numerical reference.
 
 Usage (from the lamb_solver_compare folder):
-    python -I collect.py [--out DIR] [--ref CASE ...] [--list]
+    python -I collect.py [--out DIR] [--ref CASE ...] [--runs DIR ...] [--list]
 
-Reads   runs/<case>/stdout.txt, batch.log, runner.json, compile.txt and file times. Nothing under runs/ is
-        written, and the old results/ folder is never written either.
+Reads   runs/<case>/stdout.txt, batch.log, runner.json, compile.txt and file times, and the same files in every
+        extra run folder given with --runs (for example final_project/runs). A case name may appear in only one
+        folder. Nothing in a run folder is written, and the old results/ folder is never written either.
 Writes  into DIR (default results_v2/):
   summary.csv            one row per run folder, valid or not
   validity.csv           case, kind, status, valid, reasons: the audit trail of what was excluded and why
@@ -24,7 +25,8 @@ reference can be trusted is in reference_report.csv; analyze.py turns that into 
 
 References: the defaults below are always used, so regenerating the summary cannot drop a model's
 reference by accident. --ref CASE adds a reference or replaces the default for that case's model.
-Exit code: 0, or 2 when a reference named with --ref is missing or not valid, or 3 when runs/ is empty.
+Exit code: 0, or 2 when a reference named with --ref is missing or not valid, 3 when runs/ is empty or a
+--runs folder does not exist, 4 when a case name appears in two run folders.
 """
 import argparse
 import csv
@@ -342,7 +344,7 @@ def run_status(d, runner, so, now):
     return "completed"
 
 
-def load_run(case, d, now):
+def load_run(case, d, now, source="runs"):
     so = parse_stdout(read_text(os.path.join(d, "stdout.txt")))
     lg = parse_log(read_text(os.path.join(d, "batch.log")))
     rj = os.path.join(d, "runner.json")
@@ -384,6 +386,7 @@ def load_run(case, d, now):
         set_name = "%dd_%s (from the folder name)" % (dim, "notched" if guess == 1 else "pristine")
     h, dt, tend, dtout, study_run = num("h"), num("dt"), num("tend"), num("dtout"), num("solve_s")
     key, variant = method_id(meta, cfg) if meta else ("unknown", "")
+    np_explicit = False
     if status == "completed":
         for k in ("method", "h", "tend", "dtout", "notch", "solve_s", "rows"):
             if k not in meta:
@@ -453,8 +456,7 @@ def load_run(case, d, now):
             reasons.append("cores_unverified")
         if req and lg.get("cores") is not None and req.isdigit() and int(req) != lg["cores"]:
             reasons.append("cores_mismatch:%s_requested_%d_used" % (req, lg["cores"]))
-        if kind == "benchmark" and req:
-            reasons.append("np_set_on_benchmark_name")
+        np_explicit = kind == "benchmark" and bool(req)    # judged in main() against the sweeps, which name no count
         if mt and lg.get("cores") is not None and int(mt.group(2)) != lg["cores"]:
             reasons.append("name_np_mismatch")
         if key == "cudss" and not lg.get("cudss_used"):
@@ -522,7 +524,7 @@ def load_run(case, d, now):
         return "" if v is None else round(v, nd)
 
     row = {
-        "case": case, "kind": kind, "status": status, "valid": int(valid), "invalid_reasons": ";".join(reasons),
+        "case": case, "source": source, "kind": kind, "status": status, "valid": int(valid), "invalid_reasons": ";".join(reasons),
         "notes": ";".join(notes), "set": set_name, "is_reference": 0, "is_reference_config": 0, "dim": dim,
         "notch": "" if notch is None else notch, "template": template,
         "method": meta.get("method", ""), "method_key": key, "variant": variant, "order": meta.get("order", ""),
@@ -565,12 +567,12 @@ def load_run(case, d, now):
     clean = valid and sig is not None and sig.ndim == 2 and sig.shape[1] == 5
     return {"row": row, "sig": sig if clean else None, "hdr": so["hdr"], "model": model, "valid": valid,
             "key": key, "variant": variant, "h": h, "dt": dt, "tend": tend, "step": lg.get("stepsize"),
-            "config": config, "kind": kind}
+            "config": config, "kind": kind, "np_explicit": np_explicit}
 
 
-def broken_run(case, err):
+def broken_run(case, err, source="runs"):
     named = NAME.match(case)
-    return {"row": {"case": case, "kind": kind_of(case), "status": "incomplete", "valid": 0,
+    return {"row": {"case": case, "source": source, "kind": kind_of(case), "status": "incomplete", "valid": 0,
                     "invalid_reasons": "collect_error:%s:%s" % (type(err).__name__, str(err)[:120]),
                     "set": "", "method_key": "unknown", "stop_note": "", "config_id": "broken:" + case},
             "sig": None, "hdr": None, "model": None, "valid": False, "key": "unknown", "variant": "", "h": None,
@@ -611,7 +613,10 @@ applicable or not available; `unavailable` means the existing runs do not record
   values finite, no channel with almost no signal, thread count read from the log and as requested, cuDSS
   confirmed by the log for cuDSS runs, implicit step size in the log equal to the requested dt, time and memory
   measured, no non-standard cfg option, and the folder name agrees with the reported model, method, h and dt.
+  A benchmark run that names its thread count (np) is valid only if that count equals the core count the
+  sweeps used without naming one; notes then says so.
   invalid_reasons lists every failed check. Analyses use valid rows only.
+- source: the run folder the case came from: runs, or an extra folder given with --runs.
 - is_reference: the run is a reference. is_reference_config: the run has the same configuration as a reference
   (a repeat of it); neither gets an error.
 
@@ -692,6 +697,7 @@ def main():
     ap = argparse.ArgumentParser(description="Collect and validate the Lamb-plate runs.")
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--ref", action="append", default=[])
+    ap.add_argument("--runs", action="append", default=[], help="extra run folder read after runs/ (repeatable)")
     ap.add_argument("--list", action="store_true")
     args = ap.parse_args()
     out = os.path.realpath(os.path.abspath(args.out))
@@ -703,24 +709,51 @@ def main():
         except ValueError:
             return False
 
-    if inside(out, RUNS) or inside(out, OLD_RESULTS):
-        sys.exit("refusing to write into runs/ or results/")
+    run_dirs = [RUNS] + [os.path.realpath(os.path.abspath(p)) for p in args.runs]
+    if any(inside(out, d) for d in run_dirs) or inside(out, OLD_RESULTS):
+        sys.exit("refusing to write into a run folder or into results/")
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if not os.path.isdir(RUNS) or not any(os.path.isdir(os.path.join(RUNS, c)) for c in os.listdir(RUNS)):
         print("no run folders in", RUNS)
         sys.exit(3)
+    for d in run_dirs[1:]:
+        if not os.path.isdir(d):
+            print("no such run folder:", d)
+            sys.exit(3)
     sigdir = os.path.join(out, "signals")
     os.makedirs(sigdir, exist_ok=True)
     now = time.time()
 
-    runs = {}
-    for case in sorted(os.listdir(RUNS)):
-        d = os.path.join(RUNS, case)
-        if os.path.isdir(d):
+    runs, where = {}, {}
+    for folder in run_dirs:
+        source = os.path.relpath(folder, HERE).replace(os.sep, "/")
+        for case in sorted(os.listdir(folder)):
+            d = os.path.join(folder, case)
+            if not os.path.isdir(d):
+                continue
+            if case in runs:
+                print("case %s is in both %s and %s" % (case, where[case], source))
+                sys.exit(4)
+            where[case] = source
             try:
-                runs[case] = load_run(case, d, now)
+                runs[case] = load_run(case, d, now, source)
             except Exception as e:                       # one odd folder must not stop the collection
-                runs[case] = broken_run(case, e)
+                runs[case] = broken_run(case, e, source)
+
+    # A benchmark run that names its thread count is comparable with the sweeps only if the count equals the one
+    # the sweeps used without naming it (COMSOL's default on this machine); otherwise it is excluded.
+    default_cores = {rec["row"]["cores_used"] for rec in runs.values()
+                     if rec["valid"] and rec["kind"] == "benchmark" and not rec.get("np_explicit")}
+    for case, rec in runs.items():
+        if not rec.get("np_explicit"):
+            continue
+        row = rec["row"]
+        req = str(row.get("np_requested", ""))
+        if req.isdigit() and row.get("cores_used") not in ("", None) and int(req) == row["cores_used"] and row["cores_used"] in default_cores:
+            row["notes"] = ";".join(x for x in (row["notes"], "np %s named, the core count the sweeps used by default" % req) if x)
+        else:
+            row["invalid_reasons"] = ";".join(x for x in (row["invalid_reasons"], "np_set_on_benchmark_name") if x)
+            rec["valid"], rec["sig"], row["valid"] = False, None, 0
 
     # references: defaults first, then --ref; a later one replaces an earlier one for the same model
     notes, ref_of_model, bad_cli = [], {}, []

@@ -39,6 +39,7 @@ RUNS = os.path.join(HERE, "runs")
 OLD_RESULTS = os.path.join(HERE, "results")
 CL = 5856.0                      # longitudinal wave speed of the steel [m/s]
 TARGETS = (0.10, 0.05, 0.01)
+TIME_ORDER_TOL = 0.02   # a step enters the mesh-error bound only if its observed time order is 2 within 1 %
 FLOOR_FACTOR = 3.0               # a target below FLOOR_FACTOR x (reference's last change) is below its resolution
 ERR_TIE = 1e-3                   # errors within 0.1 % of each other (relative) are equal for the Pareto fronts
 TIME_TIE = 0.10                  # solve times within 10 % are not resolved by single runs
@@ -90,7 +91,7 @@ FACTS = {
 }
 ORDER = list(METHODS)
 SETS = (("2d_pristine", "2D pristine plate"), ("2d_notched", "2D notched plate"), ("3d_pristine", "3D half model, pristine plate"))
-OWN_PATTERNS = (r"^fig_(?!exp0_).*\.png$", r"^(cost_at_error|pareto|convergence|error_model|controlled_pairs|implicit_error_grid|temporal_self)_.*\.csv$",
+OWN_PATTERNS = (r"^fig_(?!exp0_).*\.png$", r"^(cost_at_error|pareto|convergence|error_model|controlled_pairs|implicit_error_grid|temporal_self|error_split)_.*\.csv$",
                 r"^(krylov_iterations|thread_scaling|direct_solvers|timing_repeats|methods|notch_transmission|repeat_candidates)\.csv$",
                 r"^ANALYSIS\.md$")
 
@@ -232,11 +233,28 @@ def ladder_estimate(lad, eps):
     return None, "not reached on the ladder"
 
 
-def cost_at_error(cands, ref):
+def cost_at_error(cands, ref, mesh_lb=None, split=None):
     rows = []
     last = ref["last"] if ref else None
     status = ref["status"] if ref else "unknown"
     imp = [p for p in cands if p["mid"] in IMPLICIT]
+
+    def rests(q, eps):
+        """Why an implicit entry meets the target only because its time and mesh errors cancel, or ''. Explicit runs
+        step at their stability limit, so their time error cannot be varied alone and they are not checked."""
+        if q["mid"] not in IMPLICIT or q["dt"] is None:
+            return ""
+        why = []
+        finer = sorted((x for x in imp if x["dt"] is not None and abs(x["dt"] - q["dt"]) < 1e-9 and x["h"] < q["h"] and x["err"] > eps),
+                       key=lambda x: x["h"])
+        if finer:
+            why.append("at the same dt the finer mesh of %s misses the target (%s)" % (finer[0]["case"], pct(finer[0]["err"])))
+        b = (mesh_lb or {}).get(q["h"])
+        if b and b[0] > eps:
+            why.append("without its time error this mesh would differ by at least %s (at dt %g ns its time error, about %s, "
+                       "exceeds its difference, %s, by that much)" % (pct(b[0]), b[1], pct(b[2]), pct(b[3])))
+        return ("yes: " + "; ".join(why)) if why else ""
+
     for mid in method_order(cands):
         pts = [p for p in cands if p["mid"] == mid]
         cheapest = min(pts, key=lambda p: p["solve"])
@@ -273,9 +291,23 @@ def cost_at_error(cands, ref):
                     tn.append("possibly disturbed: " + f["possibly_disturbed"])
                 row["timing_note"] = "; ".join(tn)
                 if mid in IMPLICIT and f["dt"] is not None:
-                    finer = sorted((q for q in imp if q["dt"] is not None and abs(q["dt"] - f["dt"]) < 1e-9 and q["h"] < f["h"] and q["err"] > eps),
-                                   key=lambda q: q["h"])
-                    row["rests_on_cancellation"] = ("yes: at the same dt the finer mesh of %s misses the target (%s)" % (finer[0]["case"], pct(finer[0]["err"]))) if finer else ""
+                    row["rests_on_cancellation"] = rests(f, eps)
+                    clean = [p for p in ok if not rests(p, eps)]
+                    c = min(clean, key=lambda p: (p["solve"], p["mem"] if p["mem"] is not None else 0)) if clean else None
+                    row["fastest_without_cancellation_case"] = c["case"] if c else "none of the configurations that meet it"
+                    row["fastest_without_cancellation_err_pct"] = ("%.4g" % (c["err"] * 100)) if c else ""
+                    row["fastest_without_cancellation_solve_s"] = ("%.4g" % c["solve"]) if c else ""
+                    row["fastest_without_cancellation_peak_ws_mib"] = c["mem"] if c else ""
+                    if split:
+                        sp = split.get(f["case"])
+                        row["fastest_mesh_part_pct"] = ("%.4g" % (sp[0] * 100)) if sp else ""
+                        row["fastest_time_part_pct"] = ("%.4g" % (sp[1] * 100)) if sp else ""
+                        safe = [p for p in ok if p["case"] in split and sum(split[p["case"]]) <= eps]
+                        c2 = min(safe, key=lambda p: (p["solve"], p["mem"] if p["mem"] is not None else 0)) if safe else None
+                        row["fastest_if_errors_add_case"] = c2["case"] if c2 else "none of the configurations that meet it"
+                        row["fastest_if_errors_add_sum_pct"] = ("%.4g" % (sum(split[c2["case"]]) * 100)) if c2 else ""
+                        row["fastest_if_errors_add_solve_s"] = ("%.4g" % c2["solve"]) if c2 else ""
+                        row["fastest_if_errors_add_peak_ws_mib"] = c2["mem"] if c2 else ""
                 for tag, b in (("fastest", f), ("fastest_wall", fw), ("leanest", lean)):
                     row.update({tag + "_case": b["case"] if b else "", tag + "_h_mm": b["h"] if b else "",
                                 tag + "_dt_ns": (("%g" % b["dt"]) if b["dt"] is not None else ("stability limit, %.4g" % b["step"] if b["step"] is not None else "stability limit, unknown")) if b else "",
@@ -481,7 +513,93 @@ def time_corrected_check(out, data, set_name, ref_name):
         return None
     corr = (b[:, 1:] - a[:, 1:]) / 3.0
     d = float(np.linalg.norm(f[:, 1:] + corr - r[:, 1:]) / np.linalg.norm(r[:, 1:]))
-    return {"case": by[(hmin, dtm)]["case"], "raw": by[(hmin, dtm)]["err"], "corrected": d, "dt": dtm, "from_h": hc}
+    return {"case": by[(hmin, dtm)]["case"], "raw": by[(hmin, dtm)]["err"], "corrected": d, "dt": dtm, "from_h": hc, "h": hmin}
+
+
+def mesh_error_lower_bounds(out, cands, ref_name):
+    """Lower bound on each implicit mesh's error without its time error, from the triangle inequality: if T(dt) is the
+    time error at step dt and E(dt) the difference from the reference, the mesh's own error is at least T(dt) - E(dt),
+    for every dt run on that mesh. T is estimated at order 2 from the difference to the smallest step on the same mesh,
+    T(dt) = D dt^2 / (dt^2 - dt_min^2), as in temporal_self. That estimate holds only where the time error behaves at order 2,
+    and the bound is a small difference of two large numbers at a large step, so a step is used only if its observed order
+    with the next two smaller steps on the mesh is 2 within TIME_ORDER_TOL; the second-smallest step, which has no such
+    triple, is used unchecked. Returns {h: (bound, dt, T, E)} for meshes with two or more steps; fractions, not per cent."""
+    refsig = read_signal(out, ref_name) if ref_name else None
+    if refsig is None:
+        return {}
+    grid = {}
+    for p in cands:
+        if p["mid"] in IMPLICIT and p["dt"] is not None:
+            g = grid.get((p["h"], p["dt"]))
+            if g is None or (p["mid"] == "direct" and g["mid"] != "direct"):
+                grid[(p["h"], p["dt"])] = p
+    bounds = {}
+    for h in sorted({h for h, _ in grid}):
+        ser = sorted(((dt, grid[(h, dt)]) for hh, dt in grid if hh == h), key=lambda x: -x[0])
+        if len(ser) < 2:
+            continue
+        dtm = ser[-1][0]
+        sig = {dt: read_signal(out, p["case"]) for dt, p in ser}
+        finest = sig[dtm]
+        if finest is None or finest.shape != refsig.shape:
+            continue
+        best = None
+        for i, (dt0, p0) in enumerate(ser[:-1]):
+            s0 = sig[dt0]
+            if s0 is None or s0.shape != finest.shape:
+                continue
+            if i + 2 < len(ser):
+                (dt1, _), (dt2, _) = ser[i + 1], ser[i + 2]
+                s1, s2 = sig[dt1], sig[dt2]
+                if s1 is None or s2 is None or abs(dt0 / dt1 - dt1 / dt2) > 1e-6 * (dt0 / dt1):
+                    continue
+                n12 = float(np.linalg.norm(s1[:, 1:] - s2[:, 1:]))
+                if n12 <= 0 or abs(math.log(float(np.linalg.norm(s0[:, 1:] - s1[:, 1:])) / n12) / math.log(dt0 / dt1) - 2.0) > TIME_ORDER_TOL:
+                    continue
+            d = float(np.sqrt(((s0[:, 1:] - finest[:, 1:]) ** 2).sum() / (refsig[:, 1:] ** 2).sum()))
+            t = d * dt0 ** 2 / (dt0 ** 2 - dtm ** 2)
+            if best is None or t - p0["err"] > best[0]:
+                best = (t - p0["err"], dt0, t, p0["err"])
+        if best is not None:
+            bounds[h] = best
+    return bounds
+
+
+def error_split(out, cands, ref_name):
+    """Each implicit run's difference split into a mesh part and a time part. On every implicit mesh with two or more
+    steps, the two smallest steps dt_f < dt_c give that mesh's time-converged solution at order 2,
+    u_mesh = u_f + (u_f - u_c) / ((dt_c / dt_f)^2 - 1). The mesh part is |u_mesh - reference| and a run's time part is
+    |u - u_mesh|, both relative to the reference's norm. By the triangle inequality the run's difference is at most their
+    sum whatever the signs, so a sum within the target means the run meets it without help from cancelling errors.
+    Returns ({h: (mesh part, dt_c, dt_f)}, {case: (mesh part, time part)}), fractions, not per cent."""
+    refsig = read_signal(out, ref_name) if ref_name else None
+    if refsig is None:
+        return {}, {}
+    grid = {}
+    for p in cands:
+        if p["mid"] in IMPLICIT and p["dt"] is not None:
+            g = grid.get((p["h"], p["dt"]))
+            if g is None or (p["mid"] == "direct" and g["mid"] != "direct"):
+                grid[(p["h"], p["dt"])] = p
+    nref = float(np.linalg.norm(refsig[:, 1:]))
+    meshes, runs = {}, {}
+    for h in sorted({h for h, _ in grid}):
+        steps = sorted(dt for hh, dt in grid if hh == h)
+        if len(steps) < 2:
+            continue
+        dtf, dtc = steps[0], steps[1]
+        uf, uc = read_signal(out, grid[(h, dtf)]["case"]), read_signal(out, grid[(h, dtc)]["case"])
+        if uf is None or uc is None or not (uf.shape == uc.shape == refsig.shape):
+            continue
+        um = uf[:, 1:] + (uf[:, 1:] - uc[:, 1:]) / ((dtc / dtf) ** 2 - 1.0)
+        s = float(np.linalg.norm(um - refsig[:, 1:])) / nref
+        meshes[h] = (s, dtc, dtf)
+        for p in cands:
+            if p["mid"] in IMPLICIT and p["dt"] is not None and p["h"] == h:
+                u = read_signal(out, p["case"])
+                if u is not None and u.shape == refsig.shape:
+                    runs[p["case"]] = (s, float(np.linalg.norm(u[:, 1:] - um)) / nref)
+    return meshes, runs
 
 
 def style(ax, xlabel, ylabel):
@@ -624,10 +742,11 @@ def main():
                 r.get("closest_other_family", "").split(" | ")[0] or "none"))
             tc = time_corrected_check(out, data, s, r["reference"])
             if tc:
+                where = ("on the same h = %g mm mesh" % tc["from_h"] if abs(tc["from_h"] - tc["h"]) < 1e-12 else
+                         "on the h = %g mm mesh, assuming the time error does not depend on the mesh" % tc["from_h"])
                 md.append("  Cross-check: the finest implicit run %s differs from the reference by %s; with its time error removed (estimated "
-                          "on the h = %g mm mesh from dt %g and %g ns, order 2, assuming the time error does not depend on the mesh) it differs "
-                          "by %s. The raw figure includes cancelling time and mesh errors." % (
-                              tc["case"], pct(tc["raw"]), tc["from_h"], 2 * tc["dt"], tc["dt"], pct(tc["corrected"])))
+                          "%s from dt %g and %g ns, order 2) it differs by %s. The raw figure includes cancelling time and mesh errors." % (
+                              tc["case"], pct(tc["raw"]), where, 2 * tc["dt"], tc["dt"], pct(tc["corrected"])))
     md.append("")
 
     nt = notch_transmission(out, data)
@@ -711,8 +830,17 @@ def main():
                    "from it are not confirmed.", ""]
 
         # ---- best achieved ----
-        rows = cost_at_error(cands, ref)
+        mesh_lb = mesh_error_lower_bounds(out, cands, ref_txt) if rstat == "credible" else {}
+        split_mesh, split = error_split(out, cands, ref_txt) if rstat == "credible" else ({}, {})
+        rows = cost_at_error(cands, ref, mesh_lb, split)
         write_csv(T("cost_at_error_%s.csv" % set_name), rows)
+        if split:
+            write_csv(T("error_split_%s.csv" % set_name), [
+                {"case": p["case"], "method": p["mid"], "h_mm": p["h"], "dt_ns": "%g" % p["dt"], "difference_pct": "%.4g" % (p["err"] * 100),
+                 "mesh_part_pct": "%.4g" % (split[p["case"]][0] * 100), "time_part_pct": "%.4g" % (split[p["case"]][1] * 100),
+                 "sum_pct": "%.4g" % (sum(split[p["case"]]) * 100), "solve_s": "%.4g" % p["solve"],
+                 "mesh_part_from_dt_ns": "%g and %g" % split_mesh[p["h"]][1:]}
+                for p in sorted((p for p in cands if p["case"] in split), key=lambda p: (-p["h"], -p["dt"], ORDER.index(p["mid"])))])
         print("fastest measured configuration with difference <= target, then the leanest within the memory scatter:")
         for r in rows:
             if r.get("fastest_case"):
@@ -732,9 +860,18 @@ def main():
                "not run; the implicit solvers give the same difference on the same (h, dt), so those entries are coverage gaps, not "
                "results. Leanest = the fastest among configurations within max(150 MiB, 10 %%) of the lowest peak working set: 2D "
                "peaks are dominated by COMSOL's own baseline; identical runs differ by up to about 80 MiB and runs on one mesh and "
-               "solver by up to about 170 MiB. `relies on error cancellation`: for implicit entries, the same time step on a finer "
-               "mesh misses the target, so the entry depends on the time and mesh errors cancelling. `margin` = difference + reference's "
-               "last change <= target. `ladder estimate` is the earlier interpolation along one refinement path, shown only for comparison."
+               "solver by up to about 170 MiB. `relies on error cancellation`, for implicit entries: the same time step on a finer "
+               "mesh misses the target, or (where the reference is credible) the mesh's own error is already above the target, by the "
+               "lower bound time error minus difference at some step on that mesh (time error at order 2 from the same mesh's smallest "
+               "step, at steps whose observed order with the next two smaller steps is 2 within 1 %%). Such an entry meets the target only because its time and mesh errors cancel, and another step on the same mesh "
+               "may miss it. `fastest without cancellation` is the fastest entry that neither check flags. `fastest if the errors "
+               "added` is stricter: each implicit run's difference is split into a mesh part, the difference of its mesh's "
+               "time-converged solution (order-2 extrapolation from the mesh's two smallest steps), and a time part, its distance to "
+               "that solution; the entry shown is the fastest whose two parts add up to no more than the target, so it meets the "
+               "target whatever the signs of the two errors (error_split_<set>.csv lists every run). Explicit runs step at their "
+               "stability limit, so their time error cannot be varied alone and they are not checked. `margin` = difference + "
+               "reference's last change <= target. `ladder estimate` is the earlier interpolation along one refinement path, shown only "
+               "for comparison."
                % ", ".join("%s %d" % (short(m), tested[m]) for m in method_order(cands)), "",
                md_table(rows, [("label", "method"), ("target_pct", "target %"), ("configs_meeting", "meet"), ("state", "state"),
                                ("fastest_case", "fastest case"), ("fastest_err_pct", "its difference %"), ("fastest_solve_s", "solve s"),
@@ -742,7 +879,27 @@ def main():
                                ("leanest_peak_ws_mib", "peak MiB"), ("leanest_solve_s", "its solve s"), ("margin_check", "margin"),
                                ("not_run_but_met_by_another_implicit_solver", "not run here, met by another implicit solver"),
                                ("rests_on_cancellation", "relies on error cancellation"),
+                               ("fastest_without_cancellation_case", "fastest without cancellation"),
+                               ("fastest_without_cancellation_solve_s", "its solve s"),
+                               ("fastest_mesh_part_pct", "fastest: mesh part %"), ("fastest_time_part_pct", "time part %"),
+                               ("fastest_if_errors_add_case", "fastest if the errors added"), ("fastest_if_errors_add_sum_pct", "its sum %"),
+                               ("fastest_if_errors_add_solve_s", "its solve s"),
                                ("ladder_estimate_solve_s", "ladder estimate s"), ("timing_note", "timing")]), ""]
+        if mesh_lb:
+            md += ["Mesh error without the time error, lower bounds from the triangle inequality (implicit, by mesh): " +
+                   "; ".join("h %g mm at least %s (dt %g ns: time error about %s, difference %s)" % (h, pct(b[0]), b[1], pct(b[2]), pct(b[3]))
+                             for h, b in sorted(mesh_lb.items())) + ".", ""]
+        if split_mesh:
+            below = ["h %g mm" % h for h, s in sorted(split_mesh.items()) if h in mesh_lb and s[0] < mesh_lb[h][0]]
+            hs = sorted(split_mesh)
+            orders = ["%g to %g mm: %.3g" % (b, a, math.log(split_mesh[b][0] / split_mesh[a][0]) / math.log(b / a))
+                      for a, b in zip(hs, hs[1:]) if split_mesh[a][0] > 0 and split_mesh[b][0] > 0]
+            md += ["Mesh part of the difference, from each mesh's time-converged solution (implicit, order-2 extrapolation): " +
+                   "; ".join("h %g mm %s (dt %g and %g ns)" % (h, pct(s[0]), s[1], s[2]) for h, s in sorted(split_mesh.items())) + ". " +
+                   ("Below the lower bound above, so the order-2 assumption fails there: " + ", ".join(below) + "." if below
+                    else "Every estimate lies at or above its lower bound, as it must if the time error is of order 2.") +
+                   (" Observed order of the mesh part between neighbouring meshes, " + "; ".join(orders) + ". Only the 0.25 mm "
+                    "mesh has three or more steps to confirm order 2 in time; the other meshes assume it." if orders else ""), ""]
         dist = sorted({p["case"] for p in cands if p["case"] in DISTURBED})
         if dist:
             md += ["Timing disturbed by other work on the machine, to be repeated before use: " +
