@@ -4,6 +4,7 @@
 
 ## 從哪裡開始看
 
+- `result_tmp.md`：白話版的目前結果、問題與下一步，先看這份。
 - `lamb_solver_compare/REVIEW_RESPONSE.md`：對外部審查的逐項回覆、目前結論、下一步實驗與預估時間。
 - `lamb_solver_compare/results_v2/ANALYSIS.md`：分析全文，英文。
 - `lamb_solver_compare/results_v2/`：所有表格與圖；`METRICS.md` 說明每個欄位。
